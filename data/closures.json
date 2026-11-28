@@ -1,41 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1795473862,
-   "company": "Amazon",
-   "hours_open": 84.3,
-   "title": "Software Development Engineer, Provisioning - Amazon Leo",
-   "uid": "amazon:amazon:10601959"
-  },
-  {
-   "closed_at": 1795473862,
-   "company": "Amazon",
-   "hours_open": 84.3,
-   "title": "Software Development Engineer, ADC2S",
-   "uid": "amazon:amazon:10601553"
-  },
-  {
-   "closed_at": 1795478453,
-   "company": "Ville de Québec",
-   "hours_open": 85.6,
-   "title": "programmer analyst",
-   "uid": "jobbank:junior programmer:50758427"
-  },
-  {
-   "closed_at": 1795478453,
-   "company": "altera",
-   "hours_open": 69.0,
-   "title": "Software Engineer -  Intern",
-   "uid": "workday:altera.wd1/altera:Software-Engineer----Intern_R03414"
-  },
-  {
-   "closed_at": 1795478453,
-   "company": "asteraearlycareer2027",
-   "hours_open": 1152.9,
-   "title": "Product Applications Engineer Intern (Scorpio)",
-   "uid": "greenhouse:asteraearlycareer2027:4732364005"
-  },
-  {
    "closed_at": 1795478453,
    "company": "Weekday AI",
    "hours_open": 69.0,
@@ -5599,8 +5564,43 @@
    "hours_open": 39.8,
    "title": "Full Stack Engineer",
    "uid": "workable:weekday-1:EF8469343B"
+  },
+  {
+   "closed_at": 1795899645,
+   "company": "bmo",
+   "hours_open": 148.5,
+   "title": "Quantitative Developer (Alpha Research Team) - GAM, Summer 2027 (Co-op/Internship) - 12 months",
+   "uid": "workday:bmo.wd3/Privileged:Quantitative-Developer--Alpha-Research-Team----GAM--Summer-2027--Co-op-Internship----12-months_R260026715-2"
+  },
+  {
+   "closed_at": 1795899645,
+   "company": "Waterloo West Animal Hospital",
+   "hours_open": 202.6,
+   "title": "computer systems analyst",
+   "uid": "jobbank:systems analyst:50753761"
+  },
+  {
+   "closed_at": 1795899645,
+   "company": "Miratech",
+   "hours_open": 202.6,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:systems analyst:50753412"
+  },
+  {
+   "closed_at": 1795899645,
+   "company": "Analyst Technical Solutions",
+   "hours_open": 0.1,
+   "title": "server administrator",
+   "uid": "jobbank:infrastructure analyst:50768025"
+  },
+  {
+   "closed_at": 1795899645,
+   "company": "avav",
+   "hours_open": 1879.2,
+   "title": "Software Engineering Intern",
+   "uid": "workday:avav.wd1/avav:Software-Engineering-Intern_8613"
   }
  ],
- "count": 820,
- "updated_at": 1795899142
+ "count": 805,
+ "updated_at": 1795899646
 }
