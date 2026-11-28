@@ -1,20 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1795387045,
-   "company": "ttc",
-   "hours_open": 918.8,
-   "title": "Test Engineer Intern - Exmark",
-   "uid": "workday:ttc.wd1/Toro_External_Careers:Test-Engineer-Intern---Exmark_JR17050"
-  },
-  {
-   "closed_at": 1795387045,
-   "company": "GlobalFoundries",
-   "hours_open": 1962.3,
-   "title": "Global Tapeout and Mask Operations New College Graduate - Biz App and Data Engineer",
-   "uid": "simplify:listings:c6805667-f7a7-4da9-b10c-bc3a3281ac5c"
-  },
-  {
    "closed_at": 1795387338,
    "company": "usbank",
    "hours_open": 60.2,
@@ -5599,8 +5585,22 @@
    "hours_open": 1241.0,
    "title": "telecommunications technician",
    "uid": "jobbank:telecommunications analyst:50007886"
+  },
+  {
+   "closed_at": 1795870873,
+   "company": "Boeing",
+   "hours_open": 194.6,
+   "title": "Design and Analysis Engineer Entry Level or Associate",
+   "uid": "simplify:listings:e269fc40-0943-4e09-bb96-e5d7ecdffddc"
+  },
+  {
+   "closed_at": 1795870873,
+   "company": "Hudson River Trading",
+   "hours_open": 2096.7,
+   "title": "Algorithm Developer New Grad - Quant Researcher",
+   "uid": "simplify:listings:053e56c0-3d9e-4d1c-83c7-b891671a652c"
   }
  ],
- "count": 953,
- "updated_at": 1795857983
+ "count": 802,
+ "updated_at": 1795870873
 }
