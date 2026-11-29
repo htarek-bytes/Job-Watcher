@@ -1,83 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1795478453,
-   "company": "muonspace",
-   "hours_open": 1951.1,
-   "title": "GNC Engineer",
-   "uid": "greenhouse:muonspace:5152220007"
-  },
-  {
-   "closed_at": 1795479913,
-   "company": "boeing",
-   "hours_open": 31.9,
-   "title": "Embedded Software Engineer - Entry-Level",
-   "uid": "workday:boeing.wd1/external_subsidiary:Embedded-Software-Engineer---Entry-Level_JR2026522089"
-  },
-  {
-   "closed_at": 1795479913,
-   "company": "boeing",
-   "hours_open": 31.9,
-   "title": "Entry-Level Software Engineer–Test & Verification",
-   "uid": "workday:boeing.wd1/external_subsidiary:Entry-Level-Software-Engineer-Test---Verification_JR2026523081-2"
-  },
-  {
-   "closed_at": 1795479913,
-   "company": "bmo",
-   "hours_open": 31.9,
-   "title": "Software Developer (New or Recent Graduate)",
-   "uid": "workday:bmo.wd3/External:Software-Developer_R260023733"
-  },
-  {
-   "closed_at": 1795479913,
-   "company": "Shield AI",
-   "hours_open": 641.1,
-   "title": "Software Engineer New Grad",
-   "uid": "simplify:listings:74eb4b4b-ac29-4bdc-90f3-f70b743e4c06"
-  },
-  {
-   "closed_at": 1795479913,
-   "company": "boeing",
-   "hours_open": 529.4,
-   "title": "Associate Software Engineer",
-   "uid": "workday:boeing.wd1/EXTERNAL_CAREERS:Associate-Software-Engineer_JR2026528420-1"
-  },
-  {
-   "closed_at": 1795479913,
-   "company": "muonspace",
-   "hours_open": 942.0,
-   "title": "Ground Software Engineering Intern (Summer 2027)",
-   "uid": "greenhouse:muonspace:5266679007"
-  },
-  {
-   "closed_at": 1795482917,
-   "company": "centene",
-   "hours_open": 32.8,
-   "title": "Business Technical Analyst Undergraduate Summer Intern",
-   "uid": "workday:centene.wd5/Centene_External:Business-Technical-Analyst-Undergraduate-Summer-Intern_1667760"
-  },
-  {
-   "closed_at": 1795482917,
-   "company": "centene",
-   "hours_open": 32.8,
-   "title": "Site Reliability Operational Analyst Intern (Undergraduate Summer 2027)",
-   "uid": "workday:centene.wd5/Centene_External:Site-Reliability-Operational-Analyst-Intern--Undergraduate-Summer-2027-_1667701"
-  },
-  {
-   "closed_at": 1795482917,
-   "company": "centene",
-   "hours_open": 32.8,
-   "title": "ServiceNow Business Systems Analyst Intern (Undergraduate Summer 2027)",
-   "uid": "workday:centene.wd5/Centene_External:ServiceNow-Business-Systems-Analyst-Intern--Undergraduate-Summer-2027-_1667729"
-  },
-  {
-   "closed_at": 1795482917,
-   "company": "Shield AI",
-   "hours_open": 86.8,
-   "title": "Software Engineer 1 New Grad - Software - Autonomy Capabilities",
-   "uid": "simplify:listings:cb9057c1-ead7-42d2-8535-e6ee376a8005"
-  },
-  {
    "closed_at": 1795484986,
    "company": "TABOCHE TECHNOLOGY",
    "hours_open": 529.9,
@@ -5599,8 +5522,85 @@
    "hours_open": 205.1,
    "title": "information technology (IT) security analyst",
    "uid": "jobbank:information security analyst:50683490"
+  },
+  {
+   "closed_at": 1795919443,
+   "company": "Miratech",
+   "hours_open": 208.1,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:systems analyst:50753412"
+  },
+  {
+   "closed_at": 1795919443,
+   "company": "Clearwater Seafoods",
+   "hours_open": 5.5,
+   "title": "business systems analyst",
+   "uid": "jobbank:infrastructure analyst:50749036"
+  },
+  {
+   "closed_at": 1795919443,
+   "company": "rockwellautomation",
+   "hours_open": 70.1,
+   "title": "Intern, Software Engineer",
+   "uid": "workday:rockwellautomation.wd1/External_Rockwell_Automation:Intern--Software-Engineer_R26-5303-2"
+  },
+  {
+   "closed_at": 1795919443,
+   "company": "rockwellautomation",
+   "hours_open": 148.5,
+   "title": "Intern, Software Developer/Engineering",
+   "uid": "workday:rockwellautomation.wd1/External_Rockwell_Automation:Intern--Software-Developer-Engineering_R26-8666-2"
+  },
+  {
+   "closed_at": 1795919443,
+   "company": "relx",
+   "hours_open": 70.1,
+   "title": "Tech Accelerate Graduate Program - Software Engineer I",
+   "uid": "workday:relx.wd3/relx:Tech-Accelerate-Graduate-Program_R120836-1"
+  },
+  {
+   "closed_at": 1795919443,
+   "company": "shi",
+   "hours_open": 1184.7,
+   "title": "Solutions Engineer - Global",
+   "uid": "workday:shi.wd12/shicareers:Solutions-Engineer---Strategic_JR2472-1"
+  },
+  {
+   "closed_at": 1795919443,
+   "company": "rockwellautomation",
+   "hours_open": 1536.5,
+   "title": "Intern, AI Software Engineering (June-August 2027)",
+   "uid": "workday:rockwellautomation.wd1/External_Rockwell_Automation:Intern--AI-Software-Engineering--June-August-2027-_R26-6980-1"
+  },
+  {
+   "closed_at": 1795919443,
+   "company": "rockwellautomation",
+   "hours_open": 1536.5,
+   "title": "Co-op, AI Software Engineering (6-8 months)",
+   "uid": "workday:rockwellautomation.wd1/External_Rockwell_Automation:Co-op--AI-Software-Engineering--6-8-months-_R26-6982-1"
+  },
+  {
+   "closed_at": 1795919443,
+   "company": "relx",
+   "hours_open": 2094.9,
+   "title": "Tech Accelerate Graduate Program - Software Engineer (Alpharetta - January)",
+   "uid": "workday:relx.wd3/relx:Tech-Accelerate-Graduate-Program---Software-Engineer--Alpharetta---January-_R117617-1"
+  },
+  {
+   "closed_at": 1795919443,
+   "company": "relx",
+   "hours_open": 2094.9,
+   "title": "Tech Accelerate Graduate Program - Software Engineer (Alpharetta - June)",
+   "uid": "workday:relx.wd3/relx:Tech-Accelerate-Graduate-Program---Software-Engineer--Alpharetta---June-_R117626-2"
+  },
+  {
+   "closed_at": 1795919443,
+   "company": "relx",
+   "hours_open": 2094.9,
+   "title": "Tech Accelerate Graduate Program - Software Engineer (Boca Raton - June)",
+   "uid": "workday:relx.wd3/relx:Tech-Accelerate-Graduate-Program---Software-Engineer--Boca-Raton---June-_R116023"
   }
  ],
- "count": 803,
- "updated_at": 1795917396
+ "count": 811,
+ "updated_at": 1795919443
 }
