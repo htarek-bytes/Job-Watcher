@@ -1,34 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1795512550,
-   "company": "kla",
-   "hours_open": 70.6,
-   "title": "Software Engineering Intern",
-   "uid": "workday:kla.wd1/UR:Software-Engineering-Intern_2641572"
-  },
-  {
-   "closed_at": 1795512550,
-   "company": "micron",
-   "hours_open": 478.1,
-   "title": "New College Grad - AMHS Equipment Engineer - ID1",
-   "uid": "workday:micron.wd1/External:AMHS-Equipment-Engineer---ID1_JR115382"
-  },
-  {
-   "closed_at": 1795512550,
-   "company": "Study 2020 Consulting INC",
-   "hours_open": 1201.3,
-   "title": "network security administrator",
-   "uid": "jobbank:network administrator:50424797"
-  },
-  {
-   "closed_at": 1795512550,
-   "company": "Datalab USA",
-   "hours_open": 1997.2,
-   "title": "Production Programmer – Entry Level SQL Developer",
-   "uid": "simplify:listings:fdb7c5e9-3d58-4332-bb5d-4b3446253fd0"
-  },
-  {
    "closed_at": 1795515359,
    "company": "TABOCHE TECHNOLOGY",
    "hours_open": 538.3,
@@ -5599,8 +5571,36 @@
    "hours_open": 2079.0,
    "title": "Platform Engineer - Generative AI",
    "uid": "ashby:uncountable:677487ff-7923-4be1-97ab-bab17ee7f9fb"
+  },
+  {
+   "closed_at": 1795956085,
+   "company": "Workada",
+   "hours_open": 15.8,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50829346"
+  },
+  {
+   "closed_at": 1795956085,
+   "company": "Article",
+   "hours_open": 18.9,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:50799345"
+  },
+  {
+   "closed_at": 1795956085,
+   "company": "Analyst Technical Solutions",
+   "hours_open": 15.8,
+   "title": "server administrator",
+   "uid": "jobbank:infrastructure analyst:50768025"
+  },
+  {
+   "closed_at": 1795956085,
+   "company": "Fop experts conseils inc.",
+   "hours_open": 215.8,
+   "title": "information technology (IT) security analyst",
+   "uid": "jobbank:information security analyst:50683490"
   }
  ],
  "count": 804,
- "updated_at": 1795950030
+ "updated_at": 1795956085
 }
