@@ -2,34 +2,6 @@
  "closed": [
   {
    "closed_at": 1795501813,
-   "company": "jci",
-   "hours_open": 68.2,
-   "title": "Remote Application Support Specialist",
-   "uid": "workday:jci.wd5/JCI:Remote-Application-Support-Specialist_WD30285601"
-  },
-  {
-   "closed_at": 1795501813,
-   "company": "jci",
-   "hours_open": 68.2,
-   "title": "IT Infrastructure System Administrator",
-   "uid": "workday:jci.wd5/JCI:IT-Infrastructure-System-Administrator_WD30285599"
-  },
-  {
-   "closed_at": 1795501813,
-   "company": "Fop experts conseils inc.",
-   "hours_open": 92.0,
-   "title": "application programmer",
-   "uid": "jobbank:junior programmer:50650983"
-  },
-  {
-   "closed_at": 1795501813,
-   "company": "jabil",
-   "hours_open": 68.2,
-   "title": "Software Engineering Intern",
-   "uid": "workday:jabil.wd5/Jabil_Careers:Software-Engineering-Intern_J2472697"
-  },
-  {
-   "closed_at": 1795501813,
    "company": "jabil",
    "hours_open": 68.2,
    "title": "Test Engineer I",
@@ -5599,8 +5571,36 @@
    "hours_open": 25.1,
    "title": "Junior Software Engineer",
    "uid": "simplify:listings:a606c133-ef27-45f0-ae38-0ecec64cfee0"
+  },
+  {
+   "closed_at": 1795923658,
+   "company": "Workada",
+   "hours_open": 6.8,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50829346"
+  },
+  {
+   "closed_at": 1795923658,
+   "company": "Waterloo West Animal Hospital",
+   "hours_open": 209.2,
+   "title": "computer systems analyst",
+   "uid": "jobbank:systems analyst:50753761"
+  },
+  {
+   "closed_at": 1795923658,
+   "company": "Miratech",
+   "hours_open": 209.2,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:systems analyst:50753412"
+  },
+  {
+   "closed_at": 1795923658,
+   "company": "zebra",
+   "hours_open": 105.5,
+   "title": "2027 Summer Internship (US) – WWAN Cellular Engineer",
+   "uid": "workday:zebra.wd501/Zebra_careers:XMLNAME-2027-Summer-Internship--US----WWAN-Cellular-Engineer_JR103951"
   }
  ],
- "count": 803,
- "updated_at": 1795919984
+ "count": 804,
+ "updated_at": 1795923658
 }
