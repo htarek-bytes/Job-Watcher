@@ -3,27 +3,6 @@
   {
    "closed_at": 1795478453,
    "company": "muonspace",
-   "hours_open": 1107.9,
-   "title": "Spacecraft GNC Engineer",
-   "uid": "greenhouse:muonspace:5261445007"
-  },
-  {
-   "closed_at": 1795478453,
-   "company": "Leidos",
-   "hours_open": 1103.7,
-   "title": "Entry-Level Electrical Hardware Design Engineer",
-   "uid": "simplify:listings:c983d97d-884a-45c6-b32b-9e1fbc3c4f50"
-  },
-  {
-   "closed_at": 1795478453,
-   "company": "accenturefederalservices",
-   "hours_open": 1613.0,
-   "title": "Software Engineer",
-   "uid": "greenhouse:accenturefederalservices:4714235006"
-  },
-  {
-   "closed_at": 1795478453,
-   "company": "muonspace",
    "hours_open": 1951.1,
    "title": "GNC Engineer",
    "uid": "greenhouse:muonspace:5152220007"
@@ -5599,8 +5578,29 @@
    "hours_open": 959.7,
    "title": "Junior Software Developer",
    "uid": "workday:leidos.wd5/external:Junior-Software-Developer_R-00193099"
+  },
+  {
+   "closed_at": 1795917396,
+   "company": "Miratech",
+   "hours_open": 8.2,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:information systems analyst:50753412"
+  },
+  {
+   "closed_at": 1795917396,
+   "company": "Waterloo West Animal Hospital",
+   "hours_open": 0.1,
+   "title": "computer systems analyst",
+   "uid": "jobbank:analyste de systemes:50753761"
+  },
+  {
+   "closed_at": 1795917396,
+   "company": "Fop experts conseils inc.",
+   "hours_open": 205.1,
+   "title": "information technology (IT) security analyst",
+   "uid": "jobbank:information security analyst:50683490"
   }
  ],
- "count": 808,
- "updated_at": 1795917047
+ "count": 803,
+ "updated_at": 1795917396
 }
