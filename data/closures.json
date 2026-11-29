@@ -2,62 +2,6 @@
  "closed": [
   {
    "closed_at": 1795501813,
-   "company": "jabil",
-   "hours_open": 68.2,
-   "title": "Test Engineer I",
-   "uid": "workday:jabil.wd5/Jabil_Careers:Test-Engineer-I_J2472869"
-  },
-  {
-   "closed_at": 1795501813,
-   "company": "guidehouse",
-   "hours_open": 68.2,
-   "title": "Junior Service Desk Engineer",
-   "uid": "workday:guidehouse.wd1/external:Junior-Service-Desk-Engineer_46687-1"
-  },
-  {
-   "closed_at": 1795501813,
-   "company": "harriscomputer",
-   "hours_open": 68.2,
-   "title": "AI Solutions Engineer",
-   "uid": "workday:harriscomputer.wd3/1:AI-Solutions-Engineer_R0047498-4"
-  },
-  {
-   "closed_at": 1795501813,
-   "company": "globalhr",
-   "hours_open": 37.1,
-   "title": "Electrical Test Engineer I",
-   "uid": "workday:globalhr.wd5/Private_Posting_No_TMP:Electrical-Test-Engineer-I_01880009-1"
-  },
-  {
-   "closed_at": 1795501813,
-   "company": "globalhr",
-   "hours_open": 37.1,
-   "title": "Mechanical Test Engineer I",
-   "uid": "workday:globalhr.wd5/Private_Posting_No_TMP:Mechanical-Test-Engineer-I_01879801-1"
-  },
-  {
-   "closed_at": 1795501813,
-   "company": "hntb",
-   "hours_open": 678.7,
-   "title": "Returning New Grad Software Engineer I (For Current/Previous HNTB Interns ONLY)",
-   "uid": "workday:hntb.wd5/hntb_careers:Returning-New-Grad-Software-Engineer-I--For-Current-Previous-HNTB-Interns-ONLY-_R-32175-1"
-  },
-  {
-   "closed_at": 1795501813,
-   "company": "Amazon",
-   "hours_open": 92.0,
-   "title": "Software Engineer, Amazon Foundational Security Services - Identity",
-   "uid": "amazon:amazon:10605040"
-  },
-  {
-   "closed_at": 1795501813,
-   "company": "Amazon",
-   "hours_open": 92.0,
-   "title": "Software Development Engineer, PV Ads GEM",
-   "uid": "amazon:amazon:10605024"
-  },
-  {
-   "closed_at": 1795501813,
    "company": "Amazon",
    "hours_open": 92.0,
    "title": "Software Development Engineer, Amazon Quick",
@@ -5599,8 +5543,64 @@
    "hours_open": 105.5,
    "title": "2027 Summer Internship (US) – WWAN Cellular Engineer",
    "uid": "workday:zebra.wd501/Zebra_careers:XMLNAME-2027-Summer-Internship--US----WWAN-Cellular-Engineer_JR103951"
+  },
+  {
+   "closed_at": 1795945190,
+   "company": "Bank of Montreal",
+   "hours_open": 29.5,
+   "title": "Software Developer New Grad",
+   "uid": "simplify:listings:e7a56e11-48f5-48b2-bcd3-6df311579665"
+  },
+  {
+   "closed_at": 1795945190,
+   "company": "Clearwater Seafoods",
+   "hours_open": 12.7,
+   "title": "business systems analyst",
+   "uid": "jobbank:infrastructure analyst:50749036"
+  },
+  {
+   "closed_at": 1795945190,
+   "company": "Liburdi",
+   "hours_open": 12.0,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50784286"
+  },
+  {
+   "closed_at": 1795945190,
+   "company": "LHEIDLI T'ENNEH",
+   "hours_open": 686.8,
+   "title": "network system administrator",
+   "uid": "jobbank:systems administrator:50623551"
+  },
+  {
+   "closed_at": 1795945190,
+   "company": "embedding-vc",
+   "hours_open": 1115.8,
+   "title": "Applied AI Engineer",
+   "uid": "ashby:embedding-vc:c7556b13-3332-4541-b0ec-42872eda7b51"
+  },
+  {
+   "closed_at": 1795945190,
+   "company": "ema",
+   "hours_open": 1305.4,
+   "title": "IT Engineer",
+   "uid": "ashby:ema:1119c04d-6cbe-4edc-96f5-9cc3a6c16741"
+  },
+  {
+   "closed_at": 1795945190,
+   "company": "Blitz TI",
+   "hours_open": 665.3,
+   "title": "network system administrator",
+   "uid": "jobbank:systems administrator:50630138"
+  },
+  {
+   "closed_at": 1795945190,
+   "company": "Marketvan",
+   "hours_open": 1405.8,
+   "title": "Web developer",
+   "uid": "jobbank:junior programmer:50404579"
   }
  ],
- "count": 804,
- "updated_at": 1795923658
+ "count": 808,
+ "updated_at": 1795945190
 }
