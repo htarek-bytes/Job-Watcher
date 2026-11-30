@@ -1,13 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1795518265,
-   "company": "Princeton IT Services Inc",
-   "hours_open": 1980.0,
-   "title": "software development programmer",
-   "uid": "jobbank:junior programmer:50092595"
-  },
-  {
    "closed_at": 1795520831,
    "company": "target",
    "hours_open": 67.0,
@@ -5599,8 +5592,15 @@
    "hours_open": 230.1,
    "title": "server administrator",
    "uid": "jobbank:linux administrator:50768025"
+  },
+  {
+   "closed_at": 1796001458,
+   "company": "Waterloo West Animal Hospital",
+   "hours_open": 230.8,
+   "title": "computer systems analyst",
+   "uid": "jobbank:systems analyst:50753761"
   }
  ],
- "count": 802,
- "updated_at": 1795998870
+ "count": 801,
+ "updated_at": 1796001458
 }
