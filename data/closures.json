@@ -3,20 +3,6 @@
   {
    "closed_at": 1795518265,
    "company": "rockwellautomation",
-   "hours_open": 1384.0,
-   "title": "Intern, Technical Sales & Consulting (USA)",
-   "uid": "workday:rockwellautomation.wd1/External-Rockwell-Automation-Early-Careers:Intern--Technical-Sales---Consulting--USA-_R26-5962-1"
-  },
-  {
-   "closed_at": 1795518265,
-   "company": "rockwellautomation",
-   "hours_open": 1425.0,
-   "title": "Intern, AI Software Engineering (June-August 2027)",
-   "uid": "workday:rockwellautomation.wd1/External_Rockwell_Automation:Intern--AI-Software-Engineering--June-August-2027-_R26-6980-1"
-  },
-  {
-   "closed_at": 1795518265,
-   "company": "rockwellautomation",
    "hours_open": 1425.0,
    "title": "Co-op, AI Software Engineering (6-8 months)",
    "uid": "workday:rockwellautomation.wd1/External_Rockwell_Automation:Co-op--AI-Software-Engineering--6-8-months-_R26-6982-1"
@@ -5599,8 +5585,22 @@
    "hours_open": 24.1,
    "title": "server administrator",
    "uid": "jobbank:infrastructure analyst:50768025"
+  },
+  {
+   "closed_at": 1795998574,
+   "company": "Waterloo West Animal Hospital",
+   "hours_open": 230.0,
+   "title": "computer systems analyst",
+   "uid": "jobbank:systems analyst:50753761"
+  },
+  {
+   "closed_at": 1795998574,
+   "company": "Miratech",
+   "hours_open": 230.0,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:systems analyst:50753412"
   }
  ],
  "count": 802,
- "updated_at": 1795985894
+ "updated_at": 1795998574
 }
