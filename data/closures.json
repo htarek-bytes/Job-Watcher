@@ -1,20 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1795518265,
-   "company": "Princeton IT Services Inc",
-   "hours_open": 1980.0,
-   "title": "software development programmer",
-   "uid": "jobbank:junior programmer:50092595"
-  },
-  {
-   "closed_at": 1795520831,
-   "company": "target",
-   "hours_open": 67.0,
-   "title": "Associate Technical Developer, Owned Brands - Intimates/Sleep",
-   "uid": "workday:target.wd5/targetcareers:Associate-Technical-Developer--Owned-Brands---Intimates-Sleep_R0000481357"
-  },
-  {
    "closed_at": 1795520831,
    "company": "synnex",
    "hours_open": 67.0,
@@ -5599,8 +5585,22 @@
    "hours_open": 230.1,
    "title": "server administrator",
    "uid": "jobbank:linux administrator:50768025"
+  },
+  {
+   "closed_at": 1796001562,
+   "company": "Miratech",
+   "hours_open": 31.6,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:information systems analyst:50753412"
+  },
+  {
+   "closed_at": 1796001562,
+   "company": "Fop experts conseils inc.",
+   "hours_open": 230.9,
+   "title": "information technology (IT) security analyst",
+   "uid": "jobbank:information security analyst:50683614"
   }
  ],
  "count": 802,
- "updated_at": 1795998870
+ "updated_at": 1796001562
 }
