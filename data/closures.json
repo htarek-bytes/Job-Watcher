@@ -3,83 +3,6 @@
   {
    "closed_at": 1795577737,
    "company": "spacex",
-   "hours_open": 1445.6,
-   "title": "Software Engineer (Starlink Ground Network)",
-   "uid": "greenhouse:spacex:8841324002"
-  },
-  {
-   "closed_at": 1795577737,
-   "company": "spacex",
-   "hours_open": 102.6,
-   "title": "IT Network Infrastructure Technician",
-   "uid": "greenhouse:spacex:8935402002"
-  },
-  {
-   "closed_at": 1795577737,
-   "company": "spacex",
-   "hours_open": 1779.4,
-   "title": "Industrial Security Analyst (PERSEC) ",
-   "uid": "greenhouse:spacex:8803646002"
-  },
-  {
-   "closed_at": 1795577737,
-   "company": "spacex",
-   "hours_open": 1835.3,
-   "title": "CMM Programmer (Starship) - 2nd Shift",
-   "uid": "greenhouse:spacex:8788050002"
-  },
-  {
-   "closed_at": 1795577737,
-   "company": "spacex",
-   "hours_open": 1978.6,
-   "title": "Embedded Software Engineer (Starlink)",
-   "uid": "greenhouse:spacex:8706480002"
-  },
-  {
-   "closed_at": 1795577737,
-   "company": "spacex",
-   "hours_open": 1978.6,
-   "title": "Electrical Safety Engineer (AI Supercomputer)",
-   "uid": "greenhouse:spacex:8756045002"
-  },
-  {
-   "closed_at": 1795577737,
-   "company": "spacex",
-   "hours_open": 1858.4,
-   "title": "Network Operations Technician (Starlink)",
-   "uid": "greenhouse:spacex:8677956002"
-  },
-  {
-   "closed_at": 1795577737,
-   "company": "spacex",
-   "hours_open": 1978.6,
-   "title": "Fire Protection Engineer",
-   "uid": "greenhouse:spacex:8731073002"
-  },
-  {
-   "closed_at": 1795577737,
-   "company": "spacex",
-   "hours_open": 1978.6,
-   "title": "Security Engineer (Detection Engineering)",
-   "uid": "greenhouse:spacex:8650242002"
-  },
-  {
-   "closed_at": 1795577737,
-   "company": "rendezvousrobotics",
-   "hours_open": 627.5,
-   "title": "Software Engineering Intern (Spring 2027)",
-   "uid": "greenhouse:rendezvousrobotics:4329122009"
-  },
-  {
-   "closed_at": 1795577737,
-   "company": "spacex",
-   "hours_open": 1978.6,
-   "title": "Test Engineer (Falcon Test)",
-   "uid": "greenhouse:spacex:8594458002"
-  },
-  {
-   "closed_at": 1795577737,
-   "company": "spacex",
    "hours_open": 1978.6,
    "title": "EDM Programmer (Starlink)",
    "uid": "greenhouse:spacex:8579766002"
@@ -5599,8 +5522,85 @@
    "hours_open": 2138.8,
    "title": "Junior Software Engineer",
    "uid": "workday:kbr.wd5/KBR_Careers:Junior-Software-Engineer_R2122294"
+  },
+  {
+   "closed_at": 1796080703,
+   "company": "Ciena",
+   "hours_open": 67.1,
+   "title": "Systems Integration Specialist New Grad",
+   "uid": "simplify:listings:97a46f48-b086-44aa-8fd3-74fa9f0502a1"
+  },
+  {
+   "closed_at": 1796080703,
+   "company": "navcanada",
+   "hours_open": 223.7,
+   "title": "Communications Specialist",
+   "uid": "workday:navcanada.wd10/NAV_Careers:Communications-Specialist_JR-8606"
+  },
+  {
+   "closed_at": 1796080703,
+   "company": "paloaltonetworks",
+   "hours_open": 116.1,
+   "title": "Solutions Consultant, Cortex XCOR",
+   "uid": "workday:paloaltonetworks.wd5/panwexternalcareers:Solutions-Consultant--Cortex-XCOR_JR-024691"
+  },
+  {
+   "closed_at": 1796080703,
+   "company": "ngc",
+   "hours_open": 116.1,
+   "title": "2027 Computer Systems Intern",
+   "uid": "workday:ngc.wd1/Northrop_Grumman_External_Site:XMLNAME-2027-Computer-Systems-Intern_R10262127"
+  },
+  {
+   "closed_at": 1796080703,
+   "company": "pae",
+   "hours_open": 116.1,
+   "title": "Content Developer I",
+   "uid": "workday:pae.wd1/amentum_careers:Content-Developer-I_R0176244"
+  },
+  {
+   "closed_at": 1796080703,
+   "company": "northwesternmutual",
+   "hours_open": 1141.0,
+   "title": "Analytics & Solutions Engineer",
+   "uid": "workday:northwesternmutual.wd5/corporate-careers:Analytics---Solutions-Consultant--HYBRID-_JR-46155"
+  },
+  {
+   "closed_at": 1796080703,
+   "company": "avante",
+   "hours_open": 244.5,
+   "title": "Software Engineer",
+   "uid": "greenhouse:avante:4435948009"
+  },
+  {
+   "closed_at": 1796080703,
+   "company": "infinitumelectric",
+   "hours_open": 918.3,
+   "title": "Power Electronics Test Engineer",
+   "uid": "greenhouse:infinitumelectric:5039172007"
+  },
+  {
+   "closed_at": 1796080703,
+   "company": "Astera Labs",
+   "hours_open": 1336.7,
+   "title": "Platform Solutions Engineer - Electrical Engineering",
+   "uid": "simplify:listings:939aac5b-0228-42aa-b674-55581efe1f3e"
+  },
+  {
+   "closed_at": 1796080703,
+   "company": "Pinterest",
+   "hours_open": 1408.6,
+   "title": "University Grad Software Engineer",
+   "uid": "simplify:listings:c1aff4b4-bedf-4c66-b282-a592990ba632"
+  },
+  {
+   "closed_at": 1796080703,
+   "company": "KBR",
+   "hours_open": 1966.7,
+   "title": "Junior Army Fires Modeling and Simulation Developer",
+   "uid": "simplify:listings:758096a9-4c7d-4e36-80f2-2a6e3bc55385"
   }
  ],
- "count": 817,
- "updated_at": 1796077393
+ "count": 811,
+ "updated_at": 1796080704
 }
