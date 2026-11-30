@@ -1,279 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1795544022,
-   "company": "Amazon",
-   "hours_open": 88.2,
-   "title": "Software Dev Engineer in Test , Amazon Leo Payload",
-   "uid": "amazon:amazon:10610933"
-  },
-  {
-   "closed_at": 1795544022,
-   "company": "Amazon",
-   "hours_open": 103.8,
-   "title": "Software Development Engineer - Embedded, Flight Computer Software",
-   "uid": "amazon:amazon:10603660"
-  },
-  {
-   "closed_at": 1795544022,
-   "company": "Amazon",
-   "hours_open": 18.2,
-   "title": "Wireless Embedded Software Developer, RTI, Amazon Leo",
-   "uid": "amazon:amazon:10612268"
-  },
-  {
-   "closed_at": 1795551489,
-   "company": "fashionnova",
-   "hours_open": 105.8,
-   "title": "Fullstack Software Engineer",
-   "uid": "greenhouse:fashionnova:8401095"
-  },
-  {
-   "closed_at": 1795551489,
-   "company": "accenturefederalservices",
-   "hours_open": 598.7,
-   "title": "Oracle Database Administrator ",
-   "uid": "greenhouse:accenturefederalservices:4726218006"
-  },
-  {
-   "closed_at": 1795551489,
-   "company": "Groupe Abbatiello",
-   "hours_open": 105.8,
-   "title": "Web developer",
-   "uid": "jobbank:developpeur junior:50706749"
-  },
-  {
-   "closed_at": 1795551489,
-   "company": "mongodb",
-   "hours_open": 105.8,
-   "title": "Associate Technical Services Engineer ",
-   "uid": "greenhouse:mongodb:8234520"
-  },
-  {
-   "closed_at": 1795551489,
-   "company": "NRG Energy",
-   "hours_open": 91.9,
-   "title": "AI-Enabled Developer Analyst 1",
-   "uid": "simplify:listings:d6290d7e-a3d6-4a84-85be-bb58375f1b65"
-  },
-  {
-   "closed_at": 1795551489,
-   "company": "Empower Pharmacy",
-   "hours_open": 469.8,
-   "title": "Associate Software Engineer - Full Stack",
-   "uid": "simplify:listings:c423bdb8-fc59-4745-bc15-5224b565cc3a"
-  },
-  {
-   "closed_at": 1795551489,
-   "company": "Amazon",
-   "hours_open": 21.6,
-   "title": "Software Development Engineer, AWS Vulnerability Management (AVM)",
-   "uid": "amazon:amazon:10612037"
-  },
-  {
-   "closed_at": 1795551489,
-   "company": "elevenlabs",
-   "hours_open": 1220.7,
-   "title": "Enterprise Solutions Engineer - USA",
-   "uid": "ashby:elevenlabs:275f43d0-b62d-401d-830c-7c1ac0e688aa"
-  },
-  {
-   "closed_at": 1795551489,
-   "company": "GN Systems Inc.",
-   "hours_open": 576.4,
-   "title": "telecommunications equipment technician",
-   "uid": "jobbank:telecommunications analyst:50391513"
-  },
-  {
-   "closed_at": 1795551489,
-   "company": "verkada",
-   "hours_open": 1177.2,
-   "title": "Enterprise Solutions Engineer, Alberta",
-   "uid": "greenhouse:verkada:5255102007"
-  },
-  {
-   "closed_at": 1795551489,
-   "company": "Amazon",
-   "hours_open": 21.6,
-   "title": "Software Development Engineer, Leo Commerce Financial Systems and Data (Bestia, Triton, Lucid)",
-   "uid": "amazon:amazon:10611895"
-  },
-  {
-   "closed_at": 1795552995,
-   "company": "Amazon",
-   "hours_open": 106.3,
-   "title": "Software Development Engineer, Sponsored Products",
-   "uid": "amazon:amazon:10607515"
-  },
-  {
-   "closed_at": 1795552995,
-   "company": "ibotta",
-   "hours_open": 1295.4,
-   "title": "Technical Sales Enablement Specialist",
-   "uid": "ashby:ibotta:4561858a-73a4-4660-8710-87746807d631"
-  },
-  {
-   "closed_at": 1795554421,
-   "company": "snowflake",
-   "hours_open": 103.8,
-   "title": "Software Engineer Intern (Core, Infrastructure & Security) — Summer 2027",
-   "uid": "ashby:snowflake:e194759e-3a20-47c9-868d-f47179613897"
-  },
-  {
-   "closed_at": 1795554421,
-   "company": "snowflake",
-   "hours_open": 103.8,
-   "title": "Software Engineer Intern (AI / ML) - Summer 2027",
-   "uid": "ashby:snowflake:185d165c-09c7-4b57-9281-ff7c2c541907"
-  },
-  {
-   "closed_at": 1795554421,
-   "company": "snowflake",
-   "hours_open": 103.8,
-   "title": "Software Engineer Intern (Database Engineering) - Summer 2027",
-   "uid": "ashby:snowflake:0223923d-4f0f-44e6-9649-0d1a9eda950d"
-  },
-  {
-   "closed_at": 1795554421,
-   "company": "shield",
-   "hours_open": 103.8,
-   "title": "2027 Summer Intern - Supplier Development Engineer - 6463",
-   "uid": "ashby:shield:463966b6-fd51-47ef-b9b1-cb53c47cc275"
-  },
-  {
-   "closed_at": 1795554421,
-   "company": "shield",
-   "hours_open": 103.8,
-   "title": "Engineer I, Mechanical Hardware Test",
-   "uid": "ashby:shield:8e4c450e-a3f3-413c-94af-f91478519530"
-  },
-  {
-   "closed_at": 1795554421,
-   "company": "saronic",
-   "hours_open": 1852.0,
-   "title": "Global Security Operations Center (GSOC) Operator",
-   "uid": "ashby:saronic:404e7bcd-e794-4409-934f-2d8190ed5371"
-  },
-  {
-   "closed_at": 1795554421,
-   "company": "snowflake",
-   "hours_open": 962.1,
-   "title": "Software Engineer — Engineering Systems, Continuous Integration",
-   "uid": "ashby:snowflake:37ad5524-1716-4b54-8c3a-a81429592a91"
-  },
-  {
-   "closed_at": 1795554421,
-   "company": "saronic",
-   "hours_open": 1358.8,
-   "title": "Quality Engineer",
-   "uid": "ashby:saronic:ff3875c5-3dcb-4f9f-8614-c69345a857a8"
-  },
-  {
-   "closed_at": 1795554421,
-   "company": "siftstack",
-   "hours_open": 1342.5,
-   "title": "Software Engineer, Full Stack ",
-   "uid": "ashby:siftstack:e1bfc027-a94a-495b-a58d-5b76cbe4adba"
-  },
-  {
-   "closed_at": 1795554421,
-   "company": "muonspace",
-   "hours_open": 1129.0,
-   "title": "Industrial Security Specialist / Assistant Facility Security Officer (AFSO)",
-   "uid": "greenhouse:muonspace:5261458007"
-  },
-  {
-   "closed_at": 1795554421,
-   "company": "revel",
-   "hours_open": 1852.0,
-   "title": "Internship: Forward Deployed Engineer, Software",
-   "uid": "ashby:revel:34f97b81-c981-4c4b-9f4d-d471c33b46cc"
-  },
-  {
-   "closed_at": 1795556193,
-   "company": "andurilindustries",
-   "hours_open": 504.9,
-   "title": "OT Support Operator",
-   "uid": "greenhouse:andurilindustries:5283010007"
-  },
-  {
-   "closed_at": 1795556193,
-   "company": "Great Lakes Group",
-   "hours_open": 11.3,
-   "title": "electrical controls engineer",
-   "uid": "jobbank:control systems analyst:50751927"
-  },
-  {
-   "closed_at": 1795556193,
-   "company": "armstrongfluidtechnology",
-   "hours_open": 1112.1,
-   "title": "Marketing Communications Specialist",
-   "uid": "bamboohr:armstrongfluidtechnology:1047"
-  },
-  {
-   "closed_at": 1795556193,
-   "company": "altentechnologyusa",
-   "hours_open": 1302.8,
-   "title": "Process Quality Engineer",
-   "uid": "greenhouse:altentechnologyusa:5254157007"
-  },
-  {
-   "closed_at": 1795556193,
-   "company": "Princeton IT Services Inc",
-   "hours_open": 1990.5,
-   "title": "software development programmer",
-   "uid": "jobbank:junior programmer:50092595"
-  },
-  {
-   "closed_at": 1795574124,
-   "company": "airbnb",
-   "hours_open": 101.7,
-   "title": "Data Engineer Tech Foundations",
-   "uid": "greenhouse:airbnb:8396777"
-  },
-  {
-   "closed_at": 1795574124,
-   "company": "andurilindustries",
-   "hours_open": 605.0,
-   "title": "Training Systems Administrator",
-   "uid": "greenhouse:andurilindustries:5279964007"
-  },
-  {
-   "closed_at": 1795574124,
-   "company": "Koddi",
-   "hours_open": 26.6,
-   "title": "Associate Software Engineer",
-   "uid": "simplify:listings:6892a744-f18f-447c-a687-ff8d35de4e66"
-  },
-  {
-   "closed_at": 1795574124,
-   "company": "Hardin Design",
-   "hours_open": 476.1,
-   "title": "Entry Level Web Developer",
-   "uid": "simplify:listings:744b971f-f746-4393-b151-c84b2750b730"
-  },
-  {
-   "closed_at": 1795574124,
-   "company": "Amazon",
-   "hours_open": 112.1,
-   "title": "Software Development Engineer, Live and Linear Catalog",
-   "uid": "amazon:amazon:10605448"
-  },
-  {
-   "closed_at": 1795574124,
-   "company": "harbingermotors",
-   "hours_open": 690.5,
-   "title": "Design Release Engineer, Frame",
-   "uid": "greenhouse:harbingermotors:5210858007"
-  },
-  {
-   "closed_at": 1795574124,
-   "company": "T-Soft Consulting Inc",
-   "hours_open": 1995.5,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50080344"
-  },
-  {
    "closed_at": 1795574124,
    "company": "Brain Co.",
    "hours_open": 840.9,
@@ -5599,8 +5326,281 @@
    "hours_open": 241.9,
    "title": "information systems analyst - computer systems",
    "uid": "jobbank:systems analyst:50753412"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "stripe",
+   "hours_open": 147.5,
+   "title": "Software Engineer, Experimental Projects",
+   "uid": "greenhouse:stripe:8394936"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "pinterest",
+   "hours_open": 237.3,
+   "title": "Solutions Engineer - Ads Product & Innovation",
+   "uid": "greenhouse:pinterest:8356222"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "heartflowinc",
+   "hours_open": 251.3,
+   "title": "Associate Quality Engineer",
+   "uid": "greenhouse:heartflowinc:6266848004"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "lilasciences",
+   "hours_open": 102.7,
+   "title": "Lab IT/OT Systems Administrator",
+   "uid": "greenhouse:lilasciences:4505109009"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "cssmerge",
+   "hours_open": 251.3,
+   "title": "Physical & Facility Security Engineer",
+   "uid": "greenhouse:cssmerge:8938600002"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "Ciena",
+   "hours_open": 65.6,
+   "title": "Software Engineer New Grad",
+   "uid": "simplify:listings:511c6559-6d0c-44d5-8df3-b381fc174aa9"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "Waterloo West Animal Hospital",
+   "hours_open": 43.9,
+   "title": "computer systems analyst",
+   "uid": "jobbank:analyste de systemes:50753761"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "Analyst Technical Solutions",
+   "hours_open": 48.8,
+   "title": "server administrator",
+   "uid": "jobbank:infrastructure analyst:50768025"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "asteraearlycareer2027",
+   "hours_open": 1151.0,
+   "title": "Firmware Engineer Intern Spring Co-Op",
+   "uid": "greenhouse:asteraearlycareer2027:4739544005"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "asteraearlycareer2027",
+   "hours_open": 1318.6,
+   "title": "Platform Applications Engineer Intern/Co-op (Tools Development Engineer – COSMOS Platform Software)",
+   "uid": "greenhouse:asteraearlycareer2027:4733856005"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "Torch Technologies",
+   "hours_open": 79.9,
+   "title": "Entry-Level Software Engineer",
+   "uid": "simplify:listings:0acee63a-793e-447f-9a73-89f32ed4241f"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "Laansu",
+   "hours_open": 235.8,
+   "title": "Junior Software Developer",
+   "uid": "simplify:listings:f7c334e4-cf93-44b4-a838-64e47a83f8c1"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "halma",
+   "hours_open": 79.3,
+   "title": "Business Development Specialist - Global Energy & Emerging Markets (Early Career)",
+   "uid": "workday:halma.wd3/halma:Business-Development-Specialist---Global-Energy---Emerging-Markets--Early-Career-_JR26_001286"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "Sierra Nevada Corporation",
+   "hours_open": 65.6,
+   "title": "Software Engineer 1",
+   "uid": "simplify:listings:9caf7b1f-9df1-45d2-bb43-2b527dfa1135"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "Amazon",
+   "hours_open": 251.3,
+   "title": "Software Development Engineer, Ads AI Core Infra",
+   "uid": "amazon:amazon:10607407"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "Amazon",
+   "hours_open": 251.3,
+   "title": "Software Development Engineer - Test, Amazon Fuse and MBD",
+   "uid": "amazon:amazon:10608536"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "Amazon",
+   "hours_open": 251.3,
+   "title": "Software Development Engineer, AWS",
+   "uid": "amazon:amazon:10606199"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "lilasciences",
+   "hours_open": 102.7,
+   "title": "Co-Op, SCADA Engineer",
+   "uid": "greenhouse:lilasciences:4467407009"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "altentechnologyusa",
+   "hours_open": 251.3,
+   "title": "Sunroof Design Release Engineer ",
+   "uid": "greenhouse:altentechnologyusa:5272898007"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "geotab",
+   "hours_open": 958.1,
+   "title": "Business Development Associate, Field Service ",
+   "uid": "greenhouse:geotab:5436966008"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "airbnb",
+   "hours_open": 961.0,
+   "title": "Software Engineer, Payments",
+   "uid": "greenhouse:airbnb:8274152"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "bracebridgecapital",
+   "hours_open": 1009.7,
+   "title": "Northeastern University Software Engineer - Business Intelligence Co-op",
+   "uid": "greenhouse:bracebridgecapital:4744999005"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "edmentum",
+   "hours_open": 242.9,
+   "title": "Information Security Engineer",
+   "uid": "greenhouse:edmentum:6218311004"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "pinterest",
+   "hours_open": 1441.8,
+   "title": "University Grad Software Engineer 2027 (USA)",
+   "uid": "greenhouse:pinterest:7838591"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "pinterest",
+   "hours_open": 1441.8,
+   "title": "Master's University Grad Machine Learning Engineer 2027 (USA)",
+   "uid": "greenhouse:pinterest:8140219"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "tulip",
+   "hours_open": 2116.8,
+   "title": "Software Engineer, Frameworks",
+   "uid": "greenhouse:tulip:7832884003"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "impact",
+   "hours_open": 2135.7,
+   "title": "Associate Software Engineer ",
+   "uid": "greenhouse:impact:8645964002"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "tenstorrent",
+   "hours_open": 2116.8,
+   "title": "Physical Design Engineer, PnR",
+   "uid": "greenhouse:tenstorrent:5126996007"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "hpe",
+   "hours_open": 1156.5,
+   "title": "Technical Sales Graduate",
+   "uid": "workday:hpe.wd5/acjobsite:Technical-Sales-Graduate_1213591"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "State Street",
+   "hours_open": 1676.8,
+   "title": "Software Engineer Junior - REST API Development - Officer",
+   "uid": "simplify:listings:c95a5357-a110-4537-8efd-4cbd83ed8ed8"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "KBR",
+   "hours_open": 2153.4,
+   "title": "Junior Data Engineer",
+   "uid": "simplify:listings:d69d6dee-c0d2-4a5b-af4b-cd878855f9cf"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "appian",
+   "hours_open": 2012.2,
+   "title": "Associate Solutions Consultant (2027 Graduates)",
+   "uid": "greenhouse:appian:8035742"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "muonspace",
+   "hours_open": 1111.4,
+   "title": "RF Test Engineer I, Testbeds & EGSE",
+   "uid": "greenhouse:muonspace:5266382007"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "RTX",
+   "hours_open": 1293.8,
+   "title": "Embedded Software Developer 1",
+   "uid": "simplify:listings:e5467def-2b54-4bda-90a0-cdb22e92de7f"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "RTX",
+   "hours_open": 1462.5,
+   "title": "Software Engineer/Developer 1",
+   "uid": "simplify:listings:da5add3d-df09-436a-b370-0fae4cb326df"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "muonspace",
+   "hours_open": 2116.8,
+   "title": "Hardware Test Engineer I, Testbeds & EGSE",
+   "uid": "greenhouse:muonspace:5218189007"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "accenturefederalservices",
+   "hours_open": 1107.3,
+   "title": "Cloud Engineer",
+   "uid": "greenhouse:accenturefederalservices:4719913006"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "accenturefederalservices",
+   "hours_open": 1583.7,
+   "title": "Cloud Systems Administrator",
+   "uid": "greenhouse:accenturefederalservices:4716115006"
+  },
+  {
+   "closed_at": 1796074984,
+   "company": "Amazon",
+   "hours_open": 251.3,
+   "title": "Software Dev Engineer, Amazon Leo Customer Terminal Software",
+   "uid": "amazon:amazon:10606504"
   }
  ],
- "count": 811,
- "updated_at": 1796041340
+ "count": 839,
+ "updated_at": 1796074985
 }
