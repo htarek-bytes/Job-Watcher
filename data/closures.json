@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1795518265,
-   "company": "rockwellautomation",
-   "hours_open": 1425.0,
-   "title": "Co-op, AI Software Engineering (6-8 months)",
-   "uid": "workday:rockwellautomation.wd1/External_Rockwell_Automation:Co-op--AI-Software-Engineering--6-8-months-_R26-6982-1"
-  },
-  {
-   "closed_at": 1795518265,
-   "company": "greenheckgroup",
-   "hours_open": 1435.6,
-   "title": "Application Developer Co-op",
-   "uid": "workday:greenheckgroup.wd5/external:Application-Developer-Co-op_JR104721"
-  },
-  {
-   "closed_at": 1795518265,
    "company": "Princeton IT Services Inc",
    "hours_open": 1980.0,
    "title": "software development programmer",
@@ -5599,8 +5585,22 @@
    "hours_open": 230.0,
    "title": "information systems analyst - computer systems",
    "uid": "jobbank:systems analyst:50753412"
+  },
+  {
+   "closed_at": 1795998870,
+   "company": "Clearwater Seafoods",
+   "hours_open": 27.6,
+   "title": "business systems analyst",
+   "uid": "jobbank:infrastructure analyst:50749036"
+  },
+  {
+   "closed_at": 1795998870,
+   "company": "Analyst Technical Solutions",
+   "hours_open": 230.1,
+   "title": "server administrator",
+   "uid": "jobbank:linux administrator:50768025"
   }
  ],
  "count": 802,
- "updated_at": 1795998574
+ "updated_at": 1795998870
 }
