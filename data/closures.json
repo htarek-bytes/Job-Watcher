@@ -4,41 +4,6 @@
    "closed_at": 1795649654,
    "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
    "hours_open": 672.8,
-   "title": "Data Engineer, Finance (R6329)",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:c9cd4ed9-8843-43d1-b340-817c72fcd19f"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 672.8,
-   "title": "Applications Engineer, Autonomy (open level)",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:cc20b32c-54c6-4100-a6bf-623b16d5bed9"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 672.8,
-   "title": "Engineer I, Quality (R5976)",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:dd6f21a8-c591-4c14-8d49-16e1c09d6a27"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 672.8,
-   "title": "Associate Systems Administrator (R5874)",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:7436698f-9713-4c5d-8ed0-2d7e7ea91325"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 672.8,
-   "title": "Associate Systems Administrator (R5698)",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:90421355-cf6f-4bb4-b1e0-c644842d2d07"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 672.8,
    "title": "Associate Engineer, Manufacturing",
    "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:204cdd27-385e-4238-b9f1-503cb1c674fa"
   },
@@ -5599,8 +5564,43 @@
    "hours_open": 285.5,
    "title": "Software Development Engineer, Leo Telemetry Platform",
    "uid": "amazon:amazon:10608502"
+  },
+  {
+   "closed_at": 1796201732,
+   "company": "DuroByte Inc.",
+   "hours_open": 286.5,
+   "title": "control systems engineer",
+   "uid": "jobbank:control systems analyst:50749841"
+  },
+  {
+   "closed_at": 1796201732,
+   "company": "zefr",
+   "hours_open": 686.3,
+   "title": "Software Engineer",
+   "uid": "ashby:zefr:d3353c85-2e31-4855-84cc-f18749edc640"
+  },
+  {
+   "closed_at": 1796201732,
+   "company": "whoop",
+   "hours_open": 1185.5,
+   "title": "NPI Quality Engineer (Hardware)",
+   "uid": "ashby:whoop:8bf51489-2f77-4969-9287-a90bd0e1c513"
+  },
+  {
+   "closed_at": 1796201732,
+   "company": "Yupana Wireless Solutions Inc.",
+   "hours_open": 1336.5,
+   "title": "telecommunications technician",
+   "uid": "jobbank:telecommunications analyst:50007886"
+  },
+  {
+   "closed_at": 1796201732,
+   "company": "swarmaero",
+   "hours_open": 848.9,
+   "title": "Embedded Software Engineer",
+   "uid": "ashby:swarmaero:3e76efa2-aca7-46c1-8b03-b4e04ee51b25"
   }
  ],
- "count": 838,
- "updated_at": 1796198357
+ "count": 805,
+ "updated_at": 1796201732
 }
