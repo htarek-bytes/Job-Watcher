@@ -1,265 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1795649654,
-   "company": "relay",
-   "hours_open": 1998.6,
-   "title": "Frontend Developer (React, TypeScript)",
-   "uid": "lever:relay:298f0f7a-d493-49fa-935d-89a76ef09665"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "lumentum",
-   "hours_open": 1190.4,
-   "title": "Embedded Software Engineer Co-op/Intern",
-   "uid": "workday:lumentum.wd5/LITE:Embedded-Software-Engineer-Co-op-Intern_20261370"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "monolithicpower",
-   "hours_open": 1168.2,
-   "title": "Layout Engineer (Junior/New Grad)(Taipei/Hsinchu)",
-   "uid": "workday:monolithicpower.wd12/MPS_Careers:Layout-Engineer--New-Grad-_R-558"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "marvell",
-   "hours_open": 1372.9,
-   "title": "AI-Native Development Platform Engineer Intern, MS - Summer 2027",
-   "uid": "workday:marvell.wd1/MarvellCareers2:AI-Native-Development-Platform-Engineer-Intern--MS---Summer-2027_2603848"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 130.7,
-   "title": "Engineer I, Software - New Grad - 6531",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:7e0ae8a3-4872-431c-a04a-2f2b8988b527"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 672.8,
-   "title": "RF Engineer I - New Grad (R6108)",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:076e1129-ec52-4ee7-9219-dabb0541dd17"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 672.8,
-   "title": "Software Engineer, Networking & OS (R6362)",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:aa079589-0a90-4de9-8d39-84ee960f2efe"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 672.8,
-   "title": "Ground Control Station (GCS) Software Engineer (R4758)",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:1c7b84e8-9613-45f7-aa27-13f7d322af4e"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 130.7,
-   "title": "Engineer I, Software - Autonomous Pilot Integration - New Grad - 6125",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:29917792-e504-4cb5-9e70-9d74212d3b1f"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 130.7,
-   "title": "Engineer I, Software - Autonomy Capabilities - New Grad - 6129",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:955d48ad-9380-4621-91f4-51f3f093ac10"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 130.7,
-   "title": "Engineer I, Software - Perception - New Grad - 6135",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 672.8,
-   "title": "EWIS Harness Design - Engineer I - New Grad",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:a0ea5b02-79ed-48e8-b2a6-e31443dd5411"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 672.8,
-   "title": "Engineer I, Mechanical (R6302) - New Grad",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:35306be5-82af-4251-8e6a-36d686d09ae8"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 672.8,
-   "title": "Mission Systems Software Engineer (R5888)",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:ad864afa-eb47-4f0e-8f0a-fea72f6b1fe3"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 672.8,
-   "title": "Ground System Full Stack Software Engineer (R4787)",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:fe8d16f9-53a0-49f9-9014-73f0c93253e4"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 672.8,
-   "title": "Software Test Automation Engineer (R4719)",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:dc460b4f-171f-482b-a42f-09c3bbb0e0a1"
-  },
-  {
-   "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 672.8,
-   "title": "Engineer I, Electrical Integration & Test - New Grad (R5136)",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:278bdf33-85f0-49ab-a448-567e7e362ca2"
-  },
-  {
-   "closed_at": 1795662736,
-   "company": "ngc",
-   "hours_open": 107.6,
-   "title": "2027 Fall Co-op Tooling Engineer",
-   "uid": "workday:ngc.wd1/Northrop_Grumman_External_Site:XMLNAME-2027-Fall-Co-op-Tooling-Engineer_R10261559"
-  },
-  {
-   "closed_at": 1795662736,
-   "company": "ngc",
-   "hours_open": 1061.9,
-   "title": "2027 Systems Engineer Intern - Chantilly VA",
-   "uid": "workday:ngc.wd1/Northrop_Grumman_External_Site:XMLNAME-2027-Software-Engineer-Intern---Chantilly-VA_R10255633"
-  },
-  {
-   "closed_at": 1795662736,
-   "company": "ngc",
-   "hours_open": 2005.6,
-   "title": "2027 Software Engineer Intern - Linthicum Maryland",
-   "uid": "workday:ngc.wd1/Northrop_Grumman_External_Site:XMLNAME-2027-Software-Engineer-Intern---Linthicum-Maryland_R10248910"
-  },
-  {
-   "closed_at": 1795662736,
-   "company": "ngc",
-   "hours_open": 1708.2,
-   "title": "2027 Cyber Systems Engineer Intern - Roy UT",
-   "uid": "workday:ngc.wd1/Northrop_Grumman_External_Site:XMLNAME-2027-Cyber-Systems-Engineer-Intern---Roy-UT_R10249471"
-  },
-  {
-   "closed_at": 1795662736,
-   "company": "ngc",
-   "hours_open": 702.6,
-   "title": "2027 Software Engineering Intern - Boulder CO",
-   "uid": "workday:ngc.wd1/Northrop_Grumman_External_Site:XMLNAME-2027-Software-Engineering-Intern---Boulder-CO_R10257798"
-  },
-  {
-   "closed_at": 1795662736,
-   "company": "neuralink",
-   "hours_open": 705.0,
-   "title": "Software Engineer, Hippocampus ",
-   "uid": "greenhouse:neuralink:6521585003"
-  },
-  {
-   "closed_at": 1795662736,
-   "company": "ncratleos",
-   "hours_open": 107.6,
-   "title": "Customer Engineer",
-   "uid": "workday:ncratleos.wd1/ext_non_usalteos:Customer-Engineer_R1155327"
-  },
-  {
-   "closed_at": 1795662736,
-   "company": "Otter.ai",
-   "hours_open": 1179.3,
-   "title": "Software Engineer New Grad - Front-End",
-   "uid": "simplify:listings:24901885-b792-4344-a66a-26907a743ebc"
-  },
-  {
-   "closed_at": 1795666981,
-   "company": "thoughtworksreferral",
-   "hours_open": 652.3,
-   "title": "Associate (Graduate) Developer",
-   "uid": "greenhouse:thoughtworksreferral:8333236"
-  },
-  {
-   "closed_at": 1795666981,
-   "company": "Sonos",
-   "hours_open": 1.2,
-   "title": "Junior Software Development Engineer - Web",
-   "uid": "simplify:listings:7b405193-1043-4b1d-81b4-45ecafc82cc5"
-  },
-  {
-   "closed_at": 1795666981,
-   "company": "roche",
-   "hours_open": 107.6,
-   "title": "2027 Summer Intern - Microfluidic Systems Integration Research",
-   "uid": "workday:roche.wd3/roche-ext:XMLNAME-2027-Summer-Intern---Microfluidic-Systems-Integration-Research_202611-129392"
-  },
-  {
-   "closed_at": 1795666981,
-   "company": "tandemdiabetes",
-   "hours_open": 107.6,
-   "title": "Embedded Software Engineer I",
-   "uid": "workday:tandemdiabetes.wd12/tandemdiabetes:Embedded-Software-Engineer-I_JR101708-1"
-  },
-  {
-   "closed_at": 1795666981,
-   "company": "symbotic",
-   "hours_open": 107.6,
-   "title": "Intern- Software Engineer",
-   "uid": "workday:symbotic.wd504/Symbotic:Software-Engineer_R7963"
-  },
-  {
-   "closed_at": 1795666981,
-   "company": "rockwellautomation",
-   "hours_open": 107.6,
-   "title": "Intern, Software Developer/Engineering",
-   "uid": "workday:rockwellautomation.wd1/External-Rockwell-Automation-Early-Careers:Intern--Software-Developer-Engineering_R26-8666-1"
-  },
-  {
-   "closed_at": 1795666981,
-   "company": "relx",
-   "hours_open": 516.3,
-   "title": "Tech Accelerate Graduate Program - Software Engineer I",
-   "uid": "workday:relx.wd3/RiskSolutions:Tech-Accelerate-Graduate-Program_R120836"
-  },
-  {
-   "closed_at": 1795666981,
-   "company": "rockwellautomation",
-   "hours_open": 41.3,
-   "title": "Intern, Software Engineer",
-   "uid": "workday:rockwellautomation.wd1/External-Rockwell-Automation-Early-Careers:Intern--Software-Engineer_R26-5303-1"
-  },
-  {
-   "closed_at": 1795666981,
-   "company": "selinc",
-   "hours_open": 1979.9,
-   "title": "Power Engineer Intern",
-   "uid": "workday:selinc.wd1/SEL:Power-Engineer-Intern_2026-21156"
-  },
-  {
-   "closed_at": 1795666981,
-   "company": "snc",
-   "hours_open": 41.3,
-   "title": "Software Engineer I",
-   "uid": "workday:snc.wd1/snc_external_career_site:Software-Engineer-I_R0031455"
-  },
-  {
-   "closed_at": 1795666981,
-   "company": "snc",
-   "hours_open": 41.3,
-   "title": "Project Engineer I",
-   "uid": "workday:snc.wd1/snc_external_career_site:Project-Engineer-I_R0031419"
-  },
-  {
-   "closed_at": 1795666981,
-   "company": "Arya Health",
-   "hours_open": 2021.3,
-   "title": "software development programmer",
-   "uid": "jobbank:junior programmer:50148592"
-  },
-  {
    "closed_at": 1795666981,
    "company": "rockwellautomation",
    "hours_open": 1425.3,
@@ -5599,8 +5340,267 @@
    "hours_open": 175.7,
    "title": "cloud administrator",
    "uid": "jobbank:cloud administrator:50794188"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "sironamedical",
+   "hours_open": 1723.4,
+   "title": "Application Support Specialist - Overnight M-F",
+   "uid": "greenhouse:sironamedical:4731579005"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "babelstreet",
+   "hours_open": 285.6,
+   "title": "Mission Engineer",
+   "uid": "greenhouse:babelstreet:8395415"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "sharkninjaoperatingllc",
+   "hours_open": 283.5,
+   "title": "Associate Product Developer - Robots",
+   "uid": "greenhouse:sharkninjaoperatingllc:4729918006"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "sharkninjaoperatingllc",
+   "hours_open": 283.5,
+   "title": "Spring 2027: Product Performance Test Engineer Co-op (January through June)",
+   "uid": "greenhouse:sharkninjaoperatingllc:4726164006"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "undercontrolroboticsinc",
+   "hours_open": 283.3,
+   "title": "Project Engineer",
+   "uid": "greenhouse:undercontrolroboticsinc:4487242009"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "lightmatter",
+   "hours_open": 672.2,
+   "title": "Embedded Software Engineer",
+   "uid": "greenhouse:lightmatter:5467063008"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "City of Calgary",
+   "hours_open": 55.5,
+   "title": "applications analyst - computer systems",
+   "uid": "jobbank:systems analyst:50836764"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "Quisitive",
+   "hours_open": 283.5,
+   "title": "information security analyst",
+   "uid": "jobbank:information security analyst:50770162"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "City of Vernon",
+   "hours_open": 293.9,
+   "title": "applications analyst - computer systems",
+   "uid": "jobbank:systems analyst:50763294"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "Honeywell Aerospace",
+   "hours_open": 293.9,
+   "title": "Software Engineer 1",
+   "uid": "simplify:listings:f0885220-6817-4024-8e1b-6c94e820f385"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "relativity",
+   "hours_open": 1298.5,
+   "title": "Factory Test Technical Specialist I - 1st Shift",
+   "uid": "greenhouse:relativity:8881418002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "stripe",
+   "hours_open": 1560.3,
+   "title": "Machine Learning Engineer, Growth Platform",
+   "uid": "greenhouse:stripe:8224915"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "knowbe4",
+   "hours_open": 2077.3,
+   "title": "Sales Engineer (LATAM) (Remote)",
+   "uid": "greenhouse:knowbe4:8673949002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "Cadence Design Systems",
+   "hours_open": 2148.0,
+   "title": "Software Engineer New Grad",
+   "uid": "simplify:listings:744bd093-3680-4a50-a5b9-ded493ae37f6"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "66degrees",
+   "hours_open": 19.9,
+   "title": "Cloud Engineer - Google Cloud Platform",
+   "uid": "greenhouse:66degrees:6275567004"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "spacex",
+   "hours_open": 180.8,
+   "title": "Data Engineer, Hardware Reliability (Starlink)",
+   "uid": "greenhouse:spacex:8957339002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "spacex",
+   "hours_open": 283.3,
+   "title": "Power Generation Engineer",
+   "uid": "greenhouse:spacex:8944934002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "systemstechnologyresearch",
+   "hours_open": 1130.2,
+   "title": "Software Engineer",
+   "uid": "greenhouse:systemstechnologyresearch:4717545006"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "rocketlab",
+   "hours_open": 1141.9,
+   "title": "Junior Ground Systems Engineer - Instrumentation & Control",
+   "uid": "greenhouse:rocketlab:8034180003"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "rocketlab",
+   "hours_open": 1361.0,
+   "title": "HITL Engineer I",
+   "uid": "greenhouse:rocketlab:8015149003"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "rocketlab",
+   "hours_open": 1723.7,
+   "title": "Software Engineer - Neutron Flight Safety Systems",
+   "uid": "greenhouse:rocketlab:7862983003"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "spacex",
+   "hours_open": 1987.6,
+   "title": "Ground Network Specialist (Starlink)",
+   "uid": "greenhouse:spacex:8743269002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "rocketlab",
+   "hours_open": 1551.9,
+   "title": "IT Systems Engineer - Launch (Linux)",
+   "uid": "greenhouse:rocketlab:7968936003"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "General Dynamics Mission Systems",
+   "hours_open": 2196.0,
+   "title": "Software Engineer - Entry Level",
+   "uid": "simplify:listings:2af5ac17-a498-44a7-829b-c3147a8a150b"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "spacex",
+   "hours_open": 2135.9,
+   "title": "Software Engineer (Application Software)",
+   "uid": "greenhouse:spacex:8731256002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "spacex",
+   "hours_open": 2159.4,
+   "title": "Propulsion Build Engineer (Starship)",
+   "uid": "greenhouse:spacex:8721585002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "spacex",
+   "hours_open": 2159.4,
+   "title": "Security Software Engineer (Starlink)",
+   "uid": "greenhouse:spacex:8719865002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "spacex",
+   "hours_open": 2159.4,
+   "title": "Software Engineer, Simulation",
+   "uid": "greenhouse:spacex:8695142002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "spacex",
+   "hours_open": 2159.4,
+   "title": "Mechanical Development Test Engineer, Satellites (Starlink)",
+   "uid": "greenhouse:spacex:8697586002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "spacex",
+   "hours_open": 180.8,
+   "title": "Fire Protection Engineer ",
+   "uid": "greenhouse:spacex:8958369002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "spacex",
+   "hours_open": 2135.9,
+   "title": "Full Stack Software Engineer, Internal Systems - Memphis",
+   "uid": "greenhouse:spacex:8686286002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "spacex",
+   "hours_open": 2159.4,
+   "title": "Aviation Development Engineer (Starlink)",
+   "uid": "greenhouse:spacex:8646256002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "spacex",
+   "hours_open": 2135.9,
+   "title": "Full Stack Software Engineer (Application Software)",
+   "uid": "greenhouse:spacex:8639573002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "spacex",
+   "hours_open": 2159.4,
+   "title": "Data Engineer (Starlink Go-To-Market)",
+   "uid": "greenhouse:spacex:8637472002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "spacex",
+   "hours_open": 283.3,
+   "title": "Data Engineer (Starlink)",
+   "uid": "greenhouse:spacex:8920514002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "spacex",
+   "hours_open": 2135.9,
+   "title": "Application Software Engineer - Memphis",
+   "uid": "greenhouse:spacex:8611191002"
+  },
+  {
+   "closed_at": 1796228492,
+   "company": "accenturefederalservices",
+   "hours_open": 697.7,
+   "title": "Cloud Platform Engineer",
+   "uid": "greenhouse:accenturefederalservices:4645123006"
   }
  ],
- "count": 800,
- "updated_at": 1796207585
+ "count": 837,
+ "updated_at": 1796228494
 }
