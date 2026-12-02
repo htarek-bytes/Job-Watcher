@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1795649654,
-   "company": "f7d8749a-72d6-407c-bf98-292ea630c73a",
-   "hours_open": 672.8,
-   "title": "Associate Engineer, Manufacturing",
-   "uid": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:204cdd27-385e-4238-b9f1-503cb1c674fa"
-  },
-  {
-   "closed_at": 1795649654,
    "company": "relay",
    "hours_open": 1998.6,
    "title": "Frontend Developer (React, TypeScript)",
@@ -5599,8 +5592,15 @@
    "hours_open": 848.9,
    "title": "Embedded Software Engineer",
    "uid": "ashby:swarmaero:3e76efa2-aca7-46c1-8b03-b4e04ee51b25"
+  },
+  {
+   "closed_at": 1796206794,
+   "company": "Bertram Place",
+   "hours_open": 175.7,
+   "title": "cloud administrator",
+   "uid": "jobbank:cloud administrator:50794188"
   }
  ],
- "count": 805,
- "updated_at": 1796201732
+ "count": 801,
+ "updated_at": 1796206795
 }
