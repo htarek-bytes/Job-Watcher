@@ -1,762 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1796291846,
-   "company": "Avalore, LLC",
-   "hours_open": 2177.0,
-   "title": "Systems Engineer",
-   "uid": "workable:avalore:D96DEC462B"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Avalore, LLC",
-   "hours_open": 2177.0,
-   "title": "Training & Development Specialist",
-   "uid": "workable:avalore:0626868659"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Avalore, LLC",
-   "hours_open": 2177.0,
-   "title": "UI/UX Engineer/Designer",
-   "uid": "workable:avalore:326A158034"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "General Dynamics Missions System International",
-   "hours_open": 2094.9,
-   "title": " Solutions Engineering, IT",
-   "uid": "smartrecruiters:GDMSI:744000145615878"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Avalore, LLC",
-   "hours_open": 2177.0,
-   "title": "AI/ML Engineer",
-   "uid": "workable:avalore:236521B2C0"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Prosync",
-   "hours_open": 971.7,
-   "title": "Security Specialist I",
-   "uid": "workable:prosync:9F7435E34B"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "reply",
-   "hours_open": 887.1,
-   "title": "Industry 4.0 Engineer",
-   "uid": "lever:reply:77d1b33a-b294-4fc0-a707-e496058bbc3f"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "morsecorp",
-   "hours_open": 963.4,
-   "title": "Security Administrator ",
-   "uid": "greenhouse:morsecorp:7820458003"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Saalex",
-   "hours_open": 1875.6,
-   "title": "Journeyman Network and Computer Systems Administrator",
-   "uid": "workable:saalex:72CAD05F12"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 2205.0,
-   "title": "Network Engineer 1",
-   "uid": "lever:wyetechllc:46826199-66e6-46d3-b794-25389bfdb4cc"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "xai",
-   "hours_open": 300.9,
-   "title": "Security Engineer, GRC Fintech & Financial Services",
-   "uid": "greenhouse:xai:5198194007"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "InterImage",
-   "hours_open": 2094.9,
-   "title": "System Solutions Engineer",
-   "uid": "workable:interimage:25B558F183"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2177.0,
-   "title": "Platform Engineer - Identity Infrastructure",
-   "uid": "lever:palantir:721fe5ca-73b8-4223-826e-93a528194821"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 2177.0,
-   "title": "Platform Engineer (Hybrid) - 27676",
-   "uid": "lever:wyetechllc:4b323e3f-269b-446e-a216-4c862ef4385a"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2177.0,
-   "title": "Software Engineer - Edge AI Systems",
-   "uid": "lever:palantir:67110929-adea-41c3-851a-8882e222d9e4"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 2177.0,
-   "title": "Platform Engineer (Hybrid) - 27786",
-   "uid": "lever:wyetechllc:ccc4a57d-c2b8-41f2-aa7e-70db415e1456"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 2177.0,
-   "title": "DevOps Engineer - 27616",
-   "uid": "lever:wyetechllc:a42dc145-d7a2-4dda-b5e0-915319079688"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Saalex",
-   "hours_open": 1875.6,
-   "title": "Junior Computer Programmer",
-   "uid": "workable:saalex:B7D9564ADC"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Saalex",
-   "hours_open": 1875.6,
-   "title": "Junior Surveillance Systems Engineer",
-   "uid": "workable:saalex:EEE78C89A9"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2205.0,
-   "title": "Forward Deployed Software Engineer, New Grad - Intel, US Government",
-   "uid": "lever:palantir:fbca0358-083a-4222-bdbb-3bd729b48382"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Arondite",
-   "hours_open": 2189.7,
-   "title": "Deployed Software Engineer (New Grad)",
-   "uid": "workable:arondite:5C5C551ADA"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "andurilindustries",
-   "hours_open": 1670.7,
-   "title": "Product Test Engineer",
-   "uid": "greenhouse:andurilindustries:5111123007"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 2177.0,
-   "title": "Software Engineer (Hybrid) - 29037",
-   "uid": "lever:wyetechllc:4febaa19-39c1-45c8-9776-7da75741bcab"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 2177.0,
-   "title": "Platform Engineer (Hybrid) - 26835",
-   "uid": "lever:wyetechllc:e9a6e451-e9ed-4cac-9e6d-ac16bb8dcadf"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 2177.0,
-   "title": "Platform Engineer (Hybrid) - 27674",
-   "uid": "lever:wyetechllc:27770941-c2a4-4c91-99c2-84105f924bd9"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 2177.0,
-   "title": "Platform Engineer (Hybrid) - 28016",
-   "uid": "lever:wyetechllc:66a5b341-27a9-42d7-a76e-7558e62ba74c"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Saalex",
-   "hours_open": 1875.6,
-   "title": "Cybersecurity Engineer I",
-   "uid": "workable:saalex:7EC6013170"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Saalex",
-   "hours_open": 1875.6,
-   "title": "Field Service Engineer I",
-   "uid": "workable:saalex:687596275A"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Saalex",
-   "hours_open": 1875.6,
-   "title": "Network Engineer I",
-   "uid": "workable:saalex:157AAA6F30"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Saalex",
-   "hours_open": 1875.6,
-   "title": "System Administrator I",
-   "uid": "workable:saalex:E0F617B2F4"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Saalex",
-   "hours_open": 1875.6,
-   "title": "Systems Engineer I",
-   "uid": "workable:saalex:245BFB87D7"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 2205.0,
-   "title": "System Engineer 1",
-   "uid": "lever:wyetechllc:66e3bccd-e2dc-45ea-a567-c1ae4834a4f1"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 1863.6,
-   "title": "Information Security Engineer - Insider Risk",
-   "uid": "lever:palantir:b0e1823a-fbe7-4c9d-a4d3-a1e738db2589"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "agile-defense",
-   "hours_open": 735.2,
-   "title": "Software Engineer",
-   "uid": "lever:agile-defense:a65bd26e-7b3e-4a95-b57d-5d722ced8176"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "synergyecp",
-   "hours_open": 2174.1,
-   "title": "Power Platform Developer",
-   "uid": "lever:synergyecp:09227bf0-83b4-4fc9-8e2a-172aeef4acc4"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "xai",
-   "hours_open": 2165.0,
-   "title": "Infrastructure Security Engineer",
-   "uid": "greenhouse:xai:5090998007"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2189.3,
-   "title": "Year at Palantir - Software Engineer, Internship",
-   "uid": "lever:palantir:655f9937-a4ce-4e7d-80e2-a6659af07329"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2189.3,
-   "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
-   "uid": "lever:palantir:5c4c65c5-77da-4d36-856c-4ade87631019"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2189.3,
-   "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
-   "uid": "lever:palantir:75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 2205.0,
-   "title": "Agile Developer 1",
-   "uid": "lever:wyetechllc:1386ac36-e8fe-4615-a184-c9548023601b"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 2177.0,
-   "title": "Software Engineer",
-   "uid": "lever:wyetechllc:d2bfed19-a281-45fa-a173-07f3643b0d47"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "sprymethods",
-   "hours_open": 2174.1,
-   "title": "Cloud Engineer (Mid)",
-   "uid": "lever:sprymethods:a338dccb-e64a-4e53-831e-d47f56cb3de9"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 2205.0,
-   "title": "CNO Analyst/Programmer 1",
-   "uid": "lever:wyetechllc:fc876ce9-0302-4266-b114-922eea3c75eb"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 2177.0,
-   "title": "CNO Analyst/Programmer 0",
-   "uid": "lever:wyetechllc:e0670581-cfb1-4400-be91-8813416f95ca"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2177.0,
-   "title": "Software Engineer - Defense Applications",
-   "uid": "lever:palantir:c288bb43-3c63-4557-bd96-600ef0d1b7a6"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "xai",
-   "hours_open": 1007.8,
-   "title": "Security Engineer, GRC Frameworks & AI Governance",
-   "uid": "greenhouse:xai:5007261007"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2177.0,
-   "title": "Software Engineer - Core Interfaces",
-   "uid": "lever:palantir:3b4ae28e-c4f2-4654-83b4-64366bfe72fa"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 1876.8,
-   "title": "Software Engineer 1",
-   "uid": "lever:wyetechllc:b49f02db-cdd4-41f3-9036-50cf9c2ad86f"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2177.0,
-   "title": "Platform Intelligence Engineer",
-   "uid": "lever:palantir:a753a9e7-a361-426b-9c25-3cf2488c1730"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 1876.8,
-   "title": "Information Systems Security Officer 1",
-   "uid": "lever:wyetechllc:a93d5107-a528-48a2-8474-34490893b9eb"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2205.0,
-   "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
-   "uid": "lever:palantir:701a9307-0619-45d3-b077-cabe9897cd12"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Avalore, LLC",
-   "hours_open": 2189.7,
-   "title": "Software Engineer, Level 1",
-   "uid": "workable:avalore:E58EE9FF24"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Avalore, LLC",
-   "hours_open": 2189.7,
-   "title": "System Engineer, Level 1",
-   "uid": "workable:avalore:21C454DF00"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 2205.0,
-   "title": "Test Engineer 1",
-   "uid": "lever:wyetechllc:a00a1955-60ec-4db1-bede-97dddb6890b2"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "wyetechllc",
-   "hours_open": 1886.9,
-   "title": "Cloud Software Engineer 1",
-   "uid": "lever:wyetechllc:3e55509d-619b-43d2-836a-0830b8ad5f92"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2177.0,
-   "title": "Forward Deployed Software Engineer  - Edge Autonomous Systems",
-   "uid": "lever:palantir:27bf5707-96fa-460e-8a5b-53bc192ca87b"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "xai",
-   "hours_open": 2165.0,
-   "title": "IT Systems Engineer",
-   "uid": "greenhouse:xai:4871633007"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "xai",
-   "hours_open": 2165.0,
-   "title": "Software Engineer, Platform Security",
-   "uid": "greenhouse:xai:4835611007"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2189.3,
-   "title": "Software Engineer, Internship - Production Infrastructure",
-   "uid": "lever:palantir:3ab9e715-1ea9-4c6c-ad50-7340eac14e86"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2205.0,
-   "title": "Software Engineer, New Grad - Production Infrastructure",
-   "uid": "lever:palantir:15844944-fb69-4b57-9531-e988650b20c6"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2189.3,
-   "title": "Software Engineer, Internship - Infrastructure",
-   "uid": "lever:palantir:f221738b-e97c-4ce3-a12a-17ada2b855e4"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2205.0,
-   "title": "Software Engineer, New Grad - Infrastructure",
-   "uid": "lever:palantir:7d75bed5-45d8-4876-840a-2d92ea79c98d"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2205.0,
-   "title": "Software Engineer, New Grad - Defense",
-   "uid": "lever:palantir:18d901fc-93bb-4d18-9f04-c72031e20d79"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2177.0,
-   "title": "Forward Deployed Engineer - Mixed Reality",
-   "uid": "lever:palantir:96a0ce26-cf84-4fa8-934b-acc4363620b2"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2189.3,
-   "title": "Software Engineer, Internship - Defense Tech",
-   "uid": "lever:palantir:8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2177.0,
-   "title": "Full Stack Software Engineer - Application Development",
-   "uid": "lever:palantir:2da4be12-bc7a-4950-87db-e9d68d955ff7"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2177.0,
-   "title": "Web Application Developer - Defense",
-   "uid": "lever:palantir:96e4295f-3af7-48e5-a2c8-74622eaf5587"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2177.0,
-   "title": "Mixed Reality Developer",
-   "uid": "lever:palantir:74aed644-d963-4c5d-b7a0-149bc35f9c50"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "orbaerospace",
-   "hours_open": 2174.1,
-   "title": "AeroMechanical/Composite Structures Engineer",
-   "uid": "lever:orbaerospace:eb2faa38-8a80-49a3-a924-b2c09f7b6d46"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2177.0,
-   "title": "Software Engineer - Developer Productivity",
-   "uid": "lever:palantir:3c84af24-b7aa-483e-b2c3-e1d83494fe15"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2189.3,
-   "title": "Information Security Engineer, Internship",
-   "uid": "lever:palantir:ef725594-42dd-4f0d-ba8e-df8179dbc6cb"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2205.0,
-   "title": "Forward Deployed Software Engineer, New Grad - US Government",
-   "uid": "lever:palantir:cbe90327-3e6e-451c-a54c-1d3cbcef5aeb"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 300.6,
-   "title": "Supply Chain Security Analyst",
-   "uid": "lever:palantir:26c63e91-64bb-4a9d-8b24-f51754bffb83"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2189.3,
-   "title": "Software Engineer, Internship",
-   "uid": "lever:palantir:373eb939-6f57-4836-8479-be79a5e07249"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "palantir",
-   "hours_open": 2205.0,
-   "title": "Software Engineer, New Grad",
-   "uid": "lever:palantir:94984771-0704-446c-88c6-91ce748f6d92"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Amazon",
-   "hours_open": 297.6,
-   "title": "Software Development Engineer, Network Operations",
-   "uid": "amazon:amazon:10607608"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "cisco",
-   "hours_open": 73.1,
-   "title": "Leader, Solutions Engineer- Splunk PBST - Military Defense",
-   "uid": "workday:cisco.wd5/cisco_careers:Leader--Solutions-Engineer--Splunk-PBST---Military-Defense_2032151-1"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "Maarut",
-   "hours_open": 132.6,
-   "title": "software developer",
-   "uid": "jobbank:entry level software developer:50817186"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "cboe",
-   "hours_open": 1219.7,
-   "title": "Software Engineer Intern (C++)",
-   "uid": "workday:cboe.wd1/External_Career_CBOE:Software-Engineer-Intern--C---_R-4726"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "dentsuaegis",
-   "hours_open": 225.3,
-   "title": "Data & Solutions Engineer",
-   "uid": "workday:dentsuaegis.wd3/DAN_GLOBAL:Data---Solutions-Engineer_R1135294"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "cdk",
-   "hours_open": 2096.1,
-   "title": "Payments Solutions Engineer",
-   "uid": "workday:cdk.wd1/CDK:Payments-Sales-Engineer_JR9247-1"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "cai",
-   "hours_open": 1219.7,
-   "title": "GIS Software Developer Intern",
-   "uid": "workday:cai.wd5/computer_aid:Software-Developer-Intern_R8554"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "compassion",
-   "hours_open": 257.7,
-   "title": "2027 Summer Internship - Data and Software Engineering",
-   "uid": "workday:compassion.wd5/compassioncareers:XMLNAME-2027-Summer-Internship---Data-and-Software-Engineering_R8840"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "cox",
-   "hours_open": 257.7,
-   "title": "Entry Level Software Engineer - Atlanta, GA",
-   "uid": "workday:cox.wd1/Cox_External_Career_Site_1:Entry-Level-Software-Engineer---Atlanta--GA_R202680858-1"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "costar",
-   "hours_open": 1910.6,
-   "title": "Security Engineer Intern - Richmond, VA",
-   "uid": "workday:costar.wd1/Costar_Campus:Security-Engineer-Intern---Richmond--VA_R39726"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "cdk",
-   "hours_open": 258.6,
-   "title": "Associate Software Engineer",
-   "uid": "workday:cdk.wd1/CDK:Associate-Software-Engineer_JR9345-1"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "dentsuaegis",
-   "hours_open": 257.7,
-   "title": "Junior Salesforce Developer",
-   "uid": "workday:dentsuaegis.wd3/DAN_GLOBAL:Junior-Salesforce-Developer_R1136654"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "ccf",
-   "hours_open": 73.1,
-   "title": "New Grad RN Resident - Med Surg, Telemetry and Clinical Decision Units",
-   "uid": "workday:ccf.wd1/ClevelandClinicCareers:New-Grad-RN-Resident---Med-Surg--Telemetry-and-Clinical-Decision-Units_360641"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "centricsoftware",
-   "hours_open": 1351.2,
-   "title": "PostgreSQL Database Administrator (Production DBA)",
-   "uid": "workday:centricsoftware.wd501/Centric:PostgreSQL-Database-Administrator--Production-DBA-_JR192"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "dmainc",
-   "hours_open": 971.8,
-   "title": "Workday Solutions Engineer",
-   "uid": "workday:dmainc.wd5/dma:Workday-Solutions-Engineer_REQ743"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "curtisswright",
-   "hours_open": 880.9,
-   "title": "Bolting Solutions Sales Engineer",
-   "uid": "workday:curtisswright.wd1/cw_external_career_site:Bolting-Solutions-Sales-Engineer_JR14054-1"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "cat",
-   "hours_open": 2202.2,
-   "title": "2027 Entry Level Gas Turbine Product Engineer (GTPE)",
-   "uid": "workday:cat.wd5/solarturbines:XMLNAME-2027-Entry-Level-Gas-Turbine-Product-Engineer--GTPE-_R0000382291"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "cat",
-   "hours_open": 2202.2,
-   "title": "2027 Entry Level Suppler Technical Engineer ",
-   "uid": "workday:cat.wd5/solarturbines:XMLNAME-2027-Entry-Level-Suppler-Technical-Engineer-_R0000383122"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "cboe",
-   "hours_open": 1292.4,
-   "title": "Linux Engineer Intern",
-   "uid": "workday:cboe.wd1/External_Career_CBOE:Linux-Engineer-Intern_R-4661"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "cboe",
-   "hours_open": 1292.4,
-   "title": "Software Engineer Intern",
-   "uid": "workday:cboe.wd1/External_Career_CBOE:Software-Engineer-Intern_R-4654"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "cboe",
-   "hours_open": 1188.9,
-   "title": "Data Pipeline Engineer Intern",
-   "uid": "workday:cboe.wd1/External_Career_CBOE:Data-Pipeline-Engineer-Intern_R-4738"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "chevron",
-   "hours_open": 2181.6,
-   "title": "2026-2027 Information Technology - Software Engineer - Intern",
-   "uid": "workday:chevron.wd5/University:XMLNAME-2026-2027-Information-Technology---Software-Engineer---Intern_R000072398-1"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "chevron",
-   "hours_open": 2181.6,
-   "title": "2026-2027 Petroleum Engineer Intern",
-   "uid": "workday:chevron.wd5/University:XMLNAME-2026-2027-Petroleum-Engineer-Intern_R000072407"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "cisive",
-   "hours_open": 289.9,
-   "title": "Software Development Intern",
-   "uid": "workday:cisive.wd108/Cisive:Software-Development-Intern_JR100290"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "campbellsoup",
-   "hours_open": 2183.5,
-   "title": "Data Engineer, DA&AI Co-Op",
-   "uid": "workday:campbellsoup.wd5/externalcareers_globalsite:Data-Engineer--DA-AI-Co-Op_Req-65838"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "campbellsoup",
-   "hours_open": 2183.5,
-   "title": "Modeling and Visualization Engineer Co-Op",
-   "uid": "workday:campbellsoup.wd5/externalcareers_globalsite:Modeling-and-Visualization-Engineer-Co-Op_Req-65846"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "Palantir",
-   "hours_open": 1064.9,
-   "title": "Software Engineer New Grad - Query Engines",
-   "uid": "simplify:listings:814742fa-a084-4b5c-8a86-88b5c02f9b2f"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "crowe",
-   "hours_open": 1430.7,
-   "title": "Machine Learning Software Engineer 1",
-   "uid": "workday:crowe.wd12/external_careers:Machine-Learning-Software-Engineer-1_R-71006"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "Palantir",
-   "hours_open": 2214.8,
-   "title": "Software Engineer New Grad - Defense",
-   "uid": "simplify:listings:057e0386-1d1a-425c-b6a6-d6e3374a3d52"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "Palantir",
-   "hours_open": 2214.8,
-   "title": "Forward Deployed Software Engineer New Grad - Commercial",
-   "uid": "simplify:listings:267d5473-4baf-4bba-ba9c-ccd65a1c0e30"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "Palantir",
-   "hours_open": 2214.8,
-   "title": "Software Engineer New Grad",
-   "uid": "simplify:listings:7e134007-3fa8-4732-84ca-e7119c8f4116"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "Palantir",
-   "hours_open": 2214.8,
-   "title": "Privacy & Civil Liberties Engineer New Grad",
-   "uid": "simplify:listings:6f509f3e-5e63-482f-8eb9-7847a0c9d9b6"
-  },
-  {
-   "closed_at": 1796295952,
-   "company": "copart",
-   "hours_open": 289.9,
-   "title": "Software Engineering Intern",
-   "uid": "workday:copart.wd12/copart:Software-Engineering-Intern_JR112593"
-  },
-  {
    "closed_at": 1796301843,
    "company": "ecolab",
    "hours_open": 226.9,
@@ -5599,8 +4843,764 @@
    "hours_open": 2207.8,
    "title": "Technical Operations Engineer, Counter Intrusion ",
    "uid": "greenhouse:andurilindustries:5021806007"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "maya-htt",
+   "hours_open": 242.1,
+   "title": "NX CAD application engineer",
+   "uid": "ashby:maya-htt:76048989-c135-4a31-b967-4cc4dee3e169"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "keplar",
+   "hours_open": 313.7,
+   "title": "Software Engineer, Recent Grad",
+   "uid": "ashby:keplar:9da9bb8e-d7f1-4247-b6da-8392ebc852bd"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "harvey",
+   "hours_open": 345.8,
+   "title": "Legal Engineer",
+   "uid": "ashby:harvey:eab239f7-11b5-4033-aa51-001a5423e7e1"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "kalshi",
+   "hours_open": 202.0,
+   "title": "Security Engineer",
+   "uid": "ashby:kalshi:6effc9f0-068c-4cea-a255-35fcb801b10c"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "handshake",
+   "hours_open": 209.3,
+   "title": "Platform Engineer",
+   "uid": "ashby:handshake:750f5aaf-0e97-4aa0-8778-418d5e0c9e86"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "harvey",
+   "hours_open": 242.5,
+   "title": "Legal Engineer (Asset Management) ",
+   "uid": "ashby:harvey:cd88164d-613a-4e99-9f73-edeedcf2cc3a"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "kira",
+   "hours_open": 313.7,
+   "title": "Software Engineer (Frontend Focus)",
+   "uid": "ashby:kira:dcda6f09-1818-43e2-b2f5-e24d116339a8"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "handshake",
+   "hours_open": 316.9,
+   "title": "Forward Deployed Engineer ",
+   "uid": "ashby:handshake:52be2db3-794d-466e-b3be-cae5d1ab5232"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "mercor",
+   "hours_open": 2210.8,
+   "title": "Product Engineer, Talent Experience",
+   "uid": "ashby:mercor:03662092-4f6b-4c82-8d6d-5e7e839c31d7"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "kira",
+   "hours_open": 345.8,
+   "title": "Software Engineer (Entry Level)",
+   "uid": "ashby:kira:d92f1ac9-1abb-448c-b039-22643d9bb8a7"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "kira",
+   "hours_open": 345.8,
+   "title": "Software Engineering Intern (Winter '27)",
+   "uid": "ashby:kira:9d275e39-e62b-4ee6-9625-97a3ca6b88fe"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "kayak",
+   "hours_open": 345.8,
+   "title": "JAVA Software Engineer, Flights",
+   "uid": "ashby:kayak:8ee20bcc-9bce-4392-99da-ebe82ccf0a83"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "liveview-technologies",
+   "hours_open": 1600.5,
+   "title": "Hardware Quality Engineer",
+   "uid": "ashby:liveview-technologies:78dd9867-abaf-48a1-8dd2-8f76b7ecea96"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "mercor",
+   "hours_open": 345.8,
+   "title": "Software Engineer, Discovery",
+   "uid": "ashby:mercor:5ece408b-0741-4917-a3f7-27d5acb25d57"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "kira",
+   "hours_open": 345.8,
+   "title": "Software Engineer (Backend, Infrastructure Focus)",
+   "uid": "ashby:kira:a9f0c04c-a091-426c-b0c1-0ec93d3ad824"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "kalshi",
+   "hours_open": 345.8,
+   "title": "Trading Systems Analyst",
+   "uid": "ashby:kalshi:95c9e8d7-493b-4dcf-91b5-02e47732a626"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "litellm",
+   "hours_open": 345.8,
+   "title": "ML Engineer",
+   "uid": "ashby:litellm:ee96c797-fb2b-4f91-9639-6017ae73c34c"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "ibotta",
+   "hours_open": 345.8,
+   "title": "Analytics Engineer",
+   "uid": "ashby:ibotta:d1ad9f8d-564a-4859-8e8c-fa2c05485627"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "kalshi",
+   "hours_open": 345.8,
+   "title": "Software Engineer, Marketing",
+   "uid": "ashby:kalshi:49734bb7-ca1f-40fe-a5cf-27ccb8f70c6e"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "mercor",
+   "hours_open": 345.8,
+   "title": "Software Engineer, Applied AI - Systems",
+   "uid": "ashby:mercor:6d1de461-c08d-419c-96cf-ed38083e0976"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "humanoid",
+   "hours_open": 750.8,
+   "title": "Test and Validation Engineer - Contract",
+   "uid": "ashby:humanoid:e5256a33-7ae1-497e-8c44-daa3ebe6e68b"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "maya-htt",
+   "hours_open": 842.6,
+   "title": "AI solutions developer",
+   "uid": "ashby:maya-htt:8b8a7250-7015-4b8f-b3e3-509a31a55a9d"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 1221.1,
+   "title": "AI Benchmark Engineer | Native Language Specialist - French (Canada) - Remote",
+   "uid": "ashby:lilt-production:a5471cd0-5afb-4f4b-ab2f-84801243dfed"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "highlightta",
+   "hours_open": 1203.9,
+   "title": "Systems Administrator",
+   "uid": "ashby:highlightta:432f529f-5755-4aba-a385-1939154cb77a"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "Veradigm",
+   "hours_open": 91.9,
+   "title": "Associate Software Engineer",
+   "uid": "simplify:listings:b3f9a6f8-30fd-40f3-8980-0d58e1596b88"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "Nuvei",
+   "hours_open": 264.1,
+   "title": "Client Solution Engineer",
+   "uid": "workable:nuvei:759E05B255"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "harvey",
+   "hours_open": 345.8,
+   "title": "Associate Legal Engineer",
+   "uid": "ashby:harvey:ac406ea9-bd7f-4a50-9341-8370ceca3949"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "Amazon",
+   "hours_open": 264.1,
+   "title": "Robotics Software Engineer, Data Center Robotics",
+   "uid": "amazon:amazon:10612129"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "Amazon",
+   "hours_open": 244.6,
+   "title": "Embedded Software Engineer, Annapurna Ml Software",
+   "uid": "amazon:amazon:10612795"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "handshake",
+   "hours_open": 822.7,
+   "title": "Software Engineer I, Promotions",
+   "uid": "ashby:handshake:c2cea12b-4dba-4782-ac2d-279c6865a4b7"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "mercor",
+   "hours_open": 887.2,
+   "title": "Research Engineer, Intern – Benchmarking",
+   "uid": "ashby:mercor:2b1a4fd9-300d-4ae9-b5c8-eacba99bf4ae"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "mercor",
+   "hours_open": 887.2,
+   "title": "Research Engineer Intern - Environments, Data and Post-Training",
+   "uid": "ashby:mercor:049bd532-6fb7-4ae6-85a1-788dd31a14ca"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "madhive",
+   "hours_open": 929.3,
+   "title": "Software Engineer, Financial Systems",
+   "uid": "ashby:madhive:b95e6485-c017-49a0-a966-61f68404279c"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "ibotta",
+   "hours_open": 1001.7,
+   "title": "Data Engineer",
+   "uid": "ashby:ibotta:41d60bfd-7dff-4ad5-afad-a354e8bbcd58"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "maticrobots",
+   "hours_open": 1107.3,
+   "title": "Manufacturing Design Engineer Intern",
+   "uid": "ashby:maticrobots:92a24480-15df-4413-9736-91a4efd5058a"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "maticrobots",
+   "hours_open": 1107.3,
+   "title": "Mechanical Design Engineer Intern",
+   "uid": "ashby:maticrobots:4b9f178f-5346-443d-899e-4d8a76372517"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "marianaminerals",
+   "hours_open": 1163.9,
+   "title": "BIM Design Engineer ",
+   "uid": "ashby:marianaminerals:2839ee03-a819-4e1d-929c-3cedc9ac57c2"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 1221.1,
+   "title": "AI Benchmark Engineer | Native Language Specialist - Dutch - Remote",
+   "uid": "ashby:lilt-production:15612e9a-dffe-4fcf-bdf8-52a770341644"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "flexport",
+   "hours_open": 1581.3,
+   "title": "Solutions Consultant",
+   "uid": "greenhouse:flexport:8241588"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "maticrobots",
+   "hours_open": 2210.8,
+   "title": "Mechanical Design Engineer",
+   "uid": "ashby:maticrobots:bfb0df27-bb17-46a1-919c-afd8c3d09a7d"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 1221.1,
+   "title": "AI Benchmark Engineer | Native Language Specialist - Chinese (Taiwan) - Remote",
+   "uid": "ashby:lilt-production:702c040a-3d67-40dc-9216-d4a2ef3a57d5"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 1221.1,
+   "title": "AI Benchmark Engineer | Native Language Specialist - Chinese (Hong Kong) - Remote",
+   "uid": "ashby:lilt-production:b57bccbe-653c-43bb-a2d2-32c963e8a0eb"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "ibotta",
+   "hours_open": 1755.5,
+   "title": "Information Security Intern",
+   "uid": "ashby:ibotta:bc7c532d-931a-40fb-8c6c-b6939dd98582"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "gingerlabsinc",
+   "hours_open": 1793.4,
+   "title": "Engineer, iOS",
+   "uid": "greenhouse:gingerlabsinc:5429798008"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "ibotta",
+   "hours_open": 2014.2,
+   "title": "Software Engineer Intern ",
+   "uid": "ashby:ibotta:3130669e-16aa-4f63-834d-b83571c8d269"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "apptronik",
+   "hours_open": 1502.5,
+   "title": "Controls Engineer - Actuation",
+   "uid": "greenhouse:apptronik:6188799004"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lgads",
+   "hours_open": 2040.3,
+   "title": "Platform & Infrastructure Engineer",
+   "uid": "ashby:lgads:93a86a27-7436-4307-87dc-2d1c115d97e9"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 2097.0,
+   "title": "AI Benchmark Engineer | Native Language Specialist - Portuguese (Brazil) - Remote",
+   "uid": "ashby:lilt-production:d55b682f-e176-4319-8eaf-063069fd205b"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 2097.0,
+   "title": "AI Benchmark Engineer | Native Language Specialist - German (Switzerland) - Remote",
+   "uid": "ashby:lilt-production:d4f17d71-e6b6-4028-858f-f5795f6cecbf"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 1221.1,
+   "title": "AI Benchmark Engineer | Native Language Specialist - German (Austria) - Remote",
+   "uid": "ashby:lilt-production:59b3ac6d-a327-4162-ad50-78d24614fe43"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 1221.1,
+   "title": "AI Benchmark Engineer | Native Language Specialist - Spanish (Mexico) - Remote",
+   "uid": "ashby:lilt-production:8745bc43-279f-4f09-b33b-7b2cc9309535"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 1221.1,
+   "title": "AI Benchmark Engineer | Native Language Specialist - Spanish (Argentina) - Remote",
+   "uid": "ashby:lilt-production:0bd64c69-00e4-416e-9e78-7d55be42faed"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 1221.1,
+   "title": "AI Benchmark Engineer | Native Language Specialist - French (Belgium) - Remote",
+   "uid": "ashby:lilt-production:0adb1401-e677-4689-8377-a8e042ff18e9"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 1221.1,
+   "title": "AI Benchmark Engineer | Native Language Specialist - French (France) - Remote",
+   "uid": "ashby:lilt-production:1eb85d78-4bb8-4375-85b1-352a7c1fce89"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 1221.1,
+   "title": "AI Benchmark Engineer | Native Language Specialist - Indonesian - Remote",
+   "uid": "ashby:lilt-production:d0ffaaf8-7592-412c-9929-c3e811f98aa5"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "kalshi",
+   "hours_open": 345.8,
+   "title": "Trading Systems Engineer (Affiliated Trading)",
+   "uid": "ashby:kalshi:2f849e14-a1b8-4fae-b983-67a29407dde0"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "handshake",
+   "hours_open": 2206.8,
+   "title": "Forward Deployed Engineer, Enterprise AI",
+   "uid": "ashby:handshake:c91b7ebf-2c69-4d91-809d-a30ea0b9dc18"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "kognitos",
+   "hours_open": 2221.7,
+   "title": "Software Engineer Intern (AI-Native) — Fall 2026",
+   "uid": "ashby:kognitos:a3c5bd4c-f6fb-4eb0-b943-e0e1a1d878c5"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "hyphenate",
+   "hours_open": 888.0,
+   "title": "Software engineering Intern",
+   "uid": "ashby:hyphenate:3ff6e57d-5430-4836-b6f0-19044d8ee6d8"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "hyphenate",
+   "hours_open": 888.0,
+   "title": "Software Engineer (New Grad)",
+   "uid": "ashby:hyphenate:67d0c7d0-fddb-4b8d-aed8-0647337a988e"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "hipp",
+   "hours_open": 2213.8,
+   "title": "Analytics Engineer",
+   "uid": "ashby:hipp:fecbdff1-1368-402b-bb13-a3a266a9ab44"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "koahlabs",
+   "hours_open": 2238.9,
+   "title": "Software Engineer, Early Career",
+   "uid": "ashby:koahlabs:197c931d-3cda-44b3-b26b-470976730808"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "litellm",
+   "hours_open": 2238.9,
+   "title": "Forward Deployed Engineer (New Grad)",
+   "uid": "ashby:litellm:769df1b5-70bb-40fe-b2e2-ef052eb3afa3"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "axon",
+   "hours_open": 1175.3,
+   "title": "Field Deployment Engineer, Counter-UAS (LATAM)",
+   "uid": "greenhouse:axon:7855337003"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "apptronik",
+   "hours_open": 915.2,
+   "title": "Software Engineer - Dexterous Manipulation",
+   "uid": "greenhouse:apptronik:6135687004"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "mercor",
+   "hours_open": 1895.0,
+   "title": "Software Engineer Intern",
+   "uid": "ashby:mercor:de3025e5-10ca-4d55-b688-eff0e647ac8d"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "litellm",
+   "hours_open": 2213.8,
+   "title": "AI Engineer",
+   "uid": "ashby:litellm:6e025e39-6f8a-46bd-91f7-8784d1f5076b"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "medraai",
+   "hours_open": 988.4,
+   "title": "Systems Test Engineer ",
+   "uid": "ashby:medraai:cfaca7f4-d35b-4b5e-a5f4-5dd08abc8b5d"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "incident",
+   "hours_open": 2116.9,
+   "title": "Solutions Engineer",
+   "uid": "ashby:incident:d4381152-47cd-46fb-a760-03937f552ebb"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "maticrobots",
+   "hours_open": 2210.8,
+   "title": "Reliability Design Engineer - Motors, Mechanisms and Electronics",
+   "uid": "ashby:maticrobots:1858e85e-c3be-4d05-9a43-083a84ba3255"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "morse-micro",
+   "hours_open": 1567.6,
+   "title": "Product Quality Engineer I",
+   "uid": "ashby:morse-micro:ca01644b-bb2f-4dda-8ea3-b3c3085e62fc"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "hipp",
+   "hours_open": 2213.8,
+   "title": "Fullstack Engineer",
+   "uid": "ashby:hipp:51d0ec27-511b-4035-9c25-937d6738803b"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "coinbase",
+   "hours_open": 348.3,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:coinbase:7985187"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "illumio",
+   "hours_open": 2206.8,
+   "title": "Full Stack Software Engineer",
+   "uid": "ashby:illumio:823ff2f2-481c-4fc4-a813-a6434b71a1b8"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "mach9",
+   "hours_open": 1521.1,
+   "title": "Solutions Engineer",
+   "uid": "ashby:mach9:e09c4604-583b-424f-9526-9f62f42439de"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "marianaminerals",
+   "hours_open": 2210.8,
+   "title": "Machine Learning Engineer ",
+   "uid": "ashby:marianaminerals:44c92dd6-55f2-4e44-9360-bf4676466dac"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "meticulous",
+   "hours_open": 2210.8,
+   "title": "Forward Deployed Engineer, San Francisco",
+   "uid": "ashby:meticulous:e4f7bc5d-1aac-4ed7-a8c3-b4f96002d416"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "julius",
+   "hours_open": 2238.9,
+   "title": "Software Engineer - Product (New Grad)",
+   "uid": "ashby:julius:5e0b677a-f677-44de-93c6-f7848ab5a8e6"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "maticrobots",
+   "hours_open": 2210.8,
+   "title": "Full Stack Engineer",
+   "uid": "ashby:maticrobots:c39b8952-c5f4-419b-892e-26a8ed7509ae"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 1221.1,
+   "title": "AI Benchmark Engineer | Native Language Specialist  - Chinese Mandarin - Remote",
+   "uid": "ashby:lilt-production:bf512e0a-e388-45ce-b7db-c1c07978e3e9"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "horizon3ai",
+   "hours_open": 345.8,
+   "title": "Commercial Sales Engineer",
+   "uid": "ashby:horizon3ai:419ad5f9-a4e6-41fa-9146-d81f491ee3f9"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 2206.8,
+   "title": "AI Benchmark Engineer | Native Language Specialist - Japanese - Remote",
+   "uid": "ashby:lilt-production:0c8f0bb9-430c-4c99-a5f5-97c944a67a1c"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 1221.1,
+   "title": "AI Benchmark Engineer | Native Language Specialist  - Korean - Remote",
+   "uid": "ashby:lilt-production:efb5375a-8663-45b9-aa96-4c8abafd6ce1"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 2206.8,
+   "title": "AI Benchmark Engineer | Native Language Specialist  - German (Germany) - Remote",
+   "uid": "ashby:lilt-production:175ff5dc-427f-451e-93ca-6cdd83749f7f"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "lilt-production",
+   "hours_open": 1221.1,
+   "title": "AI Benchmark Engineer | Native Language Specialist - Spanish (Spain) - Remote",
+   "uid": "ashby:lilt-production:8b32821b-4bdc-4ecf-ae70-f4d86a3e8fa0"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "kled-ai",
+   "hours_open": 929.3,
+   "title": "App Engineer",
+   "uid": "ashby:kled-ai:7a6a3479-9f1b-4d77-a3e1-f820c09004ca"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "krew",
+   "hours_open": 1473.9,
+   "title": "Full Stack Engineer",
+   "uid": "ashby:krew:22bff54e-7553-4eeb-af2b-6c9e446f3ee0"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "maticrobots",
+   "hours_open": 2210.8,
+   "title": "Backend Software Engineer",
+   "uid": "ashby:maticrobots:230e365c-de86-4f7b-b971-2d25a021b0d4"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "kalshi",
+   "hours_open": 345.8,
+   "title": "Infrastructure Engineer",
+   "uid": "ashby:kalshi:3d255a5d-7b0c-4a92-bae1-1ddb040f733e"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "mechanize",
+   "hours_open": 2210.8,
+   "title": "Software Engineering Intern",
+   "uid": "ashby:mechanize:d148d54f-6db7-4c28-9699-0304596f554e"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "idler",
+   "hours_open": 2206.8,
+   "title": "Research Engineer",
+   "uid": "ashby:idler:cce9ab39-0ab0-489d-bbf9-4df74c2baeee"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "maticrobots",
+   "hours_open": 1063.1,
+   "title": "Systems Engineer (Firmware)",
+   "uid": "ashby:maticrobots:b6623c4c-afd2-4f7e-b364-6ed7f6b0bbd3"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "mechanize",
+   "hours_open": 2210.8,
+   "title": "Junior Software Engineer",
+   "uid": "ashby:mechanize:b50c89dc-001c-4fb6-a4fc-a9f52f35b490"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "maticrobots",
+   "hours_open": 2210.8,
+   "title": "Robotics Reliability Engineer - Motors, Mechanisms and Electronics",
+   "uid": "ashby:maticrobots:76c07009-73b5-43e3-affb-d4fc20b9fe49"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "CAE",
+   "hours_open": 1415.4,
+   "title": "Embedded System Specialist",
+   "uid": "simplify:listings:97a859bd-1aef-427f-9ffe-f8687989c427"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "illumio",
+   "hours_open": 242.1,
+   "title": "AI-Based Scale & Performance Test Automation Intern",
+   "uid": "ashby:illumio:78a9e57d-c213-405b-9cf3-6e68109a4ce7"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "acuitymd",
+   "hours_open": 340.0,
+   "title": "Data Engineer",
+   "uid": "greenhouse:acuitymd:6266794004"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "illumio",
+   "hours_open": 345.8,
+   "title": "Engineering Intern, SRE",
+   "uid": "ashby:illumio:2bcba5c3-c6e7-407c-92b2-73027594789e"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "meow",
+   "hours_open": 1860.8,
+   "title": "Software Engineer ",
+   "uid": "ashby:meow:0db09b6a-9ee7-4787-997c-5aace86322d1"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "astranis",
+   "hours_open": 1419.7,
+   "title": "Radiation Effects Engineer - Modeling",
+   "uid": "greenhouse:astranis:4719442006"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "havocai",
+   "hours_open": 1032.3,
+   "title": "Robotics Simulation Engineer",
+   "uid": "ashby:havocai:4bb9664f-b244-4d45-b9c1-f876d24dfc6d"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "havocai",
+   "hours_open": 1032.3,
+   "title": "Field Software Engineer ",
+   "uid": "ashby:havocai:f7e2a1b3-8999-40ae-93d7-fc3ed79750f5"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "accenturefederalservices",
+   "hours_open": 2213.8,
+   "title": "AI/ML Full Stack Engineer ",
+   "uid": "greenhouse:accenturefederalservices:4695377006"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "andurilindustries",
+   "hours_open": 1438.6,
+   "title": "Integration & Test Engineer, Powertrain",
+   "uid": "greenhouse:andurilindustries:5166318007"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "havocai",
+   "hours_open": 1032.3,
+   "title": "Robotics Engineer - Ground Autonomy",
+   "uid": "ashby:havocai:23bcb262-6aad-49cc-aa81-4dd8de385b3b"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "havocai",
+   "hours_open": 1032.3,
+   "title": "Mission Software Engineer - San Diego ",
+   "uid": "ashby:havocai:9f77117e-eb52-40e9-8c35-a7954514851f"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "Amazon",
+   "hours_open": 337.9,
+   "title": "Software Dev Engineer, Antenna Calibration, Amazon Leo",
+   "uid": "amazon:amazon:10610551"
+  },
+  {
+   "closed_at": 1796424498,
+   "company": "Amazon",
+   "hours_open": 234.2,
+   "title": "Software Development Engineer , Amazon Leo e-commerce",
+   "uid": "amazon:amazon:10613731"
   }
  ],
- "count": 812,
- "updated_at": 1796408924
+ "count": 908,
+ "updated_at": 1796424498
 }
