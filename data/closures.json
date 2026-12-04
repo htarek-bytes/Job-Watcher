@@ -2,41 +2,6 @@
  "closed": [
   {
    "closed_at": 1796291846,
-   "company": "steerbridge",
-   "hours_open": 1544.4,
-   "title": "Data Engineer",
-   "uid": "lever:steerbridge:ed6aa767-04b3-4a01-b277-0c7a96ef6413"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Avalore, LLC",
-   "hours_open": 2177.0,
-   "title": "Backup and Recovery Engineer",
-   "uid": "workable:avalore:37E6715ED8"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Avalore, LLC",
-   "hours_open": 2177.0,
-   "title": "Cloud Engineer",
-   "uid": "workable:avalore:E1FC5D9DD1"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Avalore, LLC",
-   "hours_open": 2177.0,
-   "title": "Data Engineer",
-   "uid": "workable:avalore:B542E4DD72"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Avalore, LLC",
-   "hours_open": 2177.0,
-   "title": "Data Security Engineer",
-   "uid": "workable:avalore:118FD94555"
-  },
-  {
-   "closed_at": 1796291846,
    "company": "Avalore, LLC",
    "hours_open": 2177.0,
    "title": "Database Engineer",
@@ -5599,8 +5564,43 @@
    "hours_open": 47.5,
    "title": "Cloud Platform Engineer",
    "uid": "greenhouse:accenturefederalservices:4708374006"
+  },
+  {
+   "closed_at": 1796403746,
+   "company": "coinbase",
+   "hours_open": 10.0,
+   "title": "Software Engineer",
+   "uid": "greenhouse:coinbase:8431792"
+  },
+  {
+   "closed_at": 1796403746,
+   "company": "copart",
+   "hours_open": 1001.7,
+   "title": "Software Engineering Intern",
+   "uid": "workday:copart.wd12/copart:Software-Engineering-Intern_JR111861"
+  },
+  {
+   "closed_at": 1796403746,
+   "company": "Amazon",
+   "hours_open": 187.0,
+   "title": "Embedded Software Engineer, Amazon Leo Government, ALG Software",
+   "uid": "amazon:amazon:10610906"
+  },
+  {
+   "closed_at": 1796403746,
+   "company": "relativity",
+   "hours_open": 229.4,
+   "title": "Vehicle Structures Design Engineer I",
+   "uid": "greenhouse:relativity:8790152002"
+  },
+  {
+   "closed_at": 1796403746,
+   "company": "andurilindustries",
+   "hours_open": 328.7,
+   "title": "Product Data Engineer",
+   "uid": "greenhouse:andurilindustries:5295058007"
   }
  ],
- "count": 800,
- "updated_at": 1796400634
+ "count": 805,
+ "updated_at": 1796403747
 }
