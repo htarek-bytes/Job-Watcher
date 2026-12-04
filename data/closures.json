@@ -3,20 +3,6 @@
   {
    "closed_at": 1796291846,
    "company": "Avalore, LLC",
-   "hours_open": 2177.0,
-   "title": "Database Engineer",
-   "uid": "workable:avalore:6E16E9C618"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Avalore, LLC",
-   "hours_open": 2177.0,
-   "title": "DevSecOps Engineer",
-   "uid": "workable:avalore:ADC024854F"
-  },
-  {
-   "closed_at": 1796291846,
-   "company": "Avalore, LLC",
    "hours_open": 2056.8,
    "title": "Information Security Analyst",
    "uid": "workable:avalore:F1AB30A8E0"
@@ -5599,8 +5585,22 @@
    "hours_open": 328.7,
    "title": "Product Data Engineer",
    "uid": "greenhouse:andurilindustries:5295058007"
+  },
+  {
+   "closed_at": 1796403884,
+   "company": "cmu",
+   "hours_open": 1.2,
+   "title": "Associate Software Engineer",
+   "uid": "workday:cmu.wd115/cmu:Associate-Software-Engineer_2025315"
+  },
+  {
+   "closed_at": 1796403884,
+   "company": "cmu",
+   "hours_open": 1.2,
+   "title": "Full-Stack Software Development Intern",
+   "uid": "workday:cmu.wd115/cmu:Full-Stack-Software-Development-Intern_2025287-1"
   }
  ],
- "count": 805,
- "updated_at": 1796403747
+ "count": 802,
+ "updated_at": 1796403885
 }
