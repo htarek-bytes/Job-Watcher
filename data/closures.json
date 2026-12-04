@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1796301843,
-   "company": "ecolab",
-   "hours_open": 226.9,
-   "title": "Automation Technician",
-   "uid": "workday:ecolab.wd1/ecolab_external:Automation-Technician_R00310489"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "gevernova",
-   "hours_open": 181.9,
-   "title": "Software Engineering Intern",
-   "uid": "workday:gevernova.wd5/vernova_externalsite:Software-Engineering-Intern_R5050069-1"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "earlywarning",
-   "hours_open": 181.9,
-   "title": "DevOps Engineer I",
-   "uid": "workday:earlywarning.wd5/earlywarningcareers:DevOps-Engineer-I_REQ20261087"
-  },
-  {
-   "closed_at": 1796301843,
    "company": "eversource",
    "hours_open": 181.9,
    "title": "Associate Engineer-Civil, Transmission Line (Hybrid Schedule,",
@@ -5599,8 +5578,29 @@
    "hours_open": 234.2,
    "title": "Software Development Engineer , Amazon Leo e-commerce",
    "uid": "amazon:amazon:10613731"
+  },
+  {
+   "closed_at": 1796426271,
+   "company": "Milliman",
+   "hours_open": 334.9,
+   "title": "Client Engineer 1",
+   "uid": "simplify:listings:b6b9eec8-f1ef-4f9a-b177-9dcf697a5de9"
+  },
+  {
+   "closed_at": 1796426271,
+   "company": "asteraearlycareer2027",
+   "hours_open": 1416.2,
+   "title": "Signal Integrity Engineer Intern",
+   "uid": "greenhouse:asteraearlycareer2027:4728581005"
+  },
+  {
+   "closed_at": 1796426271,
+   "company": "Trinzic",
+   "hours_open": 165.8,
+   "title": "Junior Software Engineer",
+   "uid": "simplify:listings:a606c133-ef27-45f0-ae38-0ecec64cfee0"
   }
  ],
- "count": 908,
- "updated_at": 1796424498
+ "count": 803,
+ "updated_at": 1796426272
 }
