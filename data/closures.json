@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1796367907,
-   "company": "nvidia",
-   "hours_open": 236.8,
-   "title": "Software Engineering Intern",
-   "uid": "workday:nvidia.wd5/NVIDIAExternalCareerSite:Software-Engineering-Intern_JR2030226"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "micron",
-   "hours_open": 237.6,
-   "title": "New College Grad Engineer, Manufacturing",
-   "uid": "workday:micron.wd1/External:New-College-Grad-Engineer--Manufacturing_JR113007"
-  },
-  {
-   "closed_at": 1796367907,
    "company": "marvell",
    "hours_open": 237.6,
    "title": "AMS CAD Engineer Intern",
@@ -5599,8 +5585,22 @@
    "hours_open": 351.6,
    "title": "Embedded Software Engineer, Leo MAC",
    "uid": "amazon:amazon:10610936"
+  },
+  {
+   "closed_at": 1796504258,
+   "company": "Diversified Services Network, Inc.",
+   "hours_open": 354.9,
+   "title": "(1121223) Embedded Software Engineer- Entry Level role",
+   "uid": "workable:dsn:AAF21352DA"
+  },
+  {
+   "closed_at": 1796504258,
+   "company": "Diversified Services Network, Inc.",
+   "hours_open": 354.9,
+   "title": "(1119025) Manufacturing Quality Engineer",
+   "uid": "workable:dsn:0A97B82ECE"
   }
  ],
- "count": 806,
- "updated_at": 1796494419
+ "count": 802,
+ "updated_at": 1796504259
 }
