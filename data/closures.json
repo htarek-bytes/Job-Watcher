@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1796367907,
-   "company": "specialized",
-   "hours_open": 272.5,
-   "title": "Early Career Data Engineer",
-   "uid": "workday:specialized.wd5/Specialized_External_Career_Site:Early-Career-Data-Engineer_R0012117"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "northwesternmutual",
-   "hours_open": 303.5,
-   "title": "Software Engineer I",
-   "uid": "workday:northwesternmutual.wd5/corporate-careers:Software-Engineer-I_JR-46395-1"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "icf",
-   "hours_open": 1558.6,
-   "title": "2027 Summer Intern, AI Engineer (Master's Degree, Reston, VA)",
-   "uid": "workday:icf.wd5/icfexternal_career_site:XMLNAME-2027-Summer-Intern--AI-Engineer--Reston--VA-_R2603312-1"
-  },
-  {
-   "closed_at": 1796367907,
    "company": "lumentum",
    "hours_open": 308.2,
    "title": "Internship - SW Developer Support - Program Management Office",
@@ -5599,8 +5578,29 @@
    "hours_open": 12.4,
    "title": "cloud infrastructure engineer",
    "uid": "jobbank:specialiste infrastructure:50839303"
+  },
+  {
+   "closed_at": 1796508073,
+   "company": "ESTI",
+   "hours_open": 120.3,
+   "title": "cloud infrastructure engineer",
+   "uid": "jobbank:infrastructure analyst:50839303"
+  },
+  {
+   "closed_at": 1796508073,
+   "company": "Citylitics",
+   "hours_open": 155.1,
+   "title": "data engineer",
+   "uid": "jobbank:infrastructure analyst:50833664"
+  },
+  {
+   "closed_at": 1796508073,
+   "company": "City of Kelowna",
+   "hours_open": 169.1,
+   "title": "systems security analyst",
+   "uid": "jobbank:infrastructure analyst:50809848"
   }
  ],
- "count": 802,
- "updated_at": 1796506786
+ "count": 803,
+ "updated_at": 1796508074
 }
