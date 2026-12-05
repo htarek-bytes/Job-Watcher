@@ -2,69 +2,6 @@
  "closed": [
   {
    "closed_at": 1796367907,
-   "company": "myview",
-   "hours_open": 125.2,
-   "title": "Site Reliability Engineering I",
-   "uid": "workday:myview.wd3/paradox_careers:Site-Reliability-Engineering-I_R2000737324"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "Maarut",
-   "hours_open": 20.0,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50856109"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "Astra North Infoteck Inc.",
-   "hours_open": 130.2,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50817155"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "navcanada",
-   "hours_open": 303.5,
-   "title": "Infrastructure Analyst",
-   "uid": "workday:navcanada.wd10/NAV_Careers:Infrastructure-Analyst_JR-8653"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "navcanada",
-   "hours_open": 303.5,
-   "title": "Digital Communications Specialist (8-month term)",
-   "uid": "workday:navcanada.wd10/NAV_Careers:Digital-Communications-Specialist--6-month-term-_JR-8644"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "AutomaTech Robotik",
-   "hours_open": 332.6,
-   "title": "developer, software",
-   "uid": "jobbank:developpeur junior:50753134"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "Nord Quantique",
-   "hours_open": 684.7,
-   "title": "developer, software",
-   "uid": "jobbank:entry level software developer:50665724"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "Fed IT",
-   "hours_open": 686.3,
-   "title": "Internet systems administrator",
-   "uid": "jobbank:systems administrator:50667748"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "stripe",
-   "hours_open": 1496.6,
-   "title": "Full Stack Engineer, Revenue",
-   "uid": "greenhouse:stripe:8234357"
-  },
-  {
-   "closed_at": 1796367907,
    "company": "raymondjames",
    "hours_open": 303.5,
    "title": "AI Automation Solutions Engineer",
@@ -5599,8 +5536,71 @@
    "hours_open": 2224.3,
    "title": "Software Engineer (Starlink)",
    "uid": "greenhouse:spacex:8706510002"
+  },
+  {
+   "closed_at": 1796474732,
+   "company": "pditechnologies",
+   "hours_open": 351.4,
+   "title": "Software Engineer (Mid-level)",
+   "uid": "lever:pditechnologies:f5ed3143-d632-4edb-bbbe-632f66e03274"
+  },
+  {
+   "closed_at": 1796474732,
+   "company": "ESTI",
+   "hours_open": 3.5,
+   "title": "cloud infrastructure engineer",
+   "uid": "jobbank:specialiste infrastructure:50839303"
+  },
+  {
+   "closed_at": 1796474732,
+   "company": "Future Electronics",
+   "hours_open": 351.9,
+   "title": "front-end developer",
+   "uid": "jobbank:developpeur junior:50770814"
+  },
+  {
+   "closed_at": 1796474732,
+   "company": "Future Electronics",
+   "hours_open": 351.9,
+   "title": "network analyst",
+   "uid": "jobbank:network analyst:50770798"
+  },
+  {
+   "closed_at": 1796474732,
+   "company": "Waterloo West Animal Hospital",
+   "hours_open": 362.3,
+   "title": "computer systems analyst",
+   "uid": "jobbank:systems analyst:50753761"
+  },
+  {
+   "closed_at": 1796474732,
+   "company": "field-ai",
+   "hours_open": 2224.9,
+   "title": "Robotics AI Engineer, Sensor Calibration",
+   "uid": "lever:field-ai:1ff2ae13-b4a7-4800-a52e-d1c858924861"
+  },
+  {
+   "closed_at": 1796474732,
+   "company": "Source Code",
+   "hours_open": 50.8,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50856024"
+  },
+  {
+   "closed_at": 1796474732,
+   "company": "Canadian Canning Inc.",
+   "hours_open": 1073.1,
+   "title": "systems analyst",
+   "uid": "jobbank:systems analyst:50550876"
+  },
+  {
+   "closed_at": 1796474732,
+   "company": "Regime Solutions Inc.",
+   "hours_open": 1242.8,
+   "title": "computer systems analyst",
+   "uid": "jobbank:analyste de systemes:50243696"
   }
  ],
- "count": 839,
- "updated_at": 1796462220
+ "count": 809,
+ "updated_at": 1796474732
 }
