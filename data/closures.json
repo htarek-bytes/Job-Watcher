@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1796301843,
-   "company": "gentex",
-   "hours_open": 2201.2,
-   "title": "Machine Vision Development Engineer I",
-   "uid": "workday:gentex.wd5/Gentex:Machine-Vision-Development-Engineer-I_REQ026227"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "globusmedical",
-   "hours_open": 2201.2,
-   "title": "Associate Software Engineer",
-   "uid": "workday:globusmedical.wd5/GMED_Careers:Associate-Software-Engineer_JR106980-1"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "flir",
-   "hours_open": 2192.1,
-   "title": "NHRC Software Engineering Internship (Summer 2027)",
-   "uid": "workday:flir.wd1/flircareers:NHRC-Software-Engineering-Internship--Summer-2027-_REQ36193"
-  },
-  {
-   "closed_at": 1796301843,
    "company": "flir",
    "hours_open": 2192.1,
    "title": "EADSIM Software Engineering Intern (Summer 2027)",
@@ -5599,8 +5578,29 @@
    "hours_open": 353.4,
    "title": "Hardware Quality & Sustainment Engineer",
    "uid": "greenhouse:andurilindustries:5295237007"
+  },
+  {
+   "closed_at": 1796445099,
+   "company": "asuresoftware",
+   "hours_open": 2238.6,
+   "title": "Associate Software Engineer",
+   "uid": "bamboohr:asuresoftware:1053"
+  },
+  {
+   "closed_at": 1796445099,
+   "company": "asuresoftware",
+   "hours_open": 2238.6,
+   "title": "Associate Software Engineer (.NET APIs & Terraform)",
+   "uid": "bamboohr:asuresoftware:1054"
+  },
+  {
+   "closed_at": 1796445099,
+   "company": "Arya Health",
+   "hours_open": 2237.4,
+   "title": "software development programmer",
+   "uid": "jobbank:junior programmer:50148592"
   }
  ],
- "count": 810,
- "updated_at": 1796442807
+ "count": 803,
+ "updated_at": 1796445100
 }
