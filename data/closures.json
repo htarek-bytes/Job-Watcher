@@ -1,279 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1796301843,
-   "company": "expedia",
-   "hours_open": 1391.1,
-   "title": "Software Development Engineering Intern - 2027 - Austin, San Jose, Seattle",
-   "uid": "workday:expedia.wd108/private:Software-Development-Engineering-Intern---2027---Austin--San-Jose--Seattle_R-110311"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "drivetime",
-   "hours_open": 990.1,
-   "title": "Software Engineering Intern (Summer 2027)",
-   "uid": "workday:drivetime.wd1/DriveTime:Software-Engineer-Intern--Summer-2027-_R16294"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "dxctechnology",
-   "hours_open": 1220.7,
-   "title": "Junior Java Developer (Mandarin)",
-   "uid": "workday:dxctechnology.wd1/dxcjobs:Junior-Java-Developer--Mandarin-_51591599"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "ebi",
-   "hours_open": 819.6,
-   "title": "New Product Development Intern - Summer 2027",
-   "uid": "workday:ebi.wd5/ebicareers:New-Product-Development-Intern---Summer-2027_REQ107820-1"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "draftkings",
-   "hours_open": 1021.1,
-   "title": "Software Engineer Intern (Summer 2027)",
-   "uid": "workday:draftkings.wd1/Campus_Career_Portal:Software-Engineer-Intern--Summer-2027-_JR14928"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "draftkings",
-   "hours_open": 1001.8,
-   "title": "Software Engineer Intern-Referral (Summer 2027)",
-   "uid": "workday:draftkings.wd1/Employee_Referral_Portal:Software-Engineer-Intern-Referral--Summer-2027-_JR14932"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "exelixis",
-   "hours_open": 817.1,
-   "title": "Associate Engineer- AI and Agentics",
-   "uid": "workday:exelixis.wd1/exel:Associate-Engineer--AI-and-Agentics_JR7183"
-  },
-  {
-   "closed_at": 1796302324,
-   "company": "Astra North Infoteck Inc.",
-   "hours_open": 112.0,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50817155"
-  },
-  {
-   "closed_at": 1796322152,
-   "company": "Resultant",
-   "hours_open": 34.4,
-   "title": "Junior Data Engineer - Databricks",
-   "uid": "simplify:listings:99312d72-e6a8-48e6-945a-007e91e2cd37"
-  },
-  {
-   "closed_at": 1796322152,
-   "company": "Astra North Infoteck Inc.",
-   "hours_open": 157.6,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50811438"
-  },
-  {
-   "closed_at": 1796322152,
-   "company": "lyft",
-   "hours_open": 1700.5,
-   "title": "Software Engineer, Driver Experience",
-   "uid": "greenhouse:lyft:8828273002"
-  },
-  {
-   "closed_at": 1796322152,
-   "company": "BRG",
-   "hours_open": 63.5,
-   "title": "Junior Software Engineer",
-   "uid": "simplify:listings:1ee5b10d-0a1b-4e00-a0c3-9d6cc11182bf"
-  },
-  {
-   "closed_at": 1796322152,
-   "company": "Northwestern Mutual",
-   "hours_open": 136.8,
-   "title": "Software Engineer 1",
-   "uid": "simplify:listings:fd648041-8487-410e-92e0-0bd40514590b"
-  },
-  {
-   "closed_at": 1796322152,
-   "company": "icapitalnetwork",
-   "hours_open": 2065.2,
-   "title": "Fund Monitoring - Analyst ",
-   "uid": "greenhouse:icapitalnetwork:8602435002"
-  },
-  {
-   "closed_at": 1796322152,
-   "company": "waabi",
-   "hours_open": 2185.4,
-   "title": "Research Engineer, Neural Rendering",
-   "uid": "lever:waabi:99147e5e-c589-452b-87c1-789cbc4f3de8"
-  },
-  {
-   "closed_at": 1796322152,
-   "company": "66degrees",
-   "hours_open": 207.8,
-   "title": "Google Workspace Deployment Engineer, Contract",
-   "uid": "greenhouse:66degrees:6269977004"
-  },
-  {
-   "closed_at": 1796322152,
-   "company": "Princeton IT Services Inc",
-   "hours_open": 2203.3,
-   "title": "software development programmer",
-   "uid": "jobbank:junior programmer:50092595"
-  },
-  {
-   "closed_at": 1796322152,
-   "company": "andurilindustries",
-   "hours_open": 319.9,
-   "title": "Optical Hardware Test Engineer",
-   "uid": "greenhouse:andurilindustries:5301997007"
-  },
-  {
-   "closed_at": 1796322152,
-   "company": "andurilindustries",
-   "hours_open": 46.0,
-   "title": "Electrical Test Engineer",
-   "uid": "greenhouse:andurilindustries:5312978007"
-  },
-  {
-   "closed_at": 1796322152,
-   "company": "andurilindustries",
-   "hours_open": 761.4,
-   "title": "Machine Learning Tracking Engineer",
-   "uid": "greenhouse:andurilindustries:5281225007"
-  },
-  {
-   "closed_at": 1796322152,
-   "company": "andurilindustries",
-   "hours_open": 2183.7,
-   "title": "FPGA Verification Engineer, Air Dominance and Strike",
-   "uid": "greenhouse:andurilindustries:5214058007"
-  },
-  {
-   "closed_at": 1796322152,
-   "company": "andurilindustries",
-   "hours_open": 2183.7,
-   "title": "Digital Design Engineer, Air Dominance and Strike",
-   "uid": "greenhouse:andurilindustries:5214070007"
-  },
-  {
-   "closed_at": 1796322152,
-   "company": "andurilindustries",
-   "hours_open": 319.9,
-   "title": "Software Engineer, Space Special Programs",
-   "uid": "greenhouse:andurilindustries:5169861007"
-  },
-  {
-   "closed_at": 1796322152,
-   "company": "Amazon",
-   "hours_open": 189.7,
-   "title": "Software Dev Engineer, Antenna System Validation",
-   "uid": "amazon:amazon:10614355"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "hootsuite",
-   "hours_open": 324.3,
-   "title": "Intermediate Software Developer, DevOps",
-   "uid": "greenhouse:hootsuite:8406176"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "capco",
-   "hours_open": 332.6,
-   "title": "AI Engineer – Generative AI & Agentic Systems",
-   "uid": "greenhouse:capco:8384285"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "Capital One",
-   "hours_open": 21.1,
-   "title": "Software Engineer New Grad - Card Expansion",
-   "uid": "simplify:listings:9fc9a6e2-aa16-4565-82e0-41e03d0a7fdd"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "lightmatter",
-   "hours_open": 332.6,
-   "title": "Silicon Validation & Test Automation, Intern Summer 2027",
-   "uid": "greenhouse:lightmatter:5473832008"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "cursor",
-   "hours_open": 332.6,
-   "title": "Software Engineer, Pretraining Data",
-   "uid": "ashby:cursor:d06d229f-eb2c-46d7-8e0f-96da5ecaec88"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "cursor",
-   "hours_open": 332.6,
-   "title": "GTM Applications Engineer",
-   "uid": "ashby:cursor:cddb7c29-39e2-431d-af11-029edd4207c4"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "Riverside Research",
-   "hours_open": 38.7,
-   "title": "Junior Software Engineer",
-   "uid": "simplify:listings:b1a19e54-e96c-4e29-95ee-dc7e81fe9592"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "semtech",
-   "hours_open": 156.8,
-   "title": "Test Engineer Internship (University Placement Year 2027)",
-   "uid": "workday:semtech.wd1/SemtechCareers:Test-Engineer-Internship--University-Placement-Year-2027-_REQ3737"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "signetjewelers",
-   "hours_open": 76.2,
-   "title": "Developer Intern",
-   "uid": "workday:signetjewelers.wd1/SignetCorporateCareers:Developer-Intern_REQ_84731"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "snc",
-   "hours_open": 236.0,
-   "title": "Systems Engineer I",
-   "uid": "workday:snc.wd1/snc_external_career_site:Systems-Engineer-I_R0031442"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "salesforce",
-   "hours_open": 684.7,
-   "title": "Solution Engineer (Pre-Sales) - All Levels",
-   "uid": "workday:salesforce.wd12/External_Career_Site:Solution-Engineer--Pre-Sales----All-Levels_JR317953"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "salesforce",
-   "hours_open": 76.2,
-   "title": "Slack Solution Engineer - Consumer Business Services",
-   "uid": "workday:salesforce.wd12/External_Career_Site:Slack-Solution-Engineer---Consumer-Business-Services_JR369384"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "signetjewelers",
-   "hours_open": 76.2,
-   "title": "AWS Developer Intern",
-   "uid": "workday:signetjewelers.wd1/SignetCorporateCareers:AWS-Developer-Intern_REQ_84730-1"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "rockwellautomation",
-   "hours_open": 76.2,
-   "title": "Intern, Mechanical Design Engineer",
-   "uid": "workday:rockwellautomation.wd1/External-Rockwell-Automation-Early-Careers:Summer-Intern--Mechanical-Engineer_R26-8671"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "ngc",
-   "hours_open": 79.8,
-   "title": "2027 Computer Systems Intern",
-   "uid": "workday:ngc.wd1/Northrop_Grumman_External_Site:XMLNAME-2027-Computer-Systems-Intern_R10262120"
-  },
-  {
    "closed_at": 1796367907,
    "company": "myview",
    "hours_open": 125.2,
@@ -5599,8 +5326,281 @@
    "hours_open": 241.8,
    "title": "Avionics Systems Engineer",
    "uid": "greenhouse:rocketlab:7776990003"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "H-E-B",
+   "hours_open": 9.4,
+   "title": "Software Engineer 1",
+   "uid": "simplify:listings:7154abf7-9403-4b4f-b702-044e3be867da"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "trace3",
+   "hours_open": 203.3,
+   "title": "Network Operations Center (NOC) Engineer I (Remote)",
+   "uid": "greenhouse:trace3:8417899"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "zscaler",
+   "hours_open": 319.9,
+   "title": "Software Development Engineer",
+   "uid": "greenhouse:zscaler:5283494007"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "vast",
+   "hours_open": 348.3,
+   "title": "CNC Programmer",
+   "uid": "greenhouse:vast:4730097006"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "ESTI",
+   "hours_open": 107.6,
+   "title": "cloud infrastructure engineer",
+   "uid": "jobbank:infrastructure analyst:50839303"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "STACK IT Recruitment",
+   "hours_open": 116.9,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50837203"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "Citylitics",
+   "hours_open": 142.4,
+   "title": "data engineer",
+   "uid": "jobbank:infrastructure analyst:50833664"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "Astra North Infoteck Inc.",
+   "hours_open": 3.9,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50863342"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "City of Kelowna",
+   "hours_open": 156.4,
+   "title": "systems security analyst",
+   "uid": "jobbank:infrastructure analyst:50809848"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "Bullet Trade Services",
+   "hours_open": 95.1,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50845061"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "Liburdi",
+   "hours_open": 71.0,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50850440"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "Waterloo West Animal Hospital",
+   "hours_open": 151.4,
+   "title": "computer systems analyst",
+   "uid": "jobbank:analyste de systemes:50753761"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "thenuclearcompany",
+   "hours_open": 895.3,
+   "title": "Spring 2027 Security Engineer Intern",
+   "uid": "greenhouse:thenuclearcompany:5466153008"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "trace3",
+   "hours_open": 1713.2,
+   "title": "W2PE - Engineer",
+   "uid": "greenhouse:trace3:8232243"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "superapp",
+   "hours_open": 829.9,
+   "title": "Software Engineer - Agent Harness",
+   "uid": "greenhouse:superapp:8819374002"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "agile-defense",
+   "hours_open": 2224.3,
+   "title": "System Engineer (MBSE)",
+   "uid": "lever:agile-defense:7798d63a-674f-4e35-829c-3852505c40bc"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "shifttechnology",
+   "hours_open": 2217.3,
+   "title": "Data Scientist / Engineer (Healthcare Payment Integrity) ",
+   "uid": "greenhouse:shifttechnology:5843676003"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "Canadian Canning Inc.",
+   "hours_open": 155.6,
+   "title": "systems analyst",
+   "uid": "jobbank:control systems analyst:50550876"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "spacex",
+   "hours_open": 64.9,
+   "title": "Software Engineer, Network (C++)",
+   "uid": "greenhouse:spacex:8955825002"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "spacex",
+   "hours_open": 64.9,
+   "title": "Forward Deployed Engineer - Public Sector",
+   "uid": "greenhouse:spacex:8957186002"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "spacex",
+   "hours_open": 348.3,
+   "title": "Site Reliability Engineer, Kubernetes ",
+   "uid": "greenhouse:spacex:8930994002"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "spacex",
+   "hours_open": 348.3,
+   "title": "Software Engineer (Platform Team)",
+   "uid": "greenhouse:spacex:8940471002"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "spacex",
+   "hours_open": 348.3,
+   "title": "New Graduate Engineer, Aerospace Software (Starfall)",
+   "uid": "greenhouse:spacex:8939697002"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "spacex",
+   "hours_open": 348.3,
+   "title": "Network Engineer (Starlink Maritime)",
+   "uid": "greenhouse:spacex:8927107002"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "trace3",
+   "hours_open": 755.7,
+   "title": "DevSecOps Engineer",
+   "uid": "greenhouse:trace3:8346702"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "agile-defense",
+   "hours_open": 1240.2,
+   "title": "C2 Apps System Administrator",
+   "uid": "lever:agile-defense:04d5290f-24b2-4a56-b719-2bdaf1b8e220"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "spacex",
+   "hours_open": 876.1,
+   "title": "IT Network Engineer",
+   "uid": "greenhouse:spacex:8924393002"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "spacex",
+   "hours_open": 1615.8,
+   "title": "New Graduate Engineer, Software (Starfall)",
+   "uid": "greenhouse:spacex:8854394002"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "sparksoftcorporation",
+   "hours_open": 64.9,
+   "title": "Systems Analyst",
+   "uid": "greenhouse:sparksoftcorporation:5219882007"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "trace3",
+   "hours_open": 755.7,
+   "title": "System Engineer",
+   "uid": "greenhouse:trace3:8338241"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "spacex",
+   "hours_open": 2224.3,
+   "title": "Build Engineer (Enterprise Products)",
+   "uid": "greenhouse:spacex:8743243002"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "spacex",
+   "hours_open": 2221.4,
+   "title": "Security Software Engineer (Starlink)",
+   "uid": "greenhouse:spacex:8719860002"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "agile-defense",
+   "hours_open": 2104.1,
+   "title": "System Administrator I",
+   "uid": "lever:agile-defense:75c44799-f4fe-47ac-bf05-a68b0e545c15"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "spacex",
+   "hours_open": 2224.3,
+   "title": "Design Verification Engineer (Silicon Engineering)",
+   "uid": "greenhouse:spacex:8632894002"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "spacex",
+   "hours_open": 2224.3,
+   "title": "Data Engineer (Starlink)",
+   "uid": "greenhouse:spacex:8626535002"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "spacex",
+   "hours_open": 2224.3,
+   "title": "Site Reliability Engineer — HPC & Automation (Silicon Engineering)",
+   "uid": "greenhouse:spacex:8614963002"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "agile-defense",
+   "hours_open": 2104.1,
+   "title": "System Administrator (TTC) I",
+   "uid": "lever:agile-defense:9b9c06b5-d902-4d0c-b520-fad21af395e6"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "spacex",
+   "hours_open": 2224.3,
+   "title": "Factory Software Engineer (Starlink)",
+   "uid": "greenhouse:spacex:8574053002"
+  },
+  {
+   "closed_at": 1796462218,
+   "company": "spacex",
+   "hours_open": 2224.3,
+   "title": "Software Engineer (Starlink)",
+   "uid": "greenhouse:spacex:8706510002"
   }
  ],
- "count": 817,
- "updated_at": 1796448138
+ "count": 839,
+ "updated_at": 1796462220
 }
