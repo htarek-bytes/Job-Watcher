@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1796367907,
-   "company": "highmarkhealth",
-   "hours_open": 1260.1,
-   "title": "Associate Software Engineer",
-   "uid": "workday:highmarkhealth.wd1/highmark:Associate-Software-Engineer_J288021-1"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "rollsroyce",
-   "hours_open": 302.3,
-   "title": "Design Engineer - Sustainable Solutions - Co-op",
-   "uid": "workday:rollsroyce.wd3/Intern_Graduate:Design-Engineer---Sustainable-Solutions---Co-op_JR6163499"
-  },
-  {
-   "closed_at": 1796367907,
    "company": "specialized",
    "hours_open": 272.5,
    "title": "Early Career Data Engineer",
@@ -5599,8 +5585,22 @@
    "hours_open": 1970.5,
    "title": "Hardware In the Loop Software Engineer 1",
    "uid": "simplify:listings:8edf16f9-31db-4a81-b28d-bfabbbdece38"
+  },
+  {
+   "closed_at": 1796506786,
+   "company": "Métis Nation British Columbia",
+   "hours_open": 8.9,
+   "title": "systems security analyst",
+   "uid": "jobbank:infrastructure analyst:50853134"
+  },
+  {
+   "closed_at": 1796506786,
+   "company": "ESTI",
+   "hours_open": 12.4,
+   "title": "cloud infrastructure engineer",
+   "uid": "jobbank:specialiste infrastructure:50839303"
   }
  ],
- "count": 810,
- "updated_at": 1796506429
+ "count": 802,
+ "updated_at": 1796506786
 }
