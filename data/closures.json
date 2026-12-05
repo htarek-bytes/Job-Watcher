@@ -2,76 +2,6 @@
  "closed": [
   {
    "closed_at": 1796301843,
-   "company": "fmr",
-   "hours_open": 674.0,
-   "title": "Systems Analyst Intern",
-   "uid": "workday:fmr.wd1/targeted:Systems-Analyst-Intern_2137961"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "frostbank",
-   "hours_open": 674.0,
-   "title": "FIA Insurance Development Associate I",
-   "uid": "workday:frostbank.wd5/External:FIA-Insurance-Development-Associate-I_R261338"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "flir",
-   "hours_open": 2097.7,
-   "title": "Technical Sales Engineer – Early Career/Development Program",
-   "uid": "workday:flir.wd1/flircareers:Technical-Sales-Engineer---Early-Career-Development-Program_REQ32619"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "eversource",
-   "hours_open": 699.3,
-   "title": "2027 Telecommunications Engineering Intern",
-   "uid": "workday:eversource.wd1/ExternalSite:XMLNAME-2027-Telecommunications-Engineering-Intern_R-031906"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "giro",
-   "hours_open": 291.1,
-   "title": "Winter 2027 - Front-End Web Development Intern",
-   "uid": "workday:giro.wd10/GIRO:Hiver-2027---Stagiaire-en-dveloppement-web--Front-end_R-100000317"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "giro",
-   "hours_open": 291.1,
-   "title": "Winter 2027 - Software Development and Artificial Intelligence Intern",
-   "uid": "workday:giro.wd10/GIRO:Hiver-2027---Stagiaire-en-dveloppement-logiciel-et-intelligence-artificielle_R-100000321"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "giro",
-   "hours_open": 291.1,
-   "title": "Winter 2027 - Software Development Intern (Algorithms and Operations Research)",
-   "uid": "workday:giro.wd10/GIRO:Hiver-2027---Stagiaire-en-dveloppement-logiciel--Algorithmes-et-recherche-oprationnelle-_R-100000314"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "giro",
-   "hours_open": 291.1,
-   "title": "Winter 2027 - Software Development, Quality Assurance and AI Intern",
-   "uid": "workday:giro.wd10/GIRO:Hiver-2027---Stagiaire-en-dveloppement-logiciel--assurance-qualit-et-IA_R-100000320"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "globalfoundries",
-   "hours_open": 699.2,
-   "title": "Design Verification Engineer (2027 New College Graduate)",
-   "uid": "workday:globalfoundries.wd1/External:Design-Verification-Engineer--2027-New-College-Graduate-_JR-2604120"
-  },
-  {
-   "closed_at": 1796301843,
-   "company": "gafsgi",
-   "hours_open": 699.3,
-   "title": "R&D Commercial Product Development Engineer Intern",
-   "uid": "workday:gafsgi.wd5/GAF_Careers:R-D-Commercial-Product-Development-Engineer-Intern_26417"
-  },
-  {
-   "closed_at": 1796301843,
    "company": "gentex",
    "hours_open": 2201.2,
    "title": "Machine Vision Development Engineer I",
@@ -5599,8 +5529,78 @@
    "hours_open": 350.8,
    "title": "Software Engineer - Load Balancing",
    "uid": "greenhouse:cloudflare:8360609"
+  },
+  {
+   "closed_at": 1796442806,
+   "company": "retell-ai",
+   "hours_open": 350.6,
+   "title": "Applied AI Engineer (Customer Facing), Spanish speaking",
+   "uid": "ashby:retell-ai:1b10f02d-d474-4a67-85f4-8697a39a4e38"
+  },
+  {
+   "closed_at": 1796442806,
+   "company": "Workada",
+   "hours_open": 10.8,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50829302"
+  },
+  {
+   "closed_at": 1796442806,
+   "company": "Cotiviti",
+   "hours_open": 59.5,
+   "title": "Associate Software Engineer",
+   "uid": "simplify:listings:55c81698-7c96-4416-a407-d50dd5bc93fb"
+  },
+  {
+   "closed_at": 1796442806,
+   "company": "Amazon",
+   "hours_open": 343.0,
+   "title": "Embedded Software Engineer , Fauna",
+   "uid": "amazon:amazon:10610208"
+  },
+  {
+   "closed_at": 1796442806,
+   "company": "saronic",
+   "hours_open": 2215.9,
+   "title": "Manufacturing Systems Engineer ",
+   "uid": "ashby:saronic:cd6ce7c6-d0f4-4383-b34a-fe3cf4c93132"
+  },
+  {
+   "closed_at": 1796442806,
+   "company": "stradahq",
+   "hours_open": 1381.1,
+   "title": "Software Engineer (Intern)",
+   "uid": "ashby:stradahq:d277be89-9d67-48cd-9e67-3b17bbab709e"
+  },
+  {
+   "closed_at": 1796442806,
+   "company": "resurgent-industries",
+   "hours_open": 915.9,
+   "title": "Textile Engineer",
+   "uid": "ashby:resurgent-industries:1b0e634b-8921-485d-bda4-67a04dc98a1f"
+  },
+  {
+   "closed_at": 1796442806,
+   "company": "saronic",
+   "hours_open": 1750.4,
+   "title": "Supplier Development Engineer",
+   "uid": "ashby:saronic:dfd3a5c4-e49e-4db2-af43-7881b7d0024b"
+  },
+  {
+   "closed_at": 1796442806,
+   "company": "hearst",
+   "hours_open": 2.6,
+   "title": "Software Engineer",
+   "uid": "greenhouse:hearst:4466352009"
+  },
+  {
+   "closed_at": 1796442806,
+   "company": "andurilindustries",
+   "hours_open": 353.4,
+   "title": "Hardware Quality & Sustainment Engineer",
+   "uid": "greenhouse:andurilindustries:5295237007"
   }
  ],
- "count": 805,
- "updated_at": 1796433493
+ "count": 810,
+ "updated_at": 1796442807
 }
