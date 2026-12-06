@@ -2,69 +2,6 @@
  "closed": [
   {
    "closed_at": 1796367907,
-   "company": "highmarkhealth",
-   "hours_open": 308.8,
-   "title": "RN E8 Medical Telemetry (New Grad), West Penn Hospital",
-   "uid": "workday:highmarkhealth.wd1/highmark:RN-E8-Medical-Telemetry--New-Grad---West-Penn-Hospital_J291008"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "lplfinancial",
-   "hours_open": 1084.9,
-   "title": "New Grad January 2027 - Business Development Associate",
-   "uid": "workday:lplfinancial.wd1/university:New-Grad-January-2027---Business-Development-Associate_R-054515"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "jci",
-   "hours_open": 308.8,
-   "title": "ACE Technical Sales - Fire Suppression (Dallas, TX)",
-   "uid": "workday:jci.wd5/JCI:ACE-Technical-Sales---Fire-Suppression--Dallas--TX-_WD30279378"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "nasdaq",
-   "hours_open": 303.5,
-   "title": "Junior Software Engineer",
-   "uid": "workday:nasdaq.wd1/Global_External_Site:Junior-Software-Engineer_R0026959-1"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "ryan",
-   "hours_open": 852.0,
-   "title": "Summer 2027 Intern, Software Engineering",
-   "uid": "workday:ryan.wd1/RyanCareers:Summer-2027-Intern--Software-Engineering_R0020806-1"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "priceline",
-   "hours_open": 685.0,
-   "title": "Associate Software Engineer",
-   "uid": "workday:priceline.wd1/Priceline:Associate-Software-Engineer_R5911"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "kiongroup",
-   "hours_open": 715.7,
-   "title": "Controls Engineer (New Graduate/Early Career)",
-   "uid": "workday:kiongroup.wd3/KION_SCS:Controls-Engineer--New-Graduate-Early-Career-_JR-0096964"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "jainglobal",
-   "hours_open": 1084.9,
-   "title": "Junior Developer, Compliance",
-   "uid": "workday:jainglobal.wd5/ExternalSite:Junior-Developer--Compliance_JR100626-1"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "relx",
-   "hours_open": 711.0,
-   "title": "Tech Accelerate Graduate Program - Software Engineer I",
-   "uid": "workday:relx.wd3/RiskSolutions:Tech-Accelerate-Graduate-Program_R120836"
-  },
-  {
-   "closed_at": 1796367907,
    "company": "lseg",
    "hours_open": 1208.5,
    "title": "Intern - Software Engineer",
@@ -5599,8 +5536,71 @@
    "hours_open": 0.4,
    "title": "information technology (IT) analyst",
    "uid": "jobbank:control systems analyst:50837138"
+  },
+  {
+   "closed_at": 1796543470,
+   "company": "ESTI",
+   "hours_open": 130.1,
+   "title": "cloud infrastructure engineer",
+   "uid": "jobbank:infrastructure analyst:50839303"
+  },
+  {
+   "closed_at": 1796543470,
+   "company": "Zaber Technologies",
+   "hours_open": 164.9,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50833619"
+  },
+  {
+   "closed_at": 1796543470,
+   "company": "Citylitics",
+   "hours_open": 164.9,
+   "title": "data engineer",
+   "uid": "jobbank:infrastructure analyst:50833664"
+  },
+  {
+   "closed_at": 1796543470,
+   "company": "City of Kelowna",
+   "hours_open": 179.0,
+   "title": "systems security analyst",
+   "uid": "jobbank:infrastructure analyst:50809848"
+  },
+  {
+   "closed_at": 1796543470,
+   "company": "Zion Robotics & Controls Inc",
+   "hours_open": 381.4,
+   "title": "robotics programmer",
+   "uid": "jobbank:junior programmer:50730392"
+  },
+  {
+   "closed_at": 1796543470,
+   "company": "Workada",
+   "hours_open": 22.6,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50836949"
+  },
+  {
+   "closed_at": 1796543470,
+   "company": "Source Code",
+   "hours_open": 19.1,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:50868351"
+  },
+  {
+   "closed_at": 1796543470,
+   "company": "T-Soft Consulting Inc",
+   "hours_open": 2264.8,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50080344"
+  },
+  {
+   "closed_at": 1796543470,
+   "company": "CarePartners",
+   "hours_open": 5.1,
+   "title": "network administrator",
+   "uid": "jobbank:network administrator:50871318"
   }
  ],
- "count": 803,
- "updated_at": 1796526597
+ "count": 809,
+ "updated_at": 1796543470
 }
