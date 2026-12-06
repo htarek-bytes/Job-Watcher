@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1796367907,
-   "company": "salesforce",
-   "hours_open": 302.3,
-   "title": "Software Engineering AMTS (College Grad)",
-   "uid": "workday:salesforce.wd12/Futureforce_NewGradRoles:Software-Engineering-AMTS--College-Grad-_JR368047"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "ncr",
-   "hours_open": 79.8,
-   "title": "Solutions Engineer",
-   "uid": "workday:ncr.wd1/ext_us:Solutions-Engineer_R0159180-2"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "newrez",
-   "hours_open": 2201.5,
-   "title": "2027 Summer Internship - Software Developer",
-   "uid": "workday:newrez.wd1/NRZ:XMLNAME-2027-Summer-Internship---Software-Developer_R10390"
-  },
-  {
-   "closed_at": 1796367907,
    "company": "highmarkhealth",
    "hours_open": 308.8,
    "title": "RN E8 Medical Telemetry (New Grad), West Penn Hospital",
@@ -5599,8 +5578,29 @@
    "hours_open": 168.9,
    "title": "Software Engineer Intern - Orlando",
    "uid": "workday:masseyservices.wd5/masseyservices:BI-Software-Engineer-Intern---Orlando_JR104566"
+  },
+  {
+   "closed_at": 1796526597,
+   "company": "Métis Nation British Columbia",
+   "hours_open": 14.4,
+   "title": "systems security analyst",
+   "uid": "jobbank:infrastructure analyst:50853134"
+  },
+  {
+   "closed_at": 1796526597,
+   "company": "ESTI",
+   "hours_open": 17.9,
+   "title": "cloud infrastructure engineer",
+   "uid": "jobbank:specialiste infrastructure:50839303"
+  },
+  {
+   "closed_at": 1796526597,
+   "company": "Workada",
+   "hours_open": 0.4,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:control systems analyst:50837138"
   }
  ],
- "count": 802,
- "updated_at": 1796525187
+ "count": 803,
+ "updated_at": 1796526597
 }
