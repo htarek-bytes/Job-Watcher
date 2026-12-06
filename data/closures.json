@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1796367907,
-   "company": "ncratleos",
-   "hours_open": 303.5,
-   "title": "Junior Software Engineer",
-   "uid": "workday:ncratleos.wd1/ext_non_usalteos:Junior-Software-Engineer_R1155200"
-  },
-  {
-   "closed_at": 1796367907,
    "company": "nordsonhcm",
    "hours_open": 1367.6,
    "title": "Intern (Software Engineering)",
@@ -5599,8 +5592,15 @@
    "hours_open": 1050.6,
    "title": "systems analyst",
    "uid": "jobbank:analyste de systemes:50412027"
+  },
+  {
+   "closed_at": 1796522593,
+   "company": "ESTI",
+   "hours_open": 16.8,
+   "title": "cloud infrastructure engineer",
+   "uid": "jobbank:specialiste infrastructure:50839303"
   }
  ],
- "count": 803,
- "updated_at": 1796516123
+ "count": 801,
+ "updated_at": 1796522593
 }
