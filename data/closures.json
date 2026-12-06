@@ -2,48 +2,6 @@
  "closed": [
   {
    "closed_at": 1796367907,
-   "company": "Amazon",
-   "hours_open": 332.6,
-   "title": "Software Dev Engineer - AWS Glacier",
-   "uid": "amazon:amazon:10607741"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "micron",
-   "hours_open": 80.7,
-   "title": "New College Grad - Product Applications Engineer",
-   "uid": "workday:micron.wd1/External:New-College-Grad---Product-Applications-Engineer_JR118104-1"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "micron",
-   "hours_open": 80.7,
-   "title": "Intern - Product Development AI",
-   "uid": "workday:micron.wd1/External:Intern---Product-Development-AI_JR116871"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "selinc",
-   "hours_open": 302.3,
-   "title": "Sales Engineer - Power Systems",
-   "uid": "workday:selinc.wd1/SEL:Sales-Engineer---Power-Systems_2026-24799"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "selinc",
-   "hours_open": 194.7,
-   "title": "Power Engineer Intern",
-   "uid": "workday:selinc.wd1/SEL:Power-Engineer-Intern_2026-24966-1"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "selinc",
-   "hours_open": 1162.1,
-   "title": "Software Engineer Intern",
-   "uid": "workday:selinc.wd1/SEL:Software-Engineer-Intern_2026-22958"
-  },
-  {
-   "closed_at": 1796367907,
    "company": "cursor",
    "hours_open": 2198.1,
    "title": "Forward Deployed Engineer",
@@ -5599,8 +5557,50 @@
    "hours_open": 10.0,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50868351"
+  },
+  {
+   "closed_at": 1796554772,
+   "company": "Nord Quantique",
+   "hours_open": 384.5,
+   "title": "control systems engineer",
+   "uid": "jobbank:control systems analyst:50761031"
+  },
+  {
+   "closed_at": 1796554772,
+   "company": "Workada",
+   "hours_open": 25.7,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50836949"
+  },
+  {
+   "closed_at": 1796554772,
+   "company": "Source Code",
+   "hours_open": 22.2,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:50868351"
+  },
+  {
+   "closed_at": 1796554772,
+   "company": "Mardel 3PL Inc.",
+   "hours_open": 181.3,
+   "title": "systems analyst",
+   "uid": "jobbank:control systems analyst:50669734"
+  },
+  {
+   "closed_at": 1796554772,
+   "company": "CloudLabs",
+   "hours_open": 181.3,
+   "title": "systems analyst",
+   "uid": "jobbank:control systems analyst:50053328"
+  },
+  {
+   "closed_at": 1796554772,
+   "company": "Cogent Security",
+   "hours_open": 2286.7,
+   "title": "Forward Deployed Agent Engineer - Early Career",
+   "uid": "simplify:listings:3e1957cd-768a-47fc-9140-cae0d35bb273"
   }
  ],
  "count": 806,
- "updated_at": 1796552045
+ "updated_at": 1796554773
 }
