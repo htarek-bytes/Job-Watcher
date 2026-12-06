@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1796367907,
-   "company": "lplfinancial",
-   "hours_open": 2198.1,
-   "title": "New Grad 2027 - Business Development Associate",
-   "uid": "workday:lplfinancial.wd1/university:Business-Development-Associate_R-053108"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "rockwellautomation",
-   "hours_open": 302.3,
-   "title": "Intern, Software Developer/Engineering",
-   "uid": "workday:rockwellautomation.wd1/External-Rockwell-Automation-Early-Careers:Intern--Software-Developer-Engineering_R26-8666-1"
-  },
-  {
-   "closed_at": 1796367907,
    "company": "salesforce",
    "hours_open": 302.3,
    "title": "Software Engineering AMTS (College Grad)",
@@ -5599,8 +5585,22 @@
    "hours_open": 1228.1,
    "title": "Associate Software Engineer",
    "uid": "simplify:listings:ab71d070-1a5b-40d5-a65e-a1b8fbf30f38"
+  },
+  {
+   "closed_at": 1796525186,
+   "company": "Workada",
+   "hours_open": 21.4,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50837138"
+  },
+  {
+   "closed_at": 1796525186,
+   "company": "masseyservices",
+   "hours_open": 168.9,
+   "title": "Software Engineer Intern - Orlando",
+   "uid": "workday:masseyservices.wd5/masseyservices:BI-Software-Engineer-Intern---Orlando_JR104566"
   }
  ],
- "count": 809,
- "updated_at": 1796525084
+ "count": 802,
+ "updated_at": 1796525187
 }
