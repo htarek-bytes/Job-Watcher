@@ -2,76 +2,6 @@
  "closed": [
   {
    "closed_at": 1796399497,
-   "company": "checkout.com",
-   "hours_open": 816.6,
-   "title": "Solutions Engineer - Payments ",
-   "uid": "ashby:checkout.com:3ac4e2ae-eb24-4da2-961e-42e3fd1b2b3c"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "embedding-vc",
-   "hours_open": 2067.9,
-   "title": "Software Engineer, Agent",
-   "uid": "ashby:embedding-vc:5d382f97-5444-45b6-b491-140e88d151a7"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "embedding-vc",
-   "hours_open": 2067.9,
-   "title": "Software Engineer, Enterprise AI Platform",
-   "uid": "ashby:embedding-vc:b49531ff-4850-4bab-8fbf-72a8ec299e60"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "exa",
-   "hours_open": 1466.9,
-   "title": "Software Engineer, Intern",
-   "uid": "ashby:exa:a9e01521-66f1-481b-89da-ec01d4620f16"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "goaly",
-   "hours_open": 881.0,
-   "title": "Applied AI Engineer — Early Career",
-   "uid": "ashby:goaly:ff6ec280-f5c6-4151-8bfd-e75ff8004c89"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "agave",
-   "hours_open": 882.4,
-   "title": "Customer Solutions Engineer (CSE)",
-   "uid": "ashby:agave:a8b424c2-ccef-4b16-8614-6973e79581a4"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "exa",
-   "hours_open": 1466.9,
-   "title": "Software Engineer, Developer",
-   "uid": "ashby:exa:98a8bab6-4cbf-4d39-a5a7-0867addc4086"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "agave",
-   "hours_open": 882.4,
-   "title": "Software Engineer",
-   "uid": "ashby:agave:986e328a-7d38-4092-a3ac-e54dcafe1287"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "magnetforensics",
-   "hours_open": 341.4,
-   "title": "Information Security Analyst Co-op (Winter 2027)",
-   "uid": "lever:magnetforensics:21c3d181-2751-4255-8084-f82cdc799483"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "aerovect",
-   "hours_open": 341.4,
-   "title": "Software Engineer, ML Ops",
-   "uid": "ashby:aerovect:6058be12-918f-4016-87d8-cdbeb0ecdfbf"
-  },
-  {
-   "closed_at": 1796399497,
    "company": "check-technologies",
    "hours_open": 1215.0,
    "title": "Partner Engineer",
@@ -5599,8 +5529,78 @@
    "hours_open": 314.3,
    "title": "Software Development Engineer, VirtSat Team",
    "uid": "amazon:amazon:10612974"
+  },
+  {
+   "closed_at": 1796686123,
+   "company": "draftkings",
+   "hours_open": 1127.8,
+   "title": "Software Engineer Intern (Summer 2027)",
+   "uid": "workday:draftkings.wd1/Campus_Career_Portal:Software-Engineer-Intern--Summer-2027-_JR14928"
+  },
+  {
+   "closed_at": 1796686123,
+   "company": "rockwellautomation",
+   "hours_open": 283.1,
+   "title": "Intern, Software Engineer",
+   "uid": "workday:rockwellautomation.wd1/External_Rockwell_Automation:Intern--Software-Engineer_R26-5303-2"
+  },
+  {
+   "closed_at": 1796686123,
+   "company": "ryan",
+   "hours_open": 324.4,
+   "title": "Summer 2027 Intern, Application Development",
+   "uid": "workday:ryan.wd1/RyanCareers:Summer-2027-Intern--Application-Development_R0020810-1"
+  },
+  {
+   "closed_at": 1796686123,
+   "company": "rockwellautomation",
+   "hours_open": 361.5,
+   "title": "Intern, Software Developer/Engineering",
+   "uid": "workday:rockwellautomation.wd1/External_Rockwell_Automation:Intern--Software-Developer-Engineering_R26-8666-2"
+  },
+  {
+   "closed_at": 1796686123,
+   "company": "verkada",
+   "hours_open": 2155.4,
+   "title": "Embedded Software Engineer - Access Control",
+   "uid": "greenhouse:verkada:5233102007"
+  },
+  {
+   "closed_at": 1796686123,
+   "company": "priceline",
+   "hours_open": 773.4,
+   "title": "Associate Software Engineer",
+   "uid": "workday:priceline.wd1/Priceline:Associate-Software-Engineer_R5911"
+  },
+  {
+   "closed_at": 1796686123,
+   "company": "synnex",
+   "hours_open": 2307.9,
+   "title": "Power Design Engineer (New College Grad)",
+   "uid": "workday:synnex.wd5/hyvecareers:Electrical-Analysis-Engineer--New-Graduate_R54982"
+  },
+  {
+   "closed_at": 1796686123,
+   "company": "Bcore",
+   "hours_open": 782.9,
+   "title": "Junior Software Developer",
+   "uid": "simplify:listings:78b74232-2ab0-40bd-9b72-9d83e067a67a"
+  },
+  {
+   "closed_at": 1796686123,
+   "company": "RTX",
+   "hours_open": 1542.4,
+   "title": "Research Software Engineer 1",
+   "uid": "simplify:listings:a3488e6f-c542-4279-9aef-97a3f424a008"
+  },
+  {
+   "closed_at": 1796686123,
+   "company": "RTX",
+   "hours_open": 0.9,
+   "title": "Systems Engineer 1",
+   "uid": "simplify:listings:8c3db362-d08e-4a08-b8a0-33eac2cff22e"
   }
  ],
- "count": 857,
- "updated_at": 1796682794
+ "count": 810,
+ "updated_at": 1796686124
 }
