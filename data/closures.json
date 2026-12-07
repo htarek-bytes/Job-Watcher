@@ -2,97 +2,6 @@
  "closed": [
   {
    "closed_at": 1796367907,
-   "company": "hntb",
-   "hours_open": 919.3,
-   "title": "Returning New Grad Software Engineer I (For Current/Previous HNTB Interns ONLY)",
-   "uid": "workday:hntb.wd5/hntb_careers:Returning-New-Grad-Software-Engineer-I--For-Current-Previous-HNTB-Interns-ONLY-_R-32175-1"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "hntb",
-   "hours_open": 1390.1,
-   "title": "Engineer I",
-   "uid": "workday:hntb.wd5/hntb_careers:Engineer-I_R-30550"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "hntb",
-   "hours_open": 1390.1,
-   "title": "Roadway Engineer I",
-   "uid": "workday:hntb.wd5/hntb_careers:Roadway-Engineer-I_R-31730"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "hntb",
-   "hours_open": 1390.1,
-   "title": "Transportation Engineer I",
-   "uid": "workday:hntb.wd5/hntb_careers:Transportation-Engineer-I_R-31854"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "hntb",
-   "hours_open": 812.0,
-   "title": "Bridge Engineer I",
-   "uid": "workday:hntb.wd5/hntb_careers:Engineer-I_R-32230"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "hntb",
-   "hours_open": 990.3,
-   "title": "Structures Intern Engineer - Summer 2027",
-   "uid": "workday:hntb.wd5/hntb_university_careers:Structures-Intern-Engineer---Summer-2027_R-31589-1"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "hpe",
-   "hours_open": 878.2,
-   "title": "Pre-Sales Graduate",
-   "uid": "workday:hpe.wd5/jobsathpe:Pre-Sales-Graduate_1216735"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "hastingsdirect",
-   "hours_open": 1260.1,
-   "title": "Junior Test Automation Engineer",
-   "uid": "workday:hastingsdirect.wd3/external_careers:Junior-Test-Automation-Engineer_60012310-1"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "hntb",
-   "hours_open": 1390.1,
-   "title": "New Grad Engineer I",
-   "uid": "workday:hntb.wd5/hntb_careers:New-Grad-Engineer-I_R-31894-1"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "hpe",
-   "hours_open": 1139.8,
-   "title": "Technical Sales Graduate",
-   "uid": "workday:hpe.wd5/jobsathpe:Technical-Sales-Graduate_1213591-1"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "hcsc",
-   "hours_open": 835.4,
-   "title": "Early Careers - Cybersecurity Operations Intern",
-   "uid": "workday:hcsc.wd1/HCSC_External:Early-Careers---Cybersecurity-Operations-Intern_R0059508"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "hcsc",
-   "hours_open": 1409.4,
-   "title": "Early Careers - Infrastructure Engineer Intern",
-   "uid": "workday:hcsc.wd1/HCSC_External:Early-Careers---Infrastructure-Engineer-Intern_R0059506"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "hcsc",
-   "hours_open": 1367.9,
-   "title": "Early Careers - Systems Analyst Intern",
-   "uid": "workday:hcsc.wd1/HCSC_External:Early-Careers---Systems-Analyst-Intern_R0059498"
-  },
-  {
-   "closed_at": 1796367907,
    "company": "AeroVironment",
    "hours_open": 1400.1,
    "title": "Associate Software Engineer",
@@ -5599,8 +5508,99 @@
    "hours_open": 95.0,
    "title": "Software Engineer 1",
    "uid": "simplify:listings:b822ce2a-8262-4046-8ad3-28b3e0d6f89b"
+  },
+  {
+   "closed_at": 1796637164,
+   "company": "Weekday AI",
+   "hours_open": 74.5,
+   "title": "Founding Engineer",
+   "uid": "workable:weekday-1:4A82157F21"
+  },
+  {
+   "closed_at": 1796637164,
+   "company": "Weekday AI",
+   "hours_open": 74.5,
+   "title": "Agentic QA Engineer",
+   "uid": "workable:weekday-1:57EBD7D392"
+  },
+  {
+   "closed_at": 1796637164,
+   "company": "Weekday AI",
+   "hours_open": 74.5,
+   "title": "AI Engineer",
+   "uid": "workable:weekday-1:1DB0917CC9"
+  },
+  {
+   "closed_at": 1796637164,
+   "company": "Weekday AI",
+   "hours_open": 74.5,
+   "title": "ML Research Engineer",
+   "uid": "workable:weekday-1:A11B86D659"
+  },
+  {
+   "closed_at": 1796637164,
+   "company": "blackrock",
+   "hours_open": 72.1,
+   "title": "2027 CUNY Sophomore Internship Program - Technology - Software Engineering - New York",
+   "uid": "workday:blackrock.wd1/BlackRock_Early_Careers_Program:XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339"
+  },
+  {
+   "closed_at": 1796637164,
+   "company": "broadcom",
+   "hours_open": 72.1,
+   "title": "Wafer Fab Test & Inspection Associate Engineer",
+   "uid": "workday:broadcom.wd1/external_career:Wafer-Fab-Test---Inspection-Associate-Engineer_R028119-3"
+  },
+  {
+   "closed_at": 1796637164,
+   "company": "Weekday AI",
+   "hours_open": 74.5,
+   "title": "Full Stack Product Engineer",
+   "uid": "workable:weekday-1:E10A79A1DC"
+  },
+  {
+   "closed_at": 1796637164,
+   "company": "Weekday AI",
+   "hours_open": 74.5,
+   "title": "Forward Deployed Engineer",
+   "uid": "workable:weekday-1:9ADAE9FD00"
+  },
+  {
+   "closed_at": 1796637164,
+   "company": "Amazon",
+   "hours_open": 303.7,
+   "title": "Software Development Engineer, Amazon Customer Service",
+   "uid": "amazon:amazon:10612886"
+  },
+  {
+   "closed_at": 1796637164,
+   "company": "Microchip Technology",
+   "hours_open": 121.9,
+   "title": "Reliability Engineer 1",
+   "uid": "simplify:listings:07603023-45cb-43c3-9c3a-9276d9e90221"
+  },
+  {
+   "closed_at": 1796637164,
+   "company": "boeing",
+   "hours_open": 2280.9,
+   "title": "Associate Software Engineer",
+   "uid": "workday:boeing.wd1/EXTERNAL_CAREERS:Software-Engineer_JR2026517990-1"
+  },
+  {
+   "closed_at": 1796637164,
+   "company": "Weekday AI",
+   "hours_open": 74.5,
+   "title": "Full Stack Engineer",
+   "uid": "workable:weekday-1:44874DAD05"
+  },
+  {
+   "closed_at": 1796637164,
+   "company": "Weekday AI",
+   "hours_open": 74.5,
+   "title": "Power BI Developer",
+   "uid": "workable:weekday-1:F32D389326"
   }
  ],
- "count": 829,
- "updated_at": 1796633937
+ "count": 813,
+ "updated_at": 1796637165
 }
