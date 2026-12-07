@@ -2,62 +2,6 @@
  "closed": [
   {
    "closed_at": 1796367907,
-   "company": "Axcelis Technologies",
-   "hours_open": 1902.8,
-   "title": "Software Applications Engineer 1",
-   "uid": "simplify:listings:ae901c8a-4c94-4381-a067-cf2cd4c4d497"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "Micron Technology",
-   "hours_open": 149.5,
-   "title": "Software Engineer New Grad",
-   "uid": "simplify:listings:2bc345ba-6706-4efb-925f-c449a37bc3d5"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "Astrion",
-   "hours_open": 2234.8,
-   "title": "Junior Software Developer - Datalinks Test Flight",
-   "uid": "simplify:listings:9d9eb552-2b86-429d-875e-4c930c609200"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "Astrion",
-   "hours_open": 2191.7,
-   "title": "Systems Integration and Test Engineer - Junior",
-   "uid": "simplify:listings:6903720f-3464-468b-8740-926f398cab89"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "TikTok",
-   "hours_open": 2234.8,
-   "title": "Machine Learning Engineer New Grad - Performance Monetization",
-   "uid": "simplify:listings:026bd529-ffe1-45ee-8845-df907c700cdc"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "TikTok",
-   "hours_open": 2234.8,
-   "title": "Frontend Software Engineer New Grad - Ads Interface",
-   "uid": "simplify:listings:43cac478-76b4-4968-9ede-e3293fd02c28"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "TikTok",
-   "hours_open": 2234.8,
-   "title": "Software Engineer New Grad - Ads Infrastructure",
-   "uid": "simplify:listings:46575741-75da-4faf-bcef-a1e47eb90fd2"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "TikTok",
-   "hours_open": 2234.8,
-   "title": "Machine Learning Engineer New Grad - Search Ads",
-   "uid": "simplify:listings:0e9e78f5-653e-4e42-bda0-7183bbd7045a"
-  },
-  {
-   "closed_at": 1796367907,
    "company": "TikTok",
    "hours_open": 2234.8,
    "title": "Machine Learning Engineer New Grad - Recommendation",
@@ -5599,8 +5543,64 @@
    "hours_open": 1925.6,
    "title": "information systems analyst - computer systems",
    "uid": "jobbank:systems analyst:50311291"
+  },
+  {
+   "closed_at": 1796657425,
+   "company": "Source Code",
+   "hours_open": 4.9,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50873746"
+  },
+  {
+   "closed_at": 1796657425,
+   "company": "Métis Nation British Columbia",
+   "hours_open": 50.7,
+   "title": "systems security analyst",
+   "uid": "jobbank:infrastructure analyst:50853134"
+  },
+  {
+   "closed_at": 1796657425,
+   "company": "VAST Data",
+   "hours_open": 156.6,
+   "title": "Software Engineer New Grad",
+   "uid": "simplify:listings:a5b0c457-adcc-42d8-8b16-785d591a20d3"
+  },
+  {
+   "closed_at": 1796657425,
+   "company": "mongodb",
+   "hours_open": 2089.8,
+   "title": "Software Engineer 3, AI Framework Integrations",
+   "uid": "greenhouse:mongodb:8127772"
+  },
+  {
+   "closed_at": 1796657425,
+   "company": "focalsystems",
+   "hours_open": 2158.4,
+   "title": "Infrastructure Engineer",
+   "uid": "greenhouse:focalsystems:6116777004"
+  },
+  {
+   "closed_at": 1796657425,
+   "company": "focalsystems",
+   "hours_open": 2276.9,
+   "title": "Full Stack Software Engineer (Python / React)",
+   "uid": "greenhouse:focalsystems:6112328004"
+  },
+  {
+   "closed_at": 1796657425,
+   "company": "DPMSYSTEMS IT CONSULTING SERVICES",
+   "hours_open": 1281.9,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:information systems analyst:50311291"
+  },
+  {
+   "closed_at": 1796657425,
+   "company": "andurilindustries",
+   "hours_open": 1148.2,
+   "title": "Manufacturing Test Engineer, Product & Integration",
+   "uid": "greenhouse:andurilindustries:5270165007"
   }
  ],
- "count": 802,
- "updated_at": 1796639652
+ "count": 808,
+ "updated_at": 1796657425
 }
