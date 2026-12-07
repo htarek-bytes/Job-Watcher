@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1796367907,
-   "company": "philips",
-   "hours_open": 1719.6,
-   "title": "Software Engineer Intern 磁共振软件开发实习生",
-   "uid": "workday:philips.wd3/jobs-and-careers:Software-Engineer-Intern_591952"
-  },
-  {
-   "closed_at": 1796367907,
    "company": "pimco",
    "hours_open": 2201.5,
    "title": "2027 Summer Intern - Technology Analyst, Software Engineering",
@@ -5599,8 +5592,15 @@
    "hours_open": 2262.0,
    "title": "Security Software Engineer (Starlink)",
    "uid": "greenhouse:spacex:8719865002"
+  },
+  {
+   "closed_at": 1796604117,
+   "company": "Amazon",
+   "hours_open": 86.7,
+   "title": "Software Development Engineer, Vendor Funding Applications,  Vendor Funding ",
+   "uid": "amazon:amazon:10619114"
   }
  ],
- "count": 807,
- "updated_at": 1796597971
+ "count": 801,
+ "updated_at": 1796604118
 }
