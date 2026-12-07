@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1796367907,
-   "company": "Hewlett Packard Enterprise",
-   "hours_open": 1392.4,
-   "title": "Systems/Software Engineer 1",
-   "uid": "simplify:listings:4da6a748-d1fc-4dc3-b3f7-7aaf4533f1d7"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "EvenUp",
-   "hours_open": 1551.9,
-   "title": "Software Engineer New Grad - AI Entities",
-   "uid": "simplify:listings:5d0c84fa-1994-4946-a104-4a9b317a3f9c"
-  },
-  {
-   "closed_at": 1796367907,
    "company": "Axcelis Technologies",
    "hours_open": 1902.8,
    "title": "Software Applications Engineer 1",
@@ -5599,8 +5585,22 @@
    "hours_open": 2073.8,
    "title": "Associate Engineer",
    "uid": "simplify:listings:3ee60348-39b1-4a67-b417-dfaf6fd38d00"
+  },
+  {
+   "closed_at": 1796639651,
+   "company": "datadog",
+   "hours_open": 2191.5,
+   "title": "Commercial Sales Engineer - Boston",
+   "uid": "greenhouse:datadog:7452669"
+  },
+  {
+   "closed_at": 1796639651,
+   "company": "DPMSYSTEMS IT CONSULTING SERVICES",
+   "hours_open": 1925.6,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:systems analyst:50311291"
   }
  ],
- "count": 801,
- "updated_at": 1796637431
+ "count": 802,
+ "updated_at": 1796639652
 }
