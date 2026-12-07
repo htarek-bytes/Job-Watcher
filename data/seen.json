@@ -1,5 +1,5 @@
 {
- "count": 13267,
+ "count": 13272,
  "uids": {
   "amazon:amazon:10512552": 1788454653,
   "amazon:amazon:10512990": 1788454653,
@@ -9188,9 +9188,11 @@
   "simplify:listings:b5b550d8-07b7-48d1-a1ba-9aa09a1cc8c1": 1793142590,
   "simplify:listings:b5c1fef0-1b4d-45d7-aebe-2baa0c94063b": 1788322770,
   "simplify:listings:b5d78578-847e-43f2-9ade-3b44ae95b38b": 1795829567,
+  "simplify:listings:b5fdc0e5-279d-4f4c-a8c9-a6f67e50ca90": 1796687111,
   "simplify:listings:b638e646-a8c7-484b-9b2b-51e2b939e5c6": 1788322770,
   "simplify:listings:b66fea62-a88a-49b8-b4b3-8a1e383f3a74": 1795482917,
   "simplify:listings:b670db2d-c732-42ce-9b3c-0ba2e7ebe208": 1788322770,
+  "simplify:listings:b69645b8-135a-4630-b46d-745c12a13e1d": 1796687111,
   "simplify:listings:b6b9eec8-f1ef-4f9a-b177-9dcf697a5de9": 1795220560,
   "simplify:listings:b6cfb1a4-f1f9-4894-a725-982afa329551": 1791513396,
   "simplify:listings:b6f8c62c-4d2c-44f5-8147-cca845fe05d3": 1795170448,
@@ -9486,6 +9488,7 @@
   "simplify:listings:e4257972-9082-4e69-82f8-0ddbbe3f79be": 1792452929,
   "simplify:listings:e477c19e-0543-43fc-af92-9a394bca77e5": 1792017471,
   "simplify:listings:e4824029-8de4-4ad1-9c18-b4c968025116": 1788322770,
+  "simplify:listings:e4c9afac-dcb1-4148-a536-45c045b8ed97": 1796687111,
   "simplify:listings:e5120578-f019-43c6-9320-1c5f4685d5d8": 1788322770,
   "simplify:listings:e516341f-94fb-46d4-acbf-424091977db5": 1795170448,
   "simplify:listings:e52513e2-804f-43b4-ae87-411d4c56ff26": 1790146560,
@@ -12631,6 +12634,7 @@
   "workday:nidec.wd1/nidec:Applications-Engineer-I_R0018610": 1795275382,
   "workday:nidec.wd1/nidec:Hardware-Electronics-Engineer-I_R0014784": 1788377835,
   "workday:nidec.wd1/nidec:Sales-Engineer---MI_R0013538-1": 1788750148,
+  "workday:nike.wd1/nke:NIKE--Inc-Innovation-Underfoot-Systems-Engineer-Graduate-Internship_R-94431": 1796687111,
   "workday:nordsonhcm.wd501/nordsoncareers:Intern---Manufacturing-Electronics---Software-Engineering_REQ52925": 1791444372,
   "workday:nordsonhcm.wd501/nordsoncareers:Intern--Software-Engineering-_REQ53006": 1791444372,
   "workday:nordstrom.wd501/nordstrom_careers:Junior-SRE--Seattle-WA-_R-882591": 1791444372,
@@ -12703,6 +12707,7 @@
   "workday:oshkoshcorporation.wd5/Oshkosh:Engineering-Intern---Mechanical--Summer-2027-_R49823": 1792473552,
   "workday:oshkoshcorporation.wd5/Oshkosh:FEA-Engineer-Intern_R51129": 1792020478,
   "workday:oshkoshcorporation.wd5/Oshkosh:Fluid-Power-Engineer-Intern_R51242": 1792473552,
+  "workday:oshkoshcorporation.wd5/Oshkosh:Project-Engineer-I_R52525": 1796687111,
   "workday:oshkoshcorporation.wd5/Oshkosh:Robotics-Programming-Engineer-Intern_R49597": 1789425451,
   "workday:oshkoshcorporation.wd5/Oshkosh:Software-Engineer-Intern---Summer-2027_R50321": 1789425451,
   "workday:oshkoshcorporation.wd5/Oshkosh:Software-Engineering-Intern_R49493": 1789513197,
@@ -13269,5 +13274,5 @@
   "workday:zoll.wd5/ZOLLMedicalCorp:Software-Engineering-Intern_R20923": 1795544022,
   "workday:zoom.wd5/zoom:Solutions-Engineer---Federal_R19541": 1789106107
  },
- "updated_at": 1796686124
+ "updated_at": 1796687111
 }
