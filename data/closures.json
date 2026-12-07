@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1796367907,
-   "company": "nwis",
-   "hours_open": 2219.5,
-   "title": "Software Engineer 1",
-   "uid": "workday:nwis.wd12/NW:Software-Engineer-1_JR100150"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "oshkoshcorporation",
-   "hours_open": 2201.5,
-   "title": "Engineer Intern - Industrial (Summer 2027)",
-   "uid": "workday:oshkoshcorporation.wd5/Oshkosh:Engineer-Intern---Industrial_R49877"
-  },
-  {
-   "closed_at": 1796367907,
-   "company": "ncr",
-   "hours_open": 1572.4,
-   "title": "Associate Applied Engineer, Sales Engineering - Atlanta, GA",
-   "uid": "workday:ncr.wd1/ext_us:Associate-Applied-Engineer--Sales-Engineering_R0157253-1"
-  },
-  {
-   "closed_at": 1796367907,
    "company": "ncratleos",
    "hours_open": 303.5,
    "title": "Software Engineering Internship",
@@ -5599,8 +5578,29 @@
    "hours_open": 1075.5,
    "title": "systems analyst",
    "uid": "jobbank:analyste de systemes:50412027"
+  },
+  {
+   "closed_at": 1796606127,
+   "company": "ESTI",
+   "hours_open": 147.5,
+   "title": "cloud infrastructure engineer",
+   "uid": "jobbank:infrastructure analyst:50839303"
+  },
+  {
+   "closed_at": 1796606127,
+   "company": "City of Kelowna",
+   "hours_open": 196.4,
+   "title": "systems security analyst",
+   "uid": "jobbank:infrastructure analyst:50809848"
+  },
+  {
+   "closed_at": 1796606127,
+   "company": "Canadian Canning Inc.",
+   "hours_open": 196.4,
+   "title": "systems analyst",
+   "uid": "jobbank:analyste de systemes:50550876"
   }
  ],
- "count": 802,
- "updated_at": 1796605938
+ "count": 803,
+ "updated_at": 1796606127
 }
