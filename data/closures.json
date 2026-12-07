@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1796367907,
-   "company": "AeroVironment",
-   "hours_open": 1400.1,
-   "title": "Associate Software Engineer",
-   "uid": "simplify:listings:60306e7f-505d-46e5-9416-d35214b79936"
-  },
-  {
-   "closed_at": 1796367907,
    "company": "Hewlett Packard Enterprise",
    "hours_open": 1392.4,
    "title": "Systems/Software Engineer 1",
@@ -5599,8 +5592,15 @@
    "hours_open": 74.5,
    "title": "Power BI Developer",
    "uid": "workable:weekday-1:F32D389326"
+  },
+  {
+   "closed_at": 1796637430,
+   "company": "AssetMark",
+   "hours_open": 2073.8,
+   "title": "Associate Engineer",
+   "uid": "simplify:listings:3ee60348-39b1-4a67-b417-dfaf6fd38d00"
   }
  ],
- "count": 813,
- "updated_at": 1796637165
+ "count": 801,
+ "updated_at": 1796637431
 }
