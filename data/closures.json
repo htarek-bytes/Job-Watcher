@@ -2,251 +2,6 @@
  "closed": [
   {
    "closed_at": 1796399497,
-   "company": "embedding-vc",
-   "hours_open": 1025.4,
-   "title": "AI Engineer",
-   "uid": "ashby:embedding-vc:778637f7-cf85-4d17-8e05-aab7847f91e5"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "brainco",
-   "hours_open": 1058.2,
-   "title": "AI Product Engineer, 2027 New Grad",
-   "uid": "ashby:brainco:c1788246-305f-4e4f-8b03-8444c76a466e"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "fsh",
-   "hours_open": 1073.3,
-   "title": "Engineer - Intern",
-   "uid": "ashby:fsh:baa9ae85-a578-4017-a41a-fc4999a4e077"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 1102.8,
-   "title": "Application Engineer - Trucking",
-   "uid": "ashby:applied:5abc5f1b-75d7-4e8a-aafc-808aeedd68a1"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "crusoe",
-   "hours_open": 1170.5,
-   "title": "AI Tools Engineer, Storage Infrastructure",
-   "uid": "ashby:crusoe:fb2f4059-00a0-4e89-a58b-2e8d7a3ed0c6"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "base-power",
-   "hours_open": 1011.6,
-   "title": "Software Engineer, Growth",
-   "uid": "ashby:base-power:3bc0ab1f-fac8-4390-9c89-471c942725c3"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "base-power",
-   "hours_open": 1011.6,
-   "title": "Full Stack Software Engineer, Growth",
-   "uid": "ashby:base-power:ab473247-85f9-4be7-8cd8-da909e7cc9ef"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "base-power",
-   "hours_open": 1011.6,
-   "title": "Full Stack Software Engineer, Core Experience",
-   "uid": "ashby:base-power:f7f3523e-70c0-4c4f-bf5d-6f8e39f68d1a"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "base-power",
-   "hours_open": 1011.6,
-   "title": "Software Engineer, Core Experience",
-   "uid": "ashby:base-power:8526b173-27e7-4dac-a96f-c71214906758"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "engramme",
-   "hours_open": 718.4,
-   "title": "Back-End Software Engineer (Co-op / extended internship)",
-   "uid": "ashby:engramme:9233d3f9-83d2-4967-ad97-176c11e16696"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "engramme",
-   "hours_open": 718.4,
-   "title": "Full-Stack Software Engineer (Co-op / extended internship)",
-   "uid": "ashby:engramme:06517730-61e8-4e73-bd95-2816b391a9d2"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "engramme",
-   "hours_open": 718.4,
-   "title": "Machine Learning Engineer (Co-op / extended internship)",
-   "uid": "ashby:engramme:36691537-e0fd-4aa9-9fcd-2618b433fac1"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "aurora-operations-inc",
-   "hours_open": 1412.7,
-   "title": "Software Engineer, Performance Engineering Optimization",
-   "uid": "ashby:aurora-operations-inc:b755dc84-3600-4a44-ae04-0f366883d553"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "engramme",
-   "hours_open": 881.0,
-   "title": "Research Engineer",
-   "uid": "ashby:engramme:f6324d81-9518-45a3-b404-3f87d967627d"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "aurora-operations-inc",
-   "hours_open": 1264.0,
-   "title": "ML Engineer, Behavior Planning",
-   "uid": "ashby:aurora-operations-inc:eb4cc1ef-b802-4dbb-9804-38178d7922fb"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "datacor",
-   "hours_open": 1260.2,
-   "title": "Software Engineer",
-   "uid": "greenhouse:datacor:5257433007"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "elevenlabs",
-   "hours_open": 1456.3,
-   "title": "Research Engineer",
-   "uid": "ashby:elevenlabs:3d650946-5ac2-4729-9ae4-129c43fcd0b5"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "aurelian",
-   "hours_open": 1353.2,
-   "title": "Software Engineer (New Grad)",
-   "uid": "ashby:aurelian:a2bc965f-d639-41f7-946a-67c05c22e04e"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 1353.2,
-   "title": "Hardware Validation Engineer",
-   "uid": "ashby:applied:144bad06-8389-4be9-9799-4fc6bfe441e9"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "foundationhealthcareers",
-   "hours_open": 1391.5,
-   "title": "QA Engineer",
-   "uid": "ashby:foundationhealthcareers:95d8b3d7-d18d-4dc5-8bc4-cd36d06d70e7"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "commure",
-   "hours_open": 1391.7,
-   "title": "Software Engineer, AI Integrations",
-   "uid": "ashby:commure:39e07152-a3d2-47c0-8c5b-36e8b3a6cdf5"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "aurora-operations-inc",
-   "hours_open": 1412.7,
-   "title": "Software Engineer, Geometric Generation ",
-   "uid": "ashby:aurora-operations-inc:b557e5a3-73b1-4b4b-98a2-651efc8be2d0"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "bobyard",
-   "hours_open": 1334.9,
-   "title": "Computer Vision Research Engineer - Intern ",
-   "uid": "ashby:bobyard:ae7aa71b-5ed2-4066-b173-fc0618f2ed8f"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "elevenlabs",
-   "hours_open": 1456.3,
-   "title": "Enterprise Solutions Engineer - Mexico",
-   "uid": "ashby:elevenlabs:8a587dcd-f3ff-4768-82d4-5f5e952edf6b"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "elevenlabs",
-   "hours_open": 1456.3,
-   "title": "Enterprise Solutions Engineer - Colombia",
-   "uid": "ashby:elevenlabs:ec04799b-6567-4032-8d6c-3c27261618e1"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "genesis",
-   "hours_open": 1497.0,
-   "title": "Deployment Solution Engineer",
-   "uid": "ashby:genesis:eb5b4b22-6182-43d4-8117-ec80726db2a1"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Software Engineer - Low Speed Motion Planning & Control",
-   "uid": "ashby:applied:8e420371-fb1f-4d5e-b2e2-26bd10b6389c"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "brainco",
-   "hours_open": 1058.2,
-   "title": "AI Security Engineer, 2027 New Grad",
-   "uid": "ashby:brainco:32c4e1c9-ccd1-4dca-a68b-31ad1b868030"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "brainco",
-   "hours_open": 1058.2,
-   "title": "Machine Learning Engineer, 2027 New Grad",
-   "uid": "ashby:brainco:4c9f8f00-0caf-4927-80da-02a3e53cb0cd"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "exa",
-   "hours_open": 1466.9,
-   "title": "Research Engineer, Content Understanding",
-   "uid": "ashby:exa:508f3b2e-980b-41e9-ae02-26c72ce6b775"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "commure",
-   "hours_open": 1724.9,
-   "title": "Software Engineer, Scribe AI",
-   "uid": "ashby:commure:259988fe-0389-461f-823c-36d81840d465"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "fab2",
-   "hours_open": 881.0,
-   "title": "Turbomachinery Design Engineer",
-   "uid": "ashby:fab2:ffb90341-6f70-4e47-8a4a-fc4a822c122b"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "elveo",
-   "hours_open": 881.0,
-   "title": "Software Engineer",
-   "uid": "ashby:elveo:787ea297-ce48-4d8b-a08d-2df87d524645"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 1497.1,
-   "title": "Robot Learning Engineer - Manipulation",
-   "uid": "ashby:applied:ef7fb9ed-e254-4b90-aef2-efa9c30e7cd8"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 1497.1,
-   "title": "Robot Infrastructure Engineer - Collection Tooling",
-   "uid": "ashby:applied:932de549-2882-4c0d-aeca-b4a8ef5f1f41"
-  },
-  {
-   "closed_at": 1796399497,
    "company": "crusoe",
    "hours_open": 2204.0,
    "title": "Engineer, Load Integration & Model Development",
@@ -5599,8 +5354,253 @@
    "hours_open": 981.3,
    "title": "Avionics Test Engineer I",
    "uid": "greenhouse:rocketlab:8055497003"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "Media Graph Depot Inc.",
+   "hours_open": 14.3,
+   "title": "Web application developer",
+   "uid": "jobbank:junior programmer:50878789"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "Bullet Trade Services",
+   "hours_open": 179.9,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50845061"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "aveva",
+   "hours_open": 395.8,
+   "title": "Software Developer Intern - UK",
+   "uid": "workday:aveva.wd3/AVEVA_careers:Software-Developer-Intern---UK_R015082"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "Amazon",
+   "hours_open": 313.4,
+   "title": "Software Development Engineer, Annapurna Labs - LibNVMe",
+   "uid": "amazon:amazon:10614043"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "Amazon",
+   "hours_open": 359.4,
+   "title": "Software Dev Engineer, Amazon Leo",
+   "uid": "amazon:amazon:10612231"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "ccf",
+   "hours_open": 1960.8,
+   "title": "New Grad RN Resident – Med/Surg & Telemetry Unit",
+   "uid": "workday:ccf.wd1/ClevelandClinicCareers:New-Grad-RN-Resident---Med-Surg---Telemetry-Unit_350185"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "aeva",
+   "hours_open": 433.1,
+   "title": "Systems Engineer, LiDAR Characterization",
+   "uid": "lever:aeva:bab05e15-d7ce-430a-a91c-e0f1a1034d62"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "vast",
+   "hours_open": 433.1,
+   "title": "Integration Build Engineer",
+   "uid": "greenhouse:vast:4728490006"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "aeva",
+   "hours_open": 433.1,
+   "title": "LiDAR Test & Calibration Engineer",
+   "uid": "lever:aeva:6ef71f14-3ed2-4b4a-b608-32657bb89e6b"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "aeva",
+   "hours_open": 433.1,
+   "title": "LiDAR Characterization & Perception Data Engineer",
+   "uid": "lever:aeva:7207fe0e-dcc0-4119-9c4d-46400803860f"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "agile-defense",
+   "hours_open": 2309.2,
+   "title": "Web Developer – Intermediate",
+   "uid": "lever:agile-defense:f674a127-fec6-45ec-8e9c-f4616fc89b7a"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "centricsoftware",
+   "hours_open": 1482.2,
+   "title": "PostgreSQL Database Administrator (Production DBA)",
+   "uid": "workday:centricsoftware.wd501/Centric:PostgreSQL-Database-Administrator--Production-DBA-_JR192"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "abbott",
+   "hours_open": 241.3,
+   "title": "Software Quality Engineer I",
+   "uid": "workday:abbott.wd5/abbottcareers:Software-Quality-Engineer-I_31165508-1"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "cboe",
+   "hours_open": 1423.4,
+   "title": "Linux Engineer Intern",
+   "uid": "workday:cboe.wd1/External_Career_CBOE:Linux-Engineer-Intern_R-4661"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "cboe",
+   "hours_open": 1423.4,
+   "title": "Software Engineer Intern",
+   "uid": "workday:cboe.wd1/External_Career_CBOE:Software-Engineer-Intern_R-4654"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "cboe",
+   "hours_open": 1319.9,
+   "title": "Data Pipeline Engineer Intern",
+   "uid": "workday:cboe.wd1/External_Career_CBOE:Data-Pipeline-Engineer-Intern_R-4738"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "ameren",
+   "hours_open": 1151.3,
+   "title": "Grid Solutions Engineer",
+   "uid": "workday:ameren.wd1/External:Grid-Solutions-Engineer_034410"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "Quora",
+   "hours_open": 1295.5,
+   "title": "Machine Learning Engineer New Grad",
+   "uid": "simplify:listings:2eefce09-d541-4d5c-a03a-97ad43ece082"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "spacex",
+   "hours_open": 294.4,
+   "title": "Data Engineer, Application Software",
+   "uid": "greenhouse:spacex:8957969002"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "agile-defense",
+   "hours_open": 433.1,
+   "title": "Cyber Security Specialist – Intermediate (Cybersecurity)",
+   "uid": "lever:agile-defense:d64a2345-3177-43d4-9ef4-ce04aeef3a6b"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "agile-defense",
+   "hours_open": 433.1,
+   "title": "Cyber Security Specialist – Associate (Cybersecurity)",
+   "uid": "lever:agile-defense:d24aa4c0-02a7-48b8-af24-86e17da408bd"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "spacex",
+   "hours_open": 935.1,
+   "title": "IT Windows Systems Administrator ",
+   "uid": "greenhouse:spacex:8924734002"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "spacex",
+   "hours_open": 1289.3,
+   "title": "Security Engineer (Software)",
+   "uid": "greenhouse:spacex:8893741002"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "accenturefederalservices",
+   "hours_open": 1448.5,
+   "title": "Automation Developer/Tester",
+   "uid": "greenhouse:accenturefederalservices:4720385006"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "spacex",
+   "hours_open": 935.1,
+   "title": "Splunk Engineer",
+   "uid": "greenhouse:spacex:8925456002"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "spacex",
+   "hours_open": 1772.4,
+   "title": "Security Engineer (Red Team)",
+   "uid": "greenhouse:spacex:8847094002"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "spacex",
+   "hours_open": 841.5,
+   "title": "Operations Engineer (Starshield)",
+   "uid": "greenhouse:spacex:8927627002"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "spacex",
+   "hours_open": 2137.3,
+   "title": "Software Engineer, Test Engineering and Operations",
+   "uid": "greenhouse:spacex:8796056002"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "spacex",
+   "hours_open": 2309.2,
+   "title": "Integration & Test Engineer (Falcon)   ",
+   "uid": "greenhouse:spacex:8771149002"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "spacex",
+   "hours_open": 2309.2,
+   "title": "Electrical Hardware Engineer - Optics, Satellites (Starlink) ",
+   "uid": "greenhouse:spacex:8747673002"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "spacex",
+   "hours_open": 2309.2,
+   "title": "Application Software Engineer, Applied AI",
+   "uid": "greenhouse:spacex:8658744002"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "spacex",
+   "hours_open": 2309.2,
+   "title": "Operations Engineer, Applied AI (Application Software) ",
+   "uid": "greenhouse:spacex:8652304002"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "spacex",
+   "hours_open": 433.1,
+   "title": "Operations Engineer (Starship)",
+   "uid": "greenhouse:spacex:8944940002"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "spacex",
+   "hours_open": 2309.2,
+   "title": "Software Engineer (Thermal & Fluid Analysis) ",
+   "uid": "greenhouse:spacex:8562437002"
+  },
+  {
+   "closed_at": 1796767678,
+   "company": "Amazon",
+   "hours_open": 132.2,
+   "title": "Software Development Engineer, Networking, Amazon Leo",
+   "uid": "amazon:amazon:10619541"
   }
  ],
- "count": 806,
- "updated_at": 1796763343
+ "count": 835,
+ "updated_at": 1796767680
 }
