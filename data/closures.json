@@ -2,111 +2,6 @@
  "closed": [
   {
    "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 341.4,
-   "title": "Software Engineer - Controls",
-   "uid": "ashby:applied:351d255a-42cf-43ec-b2f1-2a15369415d1"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "confido",
-   "hours_open": 339.0,
-   "title": "Security Engineer",
-   "uid": "ashby:confido:4e48741d-3ed5-4572-9cbb-25d4e3fbc718"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "ande",
-   "hours_open": 310.2,
-   "title": "Software Engineer, AI (Early Career)",
-   "uid": "ashby:ande:8ff8145e-8040-4a7a-a90c-cc1fdc36deb1"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "blockhouse",
-   "hours_open": 1058.2,
-   "title": "Quant Developer, Trading Systems (Rust and C++)",
-   "uid": "ashby:blockhouse:e78e69bc-6506-47ca-8855-67337df6b59c"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "base-power",
-   "hours_open": 1011.6,
-   "title": "Supplier Industrialization Engineer",
-   "uid": "ashby:base-power:c8c9a0a4-6beb-446c-9add-ac4e99ec9110"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "base-power",
-   "hours_open": 310.2,
-   "title": "Test Engineer, Abuse Engineering",
-   "uid": "ashby:base-power:6d34e4ff-fd0d-46da-b01a-62be7f1e33e0"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "base-power",
-   "hours_open": 1011.6,
-   "title": "Battery Safety & Abuse Test Engineer",
-   "uid": "ashby:base-power:a2915462-a9de-49c7-9062-826f3405210f"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "base-power",
-   "hours_open": 310.2,
-   "title": "Electronics Design Engineer",
-   "uid": "ashby:base-power:617e05a6-a617-4223-9e50-1fc12a12c95d"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "embedding-vc",
-   "hours_open": 339.0,
-   "title": "Solution Engineer",
-   "uid": "ashby:embedding-vc:b821e16b-3272-4650-af67-de16eeeb4010"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "coderabbit",
-   "hours_open": 202.8,
-   "title": "AI Operations Engineer, Americas",
-   "uid": "ashby:coderabbit:f6b018f4-5090-451b-83c7-111ba2884e55"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "aerovect",
-   "hours_open": 341.4,
-   "title": "Embedded Linux Software Engineer",
-   "uid": "ashby:aerovect:49403b08-400b-43e7-91f8-709c965bda54"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "allen-control-systems",
-   "hours_open": 2204.0,
-   "title": "Technical Operations Engineer",
-   "uid": "ashby:allen-control-systems:4b2fd860-3f4b-4c50-bdaa-5bfe627c91d2"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "td",
-   "hours_open": 203.3,
-   "title": "Software Engineer I",
-   "uid": "workday:td.wd3/TD_Bank_Careers:Software-Engineer-I_R_1519716-1"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "didero",
-   "hours_open": 339.0,
-   "title": "GTM Engineer",
-   "uid": "ashby:didero:a24a9d95-f646-47da-8554-e0579c9aed84"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "fellowai",
-   "hours_open": 881.0,
-   "title": "Software Engineer - New Grad (2026-2027)",
-   "uid": "ashby:fellowai:f932dda0-8ad0-45d6-a327-d2143b7d82aa"
-  },
-  {
-   "closed_at": 1796399497,
    "company": "cerebras",
    "hours_open": 2234.9,
    "title": "DevOps Engineer - New Grad 2026",
@@ -5599,8 +5494,113 @@
    "hours_open": 1493.5,
    "title": "Build Engineer",
    "uid": "greenhouse:machindustries:4386309009"
+  },
+  {
+   "closed_at": 1796716315,
+   "company": "Media Graph Depot Inc.",
+   "hours_open": 9.3,
+   "title": "Web application developer",
+   "uid": "jobbank:developpeur junior:50878789"
+  },
+  {
+   "closed_at": 1796716315,
+   "company": "zebra",
+   "hours_open": 80.0,
+   "title": "Développeur de logiciels, professionnel I/ Software Engineer, Professional I",
+   "uid": "workday:zebra.wd501/Zebra_careers:Dveloppeur-de-logiciels--professionnel-I--Software-Engineer--Professional-I_JR104225"
+  },
+  {
+   "closed_at": 1796716315,
+   "company": "Astra North Infoteck Inc.",
+   "hours_open": 95.7,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50863522"
+  },
+  {
+   "closed_at": 1796716315,
+   "company": "Ancile Canada Inc",
+   "hours_open": 345.1,
+   "title": "software programmer",
+   "uid": "jobbank:junior programmer:50786574"
+  },
+  {
+   "closed_at": 1796716315,
+   "company": "ADNIKA TECH Inc.",
+   "hours_open": 345.1,
+   "title": "software development programmer",
+   "uid": "jobbank:junior programmer:50788125"
+  },
+  {
+   "closed_at": 1796716315,
+   "company": "tsys",
+   "hours_open": 45.6,
+   "title": "Junior Software Developer",
+   "uid": "workday:tsys.wd1/tsys:Junior-Software-Developer_R0076037"
+  },
+  {
+   "closed_at": 1796716315,
+   "company": "zebra",
+   "hours_open": 80.0,
+   "title": "2027 Summer Internship (US) – WLAN Engineer, Mobile Computing",
+   "uid": "workday:zebra.wd501/Zebra_careers:XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933"
+  },
+  {
+   "closed_at": 1796716315,
+   "company": "zebra",
+   "hours_open": 164.8,
+   "title": "RF Engineer I",
+   "uid": "workday:zebra.wd501/Zebra_careers:RF-Engineer-I_JR104046"
+  },
+  {
+   "closed_at": 1796716315,
+   "company": "Umbrella Technologies Inc.",
+   "hours_open": 429.4,
+   "title": "network system administrator",
+   "uid": "jobbank:systems administrator:50677007"
+  },
+  {
+   "closed_at": 1796716315,
+   "company": "ttc",
+   "hours_open": 1288.0,
+   "title": "Hardware and Software Engineering Intern - Ditch Witch",
+   "uid": "workday:ttc.wd1/Toro_External_Careers:Hardware-and-Software-Engineering-Intern---Ditch-Witch_JR17183"
+  },
+  {
+   "closed_at": 1796716315,
+   "company": "ttc",
+   "hours_open": 1288.0,
+   "title": "Software Developer  I",
+   "uid": "workday:ttc.wd1/Toro_External_Careers:Software-Developer--I_JR15377"
+  },
+  {
+   "closed_at": 1796716315,
+   "company": "CarePartners",
+   "hours_open": 3.3,
+   "title": "network administrator",
+   "uid": "jobbank:network administrator:50880092"
+  },
+  {
+   "closed_at": 1796716315,
+   "company": "SnRglobal Consultancy Inc.",
+   "hours_open": 429.4,
+   "title": "software programmer",
+   "uid": "jobbank:junior programmer:50739114"
+  },
+  {
+   "closed_at": 1796716315,
+   "company": "INNOTECH SOFTWARE SOLUTIONS INC.",
+   "hours_open": 345.1,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50786061"
+  },
+  {
+   "closed_at": 1796716315,
+   "company": "Amazon",
+   "hours_open": 81.1,
+   "title": "Software Development Engineer, Amazon Leo e-commerce",
+   "uid": "amazon:amazon:10619561"
   }
  ],
- "count": 812,
- "updated_at": 1796704603
+ "count": 815,
+ "updated_at": 1796716316
 }

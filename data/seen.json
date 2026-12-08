@@ -1,5 +1,5 @@
 {
- "count": 13291,
+ "count": 13296,
  "uids": {
   "amazon:amazon:10512552": 1788454653,
   "amazon:amazon:10512990": 1788454653,
@@ -572,6 +572,7 @@
   "amazon:amazon:10619114": 1796291846,
   "amazon:amazon:10619400": 1796291846,
   "amazon:amazon:10619541": 1796291846,
+  "amazon:amazon:10619560": 1796716315,
   "amazon:amazon:10619561": 1796424498,
   "amazon:amazon:10619577": 1796367907,
   "amazon:amazon:10619591": 1796291846,
@@ -6474,6 +6475,7 @@
   "jobbank:developpeur junior:50815401": 1795818416,
   "jobbank:developpeur junior:50836496": 1796516123,
   "jobbank:developpeur junior:50850928": 1796228492,
+  "jobbank:developpeur junior:50865427": 1796716315,
   "jobbank:developpeur junior:50868187": 1796474732,
   "jobbank:developpeur junior:50878789": 1796682794,
   "jobbank:entry level software developer:50032299": 1788390279,
@@ -6711,6 +6713,7 @@
   "jobbank:junior programmer:50845938": 1796156712,
   "jobbank:junior programmer:50856238": 1796322152,
   "jobbank:junior programmer:50867895": 1796445099,
+  "jobbank:junior programmer:50878789": 1796716315,
   "jobbank:junior software developer:49875004": 1788390279,
   "jobbank:junior software developer:50080344": 1788390279,
   "jobbank:junior software developer:50096282": 1788390279,
@@ -13277,6 +13280,8 @@
   "workday:zebra.wd501/Zebra_careers:Software-Engineer--Professional-I_JR103835": 1793387896,
   "workday:zebra.wd501/Zebra_careers:Software-Engineer-I_JR103056": 1788448251,
   "workday:zebra.wd501/Zebra_careers:XMLNAME-2026-6-months--Internship-Sri-Lanka---Software-Engineering_JR102701": 1788410216,
+  "workday:zebra.wd501/Zebra_careers:XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265": 1796716315,
+  "workday:zebra.wd501/Zebra_careers:XMLNAME-2027-Summer-Internship--US----Machine-Vision-Application-Engineer_JR103661": 1796716315,
   "workday:zebra.wd501/Zebra_careers:XMLNAME-2027-Summer-Internship--US----Software-AI-Engineer--Handheld-Mobile-Computers-_JR103632": 1793716740,
   "workday:zebra.wd501/Zebra_careers:XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103625": 1792478321,
   "workday:zebra.wd501/Zebra_careers:XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103626": 1793716740,
@@ -13293,5 +13298,5 @@
   "workday:zoll.wd5/ZOLLMedicalCorp:Software-Engineering-Intern_R20923": 1795544022,
   "workday:zoom.wd5/zoom:Solutions-Engineer---Federal_R19541": 1789106107
  },
- "updated_at": 1796704603
+ "updated_at": 1796716316
 }
