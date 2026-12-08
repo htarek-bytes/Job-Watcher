@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1796399497,
-   "company": "allen-control-systems",
-   "hours_open": 202.8,
-   "title": "RF Engineer",
-   "uid": "ashby:allen-control-systems:17c7298b-7121-400e-9ed2-a3c0b63d009c"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "contoro",
-   "hours_open": 235.6,
-   "title": "Robotics Test & Validation Engineer, Hardware [Test]",
-   "uid": "ashby:contoro:351bba88-506b-42b2-9aca-83447f04f427"
-  },
-  {
-   "closed_at": 1796399497,
    "company": "decagon",
    "hours_open": 235.6,
    "title": "Software Engineer, Developer Platform",
@@ -5599,8 +5585,22 @@
    "hours_open": 2323.4,
    "title": "DFT Engineer – New College Grad",
    "uid": "simplify:listings:69fae8a8-fe9d-4a65-ac46-321fd29f3a4a"
+  },
+  {
+   "closed_at": 1796688053,
+   "company": "wgu",
+   "hours_open": 72.2,
+   "title": "Associate Software Engineer",
+   "uid": "workday:wgu.wd5/External:Associate-Software-Engineer_JR-026780"
+  },
+  {
+   "closed_at": 1796688053,
+   "company": "salesforce",
+   "hours_open": 1582.6,
+   "title": "Business Development Associate (Early Career)",
+   "uid": "workday:salesforce.wd12/External_Career_Site:Business-Development-Associate--Early-Career-_JR340479-1"
   }
  ],
- "count": 804,
- "updated_at": 1796687111
+ "count": 802,
+ "updated_at": 1796688053
 }
