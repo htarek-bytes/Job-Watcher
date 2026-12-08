@@ -2,48 +2,6 @@
  "closed": [
   {
    "closed_at": 1796399497,
-   "company": "generate",
-   "hours_open": 881.0,
-   "title": "Software Engineer, Data",
-   "uid": "ashby:generate:91d20c40-c3e8-46f2-bea8-a42b565e31c8"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 904.7,
-   "title": "Founding Software Integration Engineer - Middle East ",
-   "uid": "ashby:applied:e4b5f3e2-8966-408f-9d2c-36daa1c993d5"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "barnes",
-   "hours_open": 310.2,
-   "title": "Information Security GRC Analyst",
-   "uid": "ashby:barnes:a9fbe277-0b82-4079-b8e6-e33200c13af9"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "confido",
-   "hours_open": 925.4,
-   "title": "Solution Consultant ",
-   "uid": "ashby:confido:6e113ece-7858-4429-8f2a-89b8b0f03271"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "dexmate",
-   "hours_open": 971.7,
-   "title": "Embedded Systems Engineer, Robotics",
-   "uid": "ashby:dexmate:d180f4c3-d13a-4fe2-aa84-d4991ea4d0e0"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "confido",
-   "hours_open": 998.0,
-   "title": "DevOps Engineer",
-   "uid": "ashby:confido:8ef7404b-8cf1-4de4-8f96-87c54679ac79"
-  },
-  {
-   "closed_at": 1796399497,
    "company": "embedding-vc",
    "hours_open": 1025.4,
    "title": "AI Engineer",
@@ -5599,8 +5557,50 @@
    "hours_open": 431.9,
    "title": "Sales Engineer - Northeast",
    "uid": "greenhouse:openeye:8646207002"
+  },
+  {
+   "closed_at": 1796763342,
+   "company": "selffinancial",
+   "hours_open": 1200.8,
+   "title": "Backend Software Engineer",
+   "uid": "greenhouse:selffinancial:6225372004"
+  },
+  {
+   "closed_at": 1796763342,
+   "company": "ESTI",
+   "hours_open": 83.6,
+   "title": "cloud infrastructure engineer",
+   "uid": "jobbank:specialiste infrastructure:50839303"
+  },
+  {
+   "closed_at": 1796763342,
+   "company": "racapitalmanagementllc",
+   "hours_open": 1105.7,
+   "title": "Business Systems Analyst, Scientific Systems",
+   "uid": "greenhouse:racapitalmanagementllc:5461601008"
+  },
+  {
+   "closed_at": 1796763342,
+   "company": "sigmacomputing",
+   "hours_open": 1509.9,
+   "title": "Software Engineering Intern (Summer 2027)",
+   "uid": "greenhouse:sigmacomputing:8001295003"
+  },
+  {
+   "closed_at": 1796763342,
+   "company": "andurilindustries",
+   "hours_open": 122.6,
+   "title": "Battery Prototype Design Engineer, Missiles ",
+   "uid": "greenhouse:andurilindustries:5287793007"
+  },
+  {
+   "closed_at": 1796763342,
+   "company": "rocketlab",
+   "hours_open": 981.3,
+   "title": "Avionics Test Engineer I",
+   "uid": "greenhouse:rocketlab:8055497003"
   }
  ],
- "count": 807,
- "updated_at": 1796762896
+ "count": 806,
+ "updated_at": 1796763343
 }
