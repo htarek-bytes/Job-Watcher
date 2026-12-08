@@ -2,90 +2,6 @@
  "closed": [
   {
    "closed_at": 1796399497,
-   "company": "decagon",
-   "hours_open": 235.6,
-   "title": "Software Engineer, Developer Platform",
-   "uid": "ashby:decagon:491d67c4-b877-4ddc-895a-496eed6777ed"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "contoro",
-   "hours_open": 235.6,
-   "title": "Robotics Software Engineer Intern, Autonomy [Automation]",
-   "uid": "ashby:contoro:6a1f0c10-3e5f-4899-ad86-38036a9cd434"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "contoro",
-   "hours_open": 235.6,
-   "title": "Robotics Test & Validation Engineer (SW), Test Team",
-   "uid": "ashby:contoro:6e51ce85-7699-4eb5-ba7d-f20e52ddc4fb"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "alta-ares",
-   "hours_open": 237.6,
-   "title": "Quality Control Engineer (Production)",
-   "uid": "ashby:alta-ares:a9dad07a-ce8a-4877-b5f4-f0261014531d"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "coram-ai",
-   "hours_open": 310.2,
-   "title": "GTM Engineer",
-   "uid": "ashby:coram-ai:1f10faa4-cae1-4953-b7e0-531a6acb0ec1"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "commure",
-   "hours_open": 339.0,
-   "title": "Sales Engineer ",
-   "uid": "ashby:commure:f4ab2a70-ab0a-4163-84b8-62efbaea942b"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "aerovect",
-   "hours_open": 341.4,
-   "title": "Software Engineer, Simulation",
-   "uid": "ashby:aerovect:9aa029df-2e64-42a4-8822-a7d0bb766c10"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "eightsleep",
-   "hours_open": 339.0,
-   "title": "Field Service Engineer (Contract or Intern)",
-   "uid": "ashby:eightsleep:aeff9ae3-ce36-49ba-916d-d8f07c75997f"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "checkout.com",
-   "hours_open": 339.0,
-   "title": "Security Analyst I",
-   "uid": "ashby:checkout.com:1a07152a-4b47-4cf3-9182-db06074a8bee"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "checkout.com",
-   "hours_open": 339.0,
-   "title": "Engineer I, Operations Center",
-   "uid": "ashby:checkout.com:6bef7f60-d5f8-42d0-9280-2c9c43b44ce4"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "commure",
-   "hours_open": 339.0,
-   "title": "Software Engineer, Claims & AI Billing",
-   "uid": "ashby:commure:3380135f-ab20-44a4-b73f-8378ed40e1be"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "chalk",
-   "hours_open": 1369.3,
-   "title": "Forward Deployed Engineer - New Grad",
-   "uid": "ashby:chalk:927c74a5-1b40-490d-b3be-a29baec4db6f"
-  },
-  {
-   "closed_at": 1796399497,
    "company": "applied",
    "hours_open": 341.4,
    "title": "Software Engineer - Controls",
@@ -5599,8 +5515,92 @@
    "hours_open": 1582.6,
    "title": "Business Development Associate (Early Career)",
    "uid": "workday:salesforce.wd12/External_Career_Site:Business-Development-Associate--Early-Career-_JR340479-1"
+  },
+  {
+   "closed_at": 1796704603,
+   "company": "Astra North Infoteck Inc.",
+   "hours_open": 71.2,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50863342"
+  },
+  {
+   "closed_at": 1796704603,
+   "company": "Liburdi",
+   "hours_open": 138.3,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50850440"
+  },
+  {
+   "closed_at": 1796704603,
+   "company": "Logesco Informatique",
+   "hours_open": 426.2,
+   "title": "network administrator",
+   "uid": "jobbank:network administrator:50698483"
+  },
+  {
+   "closed_at": 1796704603,
+   "company": "Sonos",
+   "hours_open": 289.4,
+   "title": "Junior Software Development Engineer - Web",
+   "uid": "simplify:listings:7b405193-1043-4b1d-81b4-45ecafc82cc5"
+  },
+  {
+   "closed_at": 1796704603,
+   "company": "Specialized",
+   "hours_open": 386.0,
+   "title": "Early Career Data Engineer",
+   "uid": "simplify:listings:54a2e01d-6edb-4b24-a780-7cb263d5acaf"
+  },
+  {
+   "closed_at": 1796704603,
+   "company": "Trinzic",
+   "hours_open": 243.1,
+   "title": "Junior Computer Engineer",
+   "uid": "simplify:listings:fbd34f50-e7a5-4f63-91e8-478e4cb83a0c"
+  },
+  {
+   "closed_at": 1796704603,
+   "company": "Amazon",
+   "hours_open": 27.9,
+   "title": "Software Development Engineer, Leo Manufacturing Software Systems",
+   "uid": "amazon:amazon:10620683"
+  },
+  {
+   "closed_at": 1796704603,
+   "company": "trimedx",
+   "hours_open": 1665.1,
+   "title": "Imaging Service Engineer I",
+   "uid": "workday:trimedx.wd1/TMX:Imaging-Engineer-I_R15009"
+  },
+  {
+   "closed_at": 1796704603,
+   "company": "sec",
+   "hours_open": 2313.0,
+   "title": "2027 New Grad: Samsung Emerging Engineer Development Program",
+   "uid": "workday:sec.wd3/Samsung_Careers:XMLNAME-2027-New-Grad--SEED--Program_R119156-1"
+  },
+  {
+   "closed_at": 1796704603,
+   "company": "shi",
+   "hours_open": 395.8,
+   "title": "Solutions Engineer - Global",
+   "uid": "workday:shi.wd12/shicareers:Solutions-Engineer---Global_JR4016"
+  },
+  {
+   "closed_at": 1796704603,
+   "company": "RTX",
+   "hours_open": 1661.5,
+   "title": "Software Engineer 1",
+   "uid": "simplify:listings:26985919-55e8-4701-a4ca-b10a02c19de3"
+  },
+  {
+   "closed_at": 1796704603,
+   "company": "machindustries",
+   "hours_open": 1493.5,
+   "title": "Build Engineer",
+   "uid": "greenhouse:machindustries:4386309009"
   }
  ],
- "count": 802,
- "updated_at": 1796688053
+ "count": 812,
+ "updated_at": 1796704603
 }
