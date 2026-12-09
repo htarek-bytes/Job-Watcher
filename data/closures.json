@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1796399497,
-   "company": "base-power",
-   "hours_open": 1011.6,
-   "title": "Network Administrator",
-   "uid": "ashby:base-power:8915d8ba-96a8-4cea-95f6-e9942f92c900"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "dexmate",
-   "hours_open": 2124.8,
-   "title": "Solutions Engineer, Physical AI",
-   "uid": "ashby:dexmate:a5f0f85d-0d7d-47b6-8168-8395f8200491"
-  },
-  {
-   "closed_at": 1796399497,
    "company": "cogent-security",
    "hours_open": 2234.9,
    "title": "Forward Deployed Agent Engineer, Early Career",
@@ -5599,8 +5585,22 @@
    "hours_open": 335.8,
    "title": "Database Administrator",
    "uid": "lever:steerbridge:4be50d91-7094-4478-a444-82885ef66626"
+  },
+  {
+   "closed_at": 1796793072,
+   "company": "AbbVie",
+   "hours_open": 87.3,
+   "title": "Associate Data Engineer I",
+   "uid": "smartrecruiters:AbbVie:3743990017239256"
+  },
+  {
+   "closed_at": 1796793072,
+   "company": "nerdio-careers",
+   "hours_open": 436.8,
+   "title": "Sales Engineer",
+   "uid": "rippling:nerdio-careers:1f0a1752-c73c-4491-8500-be95cf869996"
   }
  ],
- "count": 812,
- "updated_at": 1796790179
+ "count": 802,
+ "updated_at": 1796793074
 }
