@@ -2,104 +2,6 @@
  "closed": [
   {
    "closed_at": 1796399497,
-   "company": "avoca",
-   "hours_open": 1911.4,
-   "title": "Software Engineer (Product) ",
-   "uid": "ashby:avoca:fd85e19f-12cf-421e-9ef5-afc4997c071e"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "avoca",
-   "hours_open": 1580.3,
-   "title": "Forward Deployed Product Engineer ",
-   "uid": "ashby:avoca:0fc22fe4-6b8c-4c93-9b3f-fa3738054601"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "confido",
-   "hours_open": 2206.9,
-   "title": "Forward Deployed Engineer",
-   "uid": "ashby:confido:e3d42ff2-4ab4-4469-9091-d249b2c7519d"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "confido",
-   "hours_open": 2206.9,
-   "title": "Software Engineer",
-   "uid": "ashby:confido:d5520ce5-bc5f-4947-8912-292615b0c5ac"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 1666.2,
-   "title": "Software Engineer - ML Framework",
-   "uid": "ashby:applied:c3307413-8541-43b3-a854-81b0ac1a3868"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "brainco",
-   "hours_open": 1748.7,
-   "title": "AI Platform Engineer, Backend",
-   "uid": "ashby:brainco:0b8c4f13-c8bd-4987-b3b3-0c1adb57c6d8"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "cobot",
-   "hours_open": 2204.0,
-   "title": "AI Research Engineer",
-   "uid": "ashby:cobot:2a56c4c6-1bad-4715-a11c-119bdcda839c"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Machine Learning Software Engineer",
-   "uid": "ashby:applied:4c94c620-d410-441f-b745-ec6b862ad3b6"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 1666.2,
-   "title": "Research Engineer - Robotic Hardware, Simulation and Data",
-   "uid": "ashby:applied:4cb44794-7b3b-46fc-9408-104a6d0f379e"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 1666.2,
-   "title": "Research Engineer - Robot Learning",
-   "uid": "ashby:applied:e725018e-2577-4ff6-8dbd-69206272d9af"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Software Engineer - Kafka",
-   "uid": "ashby:applied:f4a70017-3f50-4eb9-9fae-922582fa226c"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Software Engineer - Developer Infrastructure ",
-   "uid": "ashby:applied:ab036590-eae9-45ea-9edc-8d7528cdde9d"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2124.8,
-   "title": "Solution Engineer",
-   "uid": "ashby:applied:07e5ad0a-74f7-48a7-b997-6e4b9cda48dd"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "brainco",
-   "hours_open": 339.0,
-   "title": "AI Product Engineer",
-   "uid": "ashby:brainco:f7cdb12f-9224-4e02-bbbd-ca77e054e7d9"
-  },
-  {
-   "closed_at": 1796399497,
    "company": "automat",
    "hours_open": 1467.0,
    "title": "Applied AI Engineer",
@@ -5599,8 +5501,106 @@
    "hours_open": 1001.3,
    "title": "Junior Quantitative Developer & Strategist",
    "uid": "simplify:listings:b2f38b52-ba27-4129-a9d7-5ed48621ad7f"
+  },
+  {
+   "closed_at": 1796852850,
+   "company": "alarmcom",
+   "hours_open": 3.7,
+   "title": "Customer Solutions Engineer",
+   "uid": "greenhouse:alarmcom:8976735002"
+  },
+  {
+   "closed_at": 1796852850,
+   "company": "openeye",
+   "hours_open": 2.8,
+   "title": "Customer Solutions Engineer",
+   "uid": "greenhouse:openeye:8960017002"
+  },
+  {
+   "closed_at": 1796852850,
+   "company": "flagshippioneeringinc",
+   "hours_open": 456.9,
+   "title": "Engineer, Software Engineering",
+   "uid": "greenhouse:flagshippioneeringinc:8923519002"
+  },
+  {
+   "closed_at": 1796852850,
+   "company": "asana",
+   "hours_open": 2332.8,
+   "title": "Software Engineer, Product",
+   "uid": "greenhouse:asana:7961454"
+  },
+  {
+   "closed_at": 1796852850,
+   "company": "Appodeal",
+   "hours_open": 346.1,
+   "title": "Junior Software Engineer",
+   "uid": "simplify:listings:ec63f9af-9d7b-4d83-859f-b199f9f3c0ac"
+  },
+  {
+   "closed_at": 1796852850,
+   "company": "Amazon",
+   "hours_open": 134.7,
+   "title": "Software Development Engineer, Data Center Builder Tools",
+   "uid": "amazon:amazon:10619577"
+  },
+  {
+   "closed_at": 1796852850,
+   "company": "Amazon",
+   "hours_open": 41.2,
+   "title": "Software Development Engineer, FinTech Ledger Technology",
+   "uid": "amazon:amazon:10622826"
+  },
+  {
+   "closed_at": 1796852850,
+   "company": "harbingermotors",
+   "hours_open": 1045.7,
+   "title": "Technical Business Systems Analyst",
+   "uid": "greenhouse:harbingermotors:5263038007"
+  },
+  {
+   "closed_at": 1796852850,
+   "company": "asteraearlycareer2027",
+   "hours_open": 1534.7,
+   "title": "Product Quality Engineer Intern",
+   "uid": "greenhouse:asteraearlycareer2027:4731668005"
+  },
+  {
+   "closed_at": 1796852850,
+   "company": "coinbase",
+   "hours_open": 2325.9,
+   "title": "Software Engineer, Blockchain Platform Nodes",
+   "uid": "greenhouse:coinbase:8105437"
+  },
+  {
+   "closed_at": 1796852850,
+   "company": "gotion",
+   "hours_open": 2332.8,
+   "title": "Equipment Engineer, Module &Pack Line ",
+   "uid": "greenhouse:gotion:8694797002"
+  },
+  {
+   "closed_at": 1796852850,
+   "company": "Englobe Corp.",
+   "hours_open": 3.7,
+   "title": "control systems engineer",
+   "uid": "jobbank:control systems analyst:50890165"
+  },
+  {
+   "closed_at": 1796852850,
+   "company": "crowe",
+   "hours_open": 1585.4,
+   "title": "Machine Learning Software Engineer 1",
+   "uid": "workday:crowe.wd12/external_careers:Machine-Learning-Software-Engineer-1_R-71006"
+  },
+  {
+   "closed_at": 1796852850,
+   "company": "Akuna Capital",
+   "hours_open": 2.5,
+   "title": "Junior Quantitative Developer & Strategist",
+   "uid": "simplify:listings:048d6ae4-eb97-4e51-960b-7481bbcf0e64"
   }
  ],
- "count": 802,
- "updated_at": 1796843778
+ "count": 814,
+ "updated_at": 1796852850
 }
