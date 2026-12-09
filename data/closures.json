@@ -2,111 +2,6 @@
  "closed": [
   {
    "closed_at": 1796399497,
-   "company": "crusoe",
-   "hours_open": 2204.0,
-   "title": "Engineer, Load Integration & Model Development",
-   "uid": "ashby:crusoe:9e569e68-2026-4c5d-98d3-2b7579182299"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "contoro",
-   "hours_open": 1888.1,
-   "title": "Robotics Engineer Intern - Test & Validation (Fall 2026)",
-   "uid": "ashby:contoro:cf7c8043-8fbe-4c7e-b91f-ee6db2a616c5"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "decagon",
-   "hours_open": 1875.4,
-   "title": "Business Operations, Analytics Engineer",
-   "uid": "ashby:decagon:d5af97d3-e615-4387-8636-8a461e8677f2"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "cogent-security",
-   "hours_open": 2206.9,
-   "title": "Forward Deployed Agent Engineer",
-   "uid": "ashby:cogent-security:e038692d-ca5c-4df4-8ea2-b472c2a6d99b"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "base-power",
-   "hours_open": 310.2,
-   "title": "Embedded Software Engineering Intern",
-   "uid": "ashby:base-power:a8ee9a66-e90b-42c2-a4a2-28d997c3e8c7"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "base-power",
-   "hours_open": 1011.6,
-   "title": "Software Engineering Intern",
-   "uid": "ashby:base-power:5353ea33-57d4-46fa-9a96-e392a3f841bc"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "fab2",
-   "hours_open": 881.0,
-   "title": "Optical Systems Engineer",
-   "uid": "ashby:fab2:a8cdf45c-6e7f-4dc7-a8bf-f7366b3ad417"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "base-power",
-   "hours_open": 1011.6,
-   "title": "Supply Chain Tooling Engineer Intern",
-   "uid": "ashby:base-power:7fce3b16-c132-453b-a836-a3bcbd21abd2"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "astro-mechanica",
-   "hours_open": 2206.9,
-   "title": "Mechanical Systems Design Engineer",
-   "uid": "ashby:astro-mechanica:87e11fde-ccc8-4896-b287-3049c542e89b"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 1432.7,
-   "title": "Forward Deployed Software Engineer",
-   "uid": "ashby:applied:fc347a26-172c-42e9-86c9-b662d0fbe0c4"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "crusoe",
-   "hours_open": 2033.4,
-   "title": "Associate Construction Engineer - Power Infrastructure",
-   "uid": "ashby:crusoe:91475b33-9f0e-4594-a425-cde5c5335cde"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "cerebras",
-   "hours_open": 2033.4,
-   "title": "Software Engineer - Host and Network IO",
-   "uid": "ashby:cerebras:e62f91e4-3079-45aa-87ff-b848b56c54e6"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "aiprise",
-   "hours_open": 2041.1,
-   "title": "Bilingual Forward Deployed Engineer (English/Spanish)",
-   "uid": "ashby:aiprise:fdc840eb-bfbc-4b92-a313-6f9552862893"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "commure",
-   "hours_open": 2007.2,
-   "title": "Sales Engineer, Ambient AI",
-   "uid": "ashby:commure:a48d6f50-093f-4008-abb3-3fe3626381d1"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "barnes",
-   "hours_open": 310.2,
-   "title": "2027 BT RISE Internship - Information Security ",
-   "uid": "ashby:barnes:c77ef2c2-6aeb-4350-9fd4-842931c14177"
-  },
-  {
-   "closed_at": 1796399497,
    "company": "fab2",
    "hours_open": 881.0,
    "title": "Software Integration Engineer",
@@ -5599,8 +5494,113 @@
    "hours_open": 132.2,
    "title": "Software Development Engineer, Networking, Amazon Leo",
    "uid": "amazon:amazon:10619541"
+  },
+  {
+   "closed_at": 1796780865,
+   "company": "sequence",
+   "hours_open": 2312.8,
+   "title": "AI Engineer - NYC",
+   "uid": "ashby:sequence:3d64276a-98ad-4b23-8807-0c013415b1a9"
+  },
+  {
+   "closed_at": 1796780865,
+   "company": "sofi",
+   "hours_open": 114.7,
+   "title": "Software Engineer, Data Platform",
+   "uid": "greenhouse:sofi:8223788003"
+  },
+  {
+   "closed_at": 1796780865,
+   "company": "newsbreak",
+   "hours_open": 161.8,
+   "title": "Data Infra Engineer, New Grad",
+   "uid": "greenhouse:newsbreak:4728809006"
+  },
+  {
+   "closed_at": 1796780865,
+   "company": "costar",
+   "hours_open": 2045.3,
+   "title": "Security Engineer Intern - Arlington, VA",
+   "uid": "workday:costar.wd1/Costar_Campus:Security-Engineer-Intern---Arlington--VA_R39727"
+  },
+  {
+   "closed_at": 1796780865,
+   "company": "Honeywell Aerospace",
+   "hours_open": 153.4,
+   "title": "Software Engineer 1",
+   "uid": "simplify:listings:e3c785ce-b794-49bf-ba72-a27d6352a5ce"
+  },
+  {
+   "closed_at": 1796780865,
+   "company": "costar",
+   "hours_open": 2045.3,
+   "title": "Security Engineer Intern - Richmond, VA",
+   "uid": "workday:costar.wd1/Costar_Campus:Security-Engineer-Intern---Richmond--VA_R39726"
+  },
+  {
+   "closed_at": 1796780865,
+   "company": "DMC Engineering",
+   "hours_open": 350.7,
+   "title": "Entry Level Software Engineer",
+   "uid": "simplify:listings:554f65c8-7189-448f-98c8-ddc4539f0066"
+  },
+  {
+   "closed_at": 1796780865,
+   "company": "pointclickcare",
+   "hours_open": 870.1,
+   "title": "Int Database Reliability Engineer (DBRE)",
+   "uid": "lever:pointclickcare:dc0d44ce-bc2a-4577-bb0b-a38250bfc971"
+  },
+  {
+   "closed_at": 1796780865,
+   "company": "supabase",
+   "hours_open": 1829.1,
+   "title": "OrioleDB Deployment Engineer ",
+   "uid": "ashby:supabase:c9f78e74-fb9d-4cd0-af0b-b1cec4632331"
+  },
+  {
+   "closed_at": 1796780865,
+   "company": "twitch",
+   "hours_open": 1999.5,
+   "title": "Security Incident Response Engineer",
+   "uid": "greenhouse:twitch:8812423002"
+  },
+  {
+   "closed_at": 1796780865,
+   "company": "erg",
+   "hours_open": 1843.8,
+   "title": "Mid-Level Water and Wastewater Engineer",
+   "uid": "lever:erg:08186f2b-c1f3-4873-a2c1-55e503feb4b4"
+  },
+  {
+   "closed_at": 1796780865,
+   "company": "SCLB",
+   "hours_open": 1331.1,
+   "title": "installation and repair technician - telecommunications",
+   "uid": "jobbank:telecommunications analyst:50494678"
+  },
+  {
+   "closed_at": 1796780865,
+   "company": "datalabusa",
+   "hours_open": 1514.4,
+   "title": "Programmer Analyst - (entry-level data analyst/data scientist) Marketing Analytics",
+   "uid": "lever:datalabusa:4bc04d86-bef3-40c8-a410-b0d0c41a683d"
+  },
+  {
+   "closed_at": 1796780865,
+   "company": "cloudflare",
+   "hours_open": 447.3,
+   "title": "Systems Engineer - Database Platform",
+   "uid": "greenhouse:cloudflare:8158016"
+  },
+  {
+   "closed_at": 1796780865,
+   "company": "accenturefederalservices",
+   "hours_open": 1852.5,
+   "title": "Data Engineer",
+   "uid": "greenhouse:accenturefederalservices:4715640006"
   }
  ],
- "count": 835,
- "updated_at": 1796767680
+ "count": 815,
+ "updated_at": 1796780865
 }
