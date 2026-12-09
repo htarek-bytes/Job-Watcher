@@ -2,76 +2,6 @@
  "closed": [
   {
    "closed_at": 1796399497,
-   "company": "cogent-security",
-   "hours_open": 2234.9,
-   "title": "Forward Deployed Agent Engineer, Early Career",
-   "uid": "ashby:cogent-security:0ee6520e-8da8-4498-9580-57e9ff255d21"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "fab2",
-   "hours_open": 881.0,
-   "title": "Fab Software Engineering Intern - Winter",
-   "uid": "ashby:fab2:0c4dc4f4-01c9-4138-a666-e7234cda7e95"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "fab2",
-   "hours_open": 881.0,
-   "title": "Rust Software Engineering Intern, Chip Design Tools - Winter",
-   "uid": "ashby:fab2:4e3958f5-4e0d-4acc-9072-e40822ddf904"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "fab2",
-   "hours_open": 881.0,
-   "title": "Automation Software Engineering Intern - Winter",
-   "uid": "ashby:fab2:f38b33e7-149e-45b2-b03f-fb8c1b437765"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "confido",
-   "hours_open": 2206.9,
-   "title": "Design Engineer",
-   "uid": "ashby:confido:3155bda4-fdb2-487f-a0ec-719cd876a726"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "coderabbit",
-   "hours_open": 202.8,
-   "title": "Design Engineer",
-   "uid": "ashby:coderabbit:bb95e939-0da5-4480-b162-c6ae82db3c12"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "embedding-vc",
-   "hours_open": 2219.4,
-   "title": "AI Engineer (Early Career)",
-   "uid": "ashby:embedding-vc:5c8433ea-c7e6-4350-bbd5-2889e7fdb2b1"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2234.9,
-   "title": "Build & Release Engineer - New Grad (2027)",
-   "uid": "ashby:applied:9534b49a-9feb-4063-ac33-a9c4d94a1352"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2234.9,
-   "title": "OTA/Cloud Validation Engineer - New Grad (2027)",
-   "uid": "ashby:applied:e5ec6599-5ae4-4f0f-b0fd-cd6f4cad8d95"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2234.9,
-   "title": "UX Test Engineer - New Grad (2027)",
-   "uid": "ashby:applied:c222bb2f-893d-455b-8dd2-f585205632e4"
-  },
-  {
-   "closed_at": 1796399497,
    "company": "base-power",
    "hours_open": 1011.6,
    "title": "Quality Engineer",
@@ -5599,8 +5529,78 @@
    "hours_open": 436.8,
    "title": "Sales Engineer",
    "uid": "rippling:nerdio-careers:1f0a1752-c73c-4491-8500-be95cf869996"
+  },
+  {
+   "closed_at": 1796793796,
+   "company": "EVERSANA",
+   "hours_open": 86.8,
+   "title": "IT Security Analyst I",
+   "uid": "smartrecruiters:EVERSANA1:744000165282167"
+  },
+  {
+   "closed_at": 1796793796,
+   "company": "Bosch Group",
+   "hours_open": 86.8,
+   "title": "Junior Software Developer (React) (f/m)",
+   "uid": "smartrecruiters:BoschGroup:744000165195953"
+  },
+  {
+   "closed_at": 1796793796,
+   "company": "Boyd Gaming",
+   "hours_open": 86.8,
+   "title": "ENTRY LEVEL - Maintenance Engineer",
+   "uid": "smartrecruiters:BoydGaming:3743990017216913"
+  },
+  {
+   "closed_at": 1796793796,
+   "company": "Intuitive",
+   "hours_open": 136.5,
+   "title": "AI Solutions Engineering Intern, Global Operations",
+   "uid": "smartrecruiters:Intuitive:744000164668000"
+  },
+  {
+   "closed_at": 1796793796,
+   "company": "Intuitive",
+   "hours_open": 136.5,
+   "title": "Software Engineering Intern",
+   "uid": "smartrecruiters:Intuitive:744000164668929"
+  },
+  {
+   "closed_at": 1796793796,
+   "company": "Intuitive",
+   "hours_open": 136.5,
+   "title": "Embedded Software Engineering Intern",
+   "uid": "smartrecruiters:Intuitive:744000164668489"
+  },
+  {
+   "closed_at": 1796793796,
+   "company": "LinkedIn",
+   "hours_open": 435.5,
+   "title": "AI/ML Engineer Intern, Master's - Summer 2027 (Mountain View, CA) ",
+   "uid": "smartrecruiters:LinkedIn3:744000162628808"
+  },
+  {
+   "closed_at": 1796793796,
+   "company": "CarePartners",
+   "hours_open": 1.0,
+   "title": "network administrator",
+   "uid": "jobbank:network administrator:50888104"
+  },
+  {
+   "closed_at": 1796793796,
+   "company": "General Dynamics Missions System International",
+   "hours_open": 136.5,
+   "title": "Junior Technical Infrastructure Analyst",
+   "uid": "smartrecruiters:GDMSI:744000164648498"
+  },
+  {
+   "closed_at": 1796793796,
+   "company": "General Dynamics Missions System International",
+   "hours_open": 1436.7,
+   "title": "Junior Mechanical Engineering Developer, Design (12-Month Term)",
+   "uid": "smartrecruiters:GDMSI:744000154755004"
   }
  ],
- "count": 802,
- "updated_at": 1796793074
+ "count": 810,
+ "updated_at": 1796793797
 }
