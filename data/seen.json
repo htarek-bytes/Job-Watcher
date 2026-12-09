@@ -1,5 +1,5 @@
 {
- "count": 13481,
+ "count": 13484,
  "uids": {
   "amazon:amazon:10512552": 1788454653,
   "amazon:amazon:10512990": 1788454653,
@@ -8212,6 +8212,7 @@
   "simplify:listings:0405cce9-0d25-4dd2-b6ef-9cfe7bb03f89": 1793401478,
   "simplify:listings:0465505f-4e77-4a73-ac70-00d3069cce3f": 1795200410,
   "simplify:listings:047a78e5-b88c-4c90-8614-dd43ab6e23f6": 1796780865,
+  "simplify:listings:048d6ae4-eb97-4e51-960b-7481bbcf0e64": 1796843777,
   "simplify:listings:04a97aa9-6df1-4408-aba8-a02b60712121": 1788322770,
   "simplify:listings:053e56c0-3d9e-4d1c-83c7-b891671a652c": 1788322770,
   "simplify:listings:057e0386-1d1a-425c-b6a6-d6e3374a3d52": 1788322770,
@@ -8626,6 +8627,7 @@
   "simplify:listings:4879acbe-278d-461f-8fb3-a85459532140": 1791123384,
   "simplify:listings:4883c1be-7626-4100-b0ad-314b68f24a66": 1788454653,
   "simplify:listings:48921fdc-0754-40c8-91cc-f5e1bb6277bb": 1788322770,
+  "simplify:listings:48ace126-e84a-4bed-a52f-dd63e80f0ab4": 1796843777,
   "simplify:listings:48bf49f5-eda3-401d-a7ae-961d66c48e77": 1788495756,
   "simplify:listings:492953a8-9863-41ff-b149-9e8fa3081af9": 1788322770,
   "simplify:listings:4939e8a4-f378-418b-bf25-abaebfdf3b33": 1791482043,
@@ -11757,6 +11759,7 @@
   "workday:choicehotels.wd5/External:Software-Engineer-1_R22450": 1792213486,
   "workday:cigna.wd5/cignacareers:Analyste--Soutien-technique---IT-Service-Desk-Analyst---Express-Scripts-Canada_26012517": 1791431778,
   "workday:cisco.wd5/cisco_careers:Leader--Solutions-Engineer--Splunk-PBST---Military-Defense_2032151-1": 1796032760,
+  "workday:cisco.wd5/cisco_careers:Leader--Solutions-Engineer_2032294": 1796843777,
   "workday:cisco.wd5/cisco_careers:Software-Consulting-Engineer-I--Intern--United-States_2025180": 1788936095,
   "workday:cisco.wd5/cisco_careers:Solutions-Engineer---Splunk--Remote-_2024724-1": 1791750630,
   "workday:cisco.wd5/cisco_careers:Solutions-Engineer---Splunk--Remote-_2024727-1": 1793051523,
@@ -13483,5 +13486,5 @@
   "workday:zoll.wd5/ZOLLMedicalCorp:Software-Engineering-Intern_R20923": 1795544022,
   "workday:zoom.wd5/zoom:Solutions-Engineer---Federal_R19541": 1789106107
  },
- "updated_at": 1796842778
+ "updated_at": 1796843778
 }
