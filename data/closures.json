@@ -2,97 +2,6 @@
  "closed": [
   {
    "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Field Deployment Engineer",
-   "uid": "ashby:applied:7785715d-dca7-4c33-9fec-6149d86e8b26"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Software Engineer - Systems Engineering AI Tooling",
-   "uid": "ashby:applied:6cce20b1-2250-4350-9952-9691f58fb074"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Software Engineer - Backend",
-   "uid": "ashby:applied:290def1d-ade4-4f96-b106-494b51c7e046"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Software Engineer - C++",
-   "uid": "ashby:applied:c9473dcb-f651-47bb-9a59-4150bddcdaa8"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "automat",
-   "hours_open": 1467.0,
-   "title": "Software Engineer (Junior/Intermediate)",
-   "uid": "ashby:automat:a4172515-0353-47ec-9c71-631a294aa137"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "focal",
-   "hours_open": 2223.8,
-   "title": "Field Deployment Engineer (Entry Level)",
-   "uid": "ashby:focal:f83af2f4-3d80-42fc-b1b5-8e65342ce152"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 1666.2,
-   "title": "Research Engineer - Reinforcement Learning, Self-Driving",
-   "uid": "ashby:applied:36a49d01-e60f-4c01-8c8c-5a7f79347f51"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 1666.2,
-   "title": "Research Engineer - 3D Vision and Generation, Self-Driving",
-   "uid": "ashby:applied:8da87c90-49ff-4b75-97c5-337882f63a00"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Software Engineer (SDS Core - Evaluation)",
-   "uid": "ashby:applied:e015ce66-91c0-4361-a789-70ddbccc4e06"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Software Engineer Low Speed Motion Planning & Control Planning",
-   "uid": "ashby:applied:07475dc9-9819-4072-8f12-3949adc0d411"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 341.4,
-   "title": "Software Engineer - Middleware",
-   "uid": "ashby:applied:a5000134-d36a-48eb-9a4f-2d5f9ab60027"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "glide",
-   "hours_open": 2223.8,
-   "title": "Full Stack Engineer - Early Career",
-   "uid": "ashby:glide:5ece3064-6884-43c2-923c-066d6187b25d"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "glide",
-   "hours_open": 2206.9,
-   "title": "Full Stack Engineer - Mid level",
-   "uid": "ashby:glide:7954a0ba-27ef-4e8b-90c7-337001f1ce98"
-  },
-  {
-   "closed_at": 1796399497,
    "company": "dexmate",
    "hours_open": 2199.8,
    "title": "Robotics Systems Engineer",
@@ -5599,8 +5508,99 @@
    "hours_open": 20.0,
    "title": "Software Development Engineer - Amazon LEO, LEO Pop Control Plane",
    "uid": "amazon:amazon:10623833"
+  },
+  {
+   "closed_at": 1796842777,
+   "company": "New Brunswick Medical Society",
+   "hours_open": 309.0,
+   "title": "systems specialist - computer systems",
+   "uid": "jobbank:analyste de systemes:50807707"
+  },
+  {
+   "closed_at": 1796842777,
+   "company": "SimVentions",
+   "hours_open": 0.9,
+   "title": "Software Developer 1",
+   "uid": "simplify:listings:8ceb6dc2-349d-4498-97eb-022150ca754e"
+  },
+  {
+   "closed_at": 1796842777,
+   "company": "assetmark",
+   "hours_open": 416.7,
+   "title": "Trading Solutions Engineer",
+   "uid": "workday:assetmark.wd5/AssetMark_Careers:Trading-Solutions-Engineer_Req-004070"
+  },
+  {
+   "closed_at": 1796842777,
+   "company": "Amazon",
+   "hours_open": 131.9,
+   "title": "Software Development Engineer",
+   "uid": "amazon:amazon:10620496"
+  },
+  {
+   "closed_at": 1796842777,
+   "company": "verkada",
+   "hours_open": 2330.0,
+   "title": "Hardware Engineer",
+   "uid": "greenhouse:verkada:4288855007"
+  },
+  {
+   "closed_at": 1796842777,
+   "company": "arlo",
+   "hours_open": 851.7,
+   "title": "Hardware Engineer Co-op",
+   "uid": "workday:arlo.wd12/External_Careers:Hardware-Engineer-Co-op_JR100446"
+  },
+  {
+   "closed_at": 1796842777,
+   "company": "Global Fleet Management Inc.",
+   "hours_open": 2013.4,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:systems analyst:50302902"
+  },
+  {
+   "closed_at": 1796842777,
+   "company": "badgermeter",
+   "hours_open": 1484.3,
+   "title": "Software Engineering Intern",
+   "uid": "workday:badgermeter.wd5/US_CareerSite:Software-Engineering-Intern_4645"
+  },
+  {
+   "closed_at": 1796842777,
+   "company": "badgermeter",
+   "hours_open": 826.4,
+   "title": "Firmware Test Engineer Intern",
+   "uid": "workday:badgermeter.wd5/US_CareerSite:Firmware-Test-Engineer-Intern_4675"
+  },
+  {
+   "closed_at": 1796842777,
+   "company": "barrywehmiller",
+   "hours_open": 2354.1,
+   "title": "Entry Level Project Engineer, Project Management",
+   "uid": "workday:barrywehmiller.wd1/BWConfidential:Entry-Level-Project-Engineer--Project-Management_R022647"
+  },
+  {
+   "closed_at": 1796842777,
+   "company": "barrywehmiller",
+   "hours_open": 2354.1,
+   "title": "Entry Level PreConstruction Engineer",
+   "uid": "workday:barrywehmiller.wd1/BWConfidential:Entry-Level-PreConstruction-Engineer_R022646"
+  },
+  {
+   "closed_at": 1796842777,
+   "company": "aoins",
+   "hours_open": 2206.6,
+   "title": "IT Security Engineer Internship - Summer 2027",
+   "uid": "workday:aoins.wd5/AutoOwners:IT-Security-Engineer-Internship---Summer-2027_R_14477"
+  },
+  {
+   "closed_at": 1796842777,
+   "company": "astranis",
+   "hours_open": 0.9,
+   "title": "IT Systems Administrator",
+   "uid": "greenhouse:astranis:4243225006"
   }
  ],
- "count": 831,
- "updated_at": 1796839643
+ "count": 813,
+ "updated_at": 1796842779
 }
