@@ -2,97 +2,6 @@
  "closed": [
   {
    "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Scenario Engineer, Mining Autonomy",
-   "uid": "ashby:applied:bd38501d-afc2-464d-b1db-4bd906426065"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "chalk",
-   "hours_open": 1369.3,
-   "title": "Forward Deployed Engineer",
-   "uid": "ashby:chalk:4daa8b14-53ac-47a0-86d8-eaedc81bafac"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Software Engineer - Cloud Infrastructure",
-   "uid": "ashby:applied:4c8f7dd9-57b2-48df-9905-283e477de2d8"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Software Engineer - Planning",
-   "uid": "ashby:applied:107c5e3f-43ca-4001-bbbb-61533edae1ae"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Software Engineer - Maps Infrastructure",
-   "uid": "ashby:applied:4e756248-6edd-448e-8fbe-28d90b6deab2"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 202.8,
-   "title": "Software Engineer",
-   "uid": "ashby:applied:b2238f05-63b3-407f-b24b-2c8e5c7a8ef8"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "sunlife",
-   "hours_open": 719.7,
-   "title": "Business Operations Software Engineer 2027 Co-op",
-   "uid": "workday:sunlife.wd3/Campus:Business-Operations-Software-Engineer-2027-Co-op_JR00128863"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "symbotic",
-   "hours_open": 311.0,
-   "title": "New Grad- Quality Engineer",
-   "uid": "workday:symbotic.wd504/Symbotic:New-Grad--Quality-Engineer_R8418"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "vermeer",
-   "hours_open": 2219.2,
-   "title": "Embedded Software Engineer Internship Summer 2027",
-   "uid": "workday:vermeer.wd5/externalcareersite:Embedded-Software-Engineer-Internship-Summer-2027_REQ-22165"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "vermeer",
-   "hours_open": 2219.2,
-   "title": "Design Engineer Intern - Summer 2027",
-   "uid": "workday:vermeer.wd5/externalcareersite:Design-Engineer-Intern---Summer-2027_REQ-22139"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "guidehouse",
-   "hours_open": 1093.8,
-   "title": "Microsoft Copilot Studio & Power Platform Solution Engineer",
-   "uid": "workday:guidehouse.wd1/external:Microsoft-Copilot-Studio---Power-Platform-Solution-Engineer_45141"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "mtb",
-   "hours_open": 1027.8,
-   "title": "Technology Intern - Software Engineering (Enterprise API Services Development Team)",
-   "uid": "workday:mtb.wd5/Campus:Technology-Intern---Software-Engineering--Enterprise-API-Services-Development-Team-_R90812"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "vanguard",
-   "hours_open": 2219.2,
-   "title": "College to Corporate IT Internship - Risk & Security - Engineer",
-   "uid": "workday:vanguard.wd5/vanguard_external:College-to-Corporate-IT-Internship---Risk---Security---Engineer_181851"
-  },
-  {
-   "closed_at": 1796399497,
    "company": "vanguard",
    "hours_open": 1501.5,
    "title": "College to Corporate IT Internship-Risk & Security Engineer (PA)",
@@ -5599,8 +5508,99 @@
    "hours_open": 53.3,
    "title": "Systems Engineer 1",
    "uid": "simplify:listings:3fe242be-2b6f-42eb-8096-61ad3ec489e7"
+  },
+  {
+   "closed_at": 1796888034,
+   "company": "Canada's Drug Agency",
+   "hours_open": 17.8,
+   "title": "Web developer",
+   "uid": "jobbank:developpeur junior:50884421"
+  },
+  {
+   "closed_at": 1796888034,
+   "company": "PAS/PAMC",
+   "hours_open": 346.9,
+   "title": "programmer analyst",
+   "uid": "jobbank:junior programmer:50802219"
+  },
+  {
+   "closed_at": 1796888034,
+   "company": "Waterloo West Animal Hospital",
+   "hours_open": 477.1,
+   "title": "computer systems analyst",
+   "uid": "jobbank:systems analyst:50753761"
+  },
+  {
+   "closed_at": 1796888034,
+   "company": "gleanwork",
+   "hours_open": 1014.5,
+   "title": "Software Engineer, AI/ML Infrastructure",
+   "uid": "greenhouse:gleanwork:4501783005"
+  },
+  {
+   "closed_at": 1796888034,
+   "company": "City of Calgary",
+   "hours_open": 338.1,
+   "title": "management information systems (MIS) analyst",
+   "uid": "jobbank:systems analyst:50805588"
+  },
+  {
+   "closed_at": 1796888034,
+   "company": "CarePartners",
+   "hours_open": 2.8,
+   "title": "network administrator",
+   "uid": "jobbank:network administrator:50893453"
+  },
+  {
+   "closed_at": 1796888034,
+   "company": "4CAD",
+   "hours_open": 277.8,
+   "title": "analyst, information systems - computer systems",
+   "uid": "jobbank:information systems analyst:50615310"
+  },
+  {
+   "closed_at": 1796888034,
+   "company": "Lexia Communications Inc.",
+   "hours_open": 1688.9,
+   "title": "computer programmer",
+   "uid": "jobbank:junior programmer:50398942"
+  },
+  {
+   "closed_at": 1796888034,
+   "company": "Global Fleet Management Inc.",
+   "hours_open": 1269.8,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:information systems analyst:50302902"
+  },
+  {
+   "closed_at": 1796888034,
+   "company": "CloudLabs",
+   "hours_open": 2222.4,
+   "title": "systems analyst",
+   "uid": "jobbank:systems analyst:50053328"
+  },
+  {
+   "closed_at": 1796888034,
+   "company": "L3Harris Technologies",
+   "hours_open": 191.6,
+   "title": "Associate Software Engineer",
+   "uid": "simplify:listings:d92ade5b-88f7-47df-9f1f-ba50026faa6b"
+  },
+  {
+   "closed_at": 1796888034,
+   "company": "RTX",
+   "hours_open": 2.8,
+   "title": "FPGA/Digital Design Engineer 1",
+   "uid": "simplify:listings:3658bda7-eb73-44db-acdb-5f9f63696fdb"
+  },
+  {
+   "closed_at": 1796888034,
+   "company": "RTX",
+   "hours_open": 57.0,
+   "title": "Systems Engineer 1",
+   "uid": "simplify:listings:8c3db362-d08e-4a08-b8a0-33eac2cff22e"
   }
  ],
  "count": 813,
- "updated_at": 1796877839
+ "updated_at": 1796888034
 }
