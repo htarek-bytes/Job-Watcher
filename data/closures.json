@@ -2,97 +2,6 @@
  "closed": [
   {
    "closed_at": 1796399497,
-   "company": "automat",
-   "hours_open": 1467.0,
-   "title": "Applied AI Engineer",
-   "uid": "ashby:automat:c69679cd-98e0-4513-b899-1eb00925a1a9"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2086.7,
-   "title": "Systems Engineer",
-   "uid": "ashby:applied:0243551a-d4e6-4774-89f0-e0cacb55c8cd"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "ML Runtime Optimization Engineer",
-   "uid": "ashby:applied:c6e8a6f2-ae0a-46af-921b-e8909464df56"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Software Engineer - Validation Toolset",
-   "uid": "ashby:applied:7f978bd4-8ceb-4a1b-a17e-79f37aa5e904"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "System Safety Engineer, Autonomy Trucking",
-   "uid": "ashby:applied:59466c8f-a1ff-42b6-9a60-3eeedc95de07"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Embedded Software Engineer - Core OS",
-   "uid": "ashby:applied:b352b349-8300-4f41-817d-952d044fb38a"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 1666.2,
-   "title": "Research Engineer - AI/RL Infrastructure",
-   "uid": "ashby:applied:091ed808-95c9-420b-8061-0ff2eb9342bc"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "ML Perception Software Engineer",
-   "uid": "ashby:applied:f32b991c-3e21-445d-8ebd-98aaf31e1ae0"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Software Engineer - Calibration",
-   "uid": "ashby:applied:eb8280ed-23af-4bff-9685-b09419ee750d"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Security Engineer (Purple Team)",
-   "uid": "ashby:applied:8918fc69-d10d-44c0-a02c-a4a37175b735"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "applied",
-   "hours_open": 2206.9,
-   "title": "Triage Engineer",
-   "uid": "ashby:applied:a9d292a3-f075-469b-86ce-87314accb7c6"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "droyd",
-   "hours_open": 1262.6,
-   "title": "Software Engineering Intern",
-   "uid": "ashby:droyd:8d46ed05-1b38-4c68-938e-f10b4c7d4694"
-  },
-  {
-   "closed_at": 1796399497,
-   "company": "chalk",
-   "hours_open": 1369.3,
-   "title": "Infrastructure Engineer",
-   "uid": "ashby:chalk:2dac2d81-3e76-4491-a0bc-c3bfc6126f83"
-  },
-  {
-   "closed_at": 1796399497,
    "company": "applied",
    "hours_open": 2206.9,
    "title": "Scenario Engineer, Mining Autonomy",
@@ -5599,8 +5508,99 @@
    "hours_open": 2.5,
    "title": "Junior Quantitative Developer & Strategist",
    "uid": "simplify:listings:048d6ae4-eb97-4e51-960b-7481bbcf0e64"
+  },
+  {
+   "closed_at": 1796877839,
+   "company": "Hewlett Packard Enterprise",
+   "hours_open": 9.5,
+   "title": "Early Career ASIC Design Verification Engineer",
+   "uid": "simplify:listings:48ace126-e84a-4bed-a52f-dd63e80f0ab4"
+  },
+  {
+   "closed_at": 1796877839,
+   "company": "City of North Vancouver",
+   "hours_open": 318.7,
+   "title": "systems analyst",
+   "uid": "jobbank:systems analyst:50809063"
+  },
+  {
+   "closed_at": 1796877839,
+   "company": "fiserv",
+   "hours_open": 61.2,
+   "title": "Software Development Engineering - Advisor I",
+   "uid": "workday:fiserv.wd5/ext:Software-Development-Engineering---Advisor-I_R-10406599"
+  },
+  {
+   "closed_at": 1796877839,
+   "company": "freight",
+   "hours_open": 132.6,
+   "title": "Full Stack Developer I",
+   "uid": "workday:freight.wd108/FXF_External_Career_Site:Full-Stack-Developer-I_RC6650"
+  },
+  {
+   "closed_at": 1796877839,
+   "company": "Amazon",
+   "hours_open": 26.9,
+   "title": "Robotics SDE, Safe Autonomy, Compass",
+   "uid": "amazon:amazon:10624049"
+  },
+  {
+   "closed_at": 1796877839,
+   "company": "Amazon",
+   "hours_open": 30.6,
+   "title": "Software Development Engineer, Prime Offers Tech",
+   "uid": "amazon:amazon:10623855"
+  },
+  {
+   "closed_at": 1796877839,
+   "company": "kairospower",
+   "hours_open": 969.4,
+   "title": "Firmware Development Engineer",
+   "uid": "greenhouse:kairospower:6193295004"
+  },
+  {
+   "closed_at": 1796877839,
+   "company": "4CAD",
+   "hours_open": 974.7,
+   "title": "analyst, information systems - computer systems",
+   "uid": "jobbank:systems analyst:50615310"
+  },
+  {
+   "closed_at": 1796877839,
+   "company": "Citco",
+   "hours_open": 1141.5,
+   "title": "Junior AI Engineer",
+   "uid": "simplify:listings:e0399094-ed27-493f-9e45-697db407532b"
+  },
+  {
+   "closed_at": 1796877839,
+   "company": "Karmakarah Technologies Inc",
+   "hours_open": 1151.1,
+   "title": "systems analyst",
+   "uid": "jobbank:analyste de systemes:50412027"
+  },
+  {
+   "closed_at": 1796877839,
+   "company": "NVIDIA",
+   "hours_open": 2338.1,
+   "title": "Power Methodology and Modeling Engineer New Grad",
+   "uid": "simplify:listings:80d74961-722d-4792-ab7a-4f178e4e0e58"
+  },
+  {
+   "closed_at": 1796877839,
+   "company": "andurilindustries",
+   "hours_open": 474.3,
+   "title": "Flight Test Engineer - Advanced Effects (Missiles)",
+   "uid": "greenhouse:andurilindustries:5213097007"
+  },
+  {
+   "closed_at": 1796877839,
+   "company": "RTX",
+   "hours_open": 53.3,
+   "title": "Systems Engineer 1",
+   "uid": "simplify:listings:3fe242be-2b6f-42eb-8096-61ad3ec489e7"
   }
  ],
- "count": 814,
- "updated_at": 1796852850
+ "count": 813,
+ "updated_at": 1796877839
 }
