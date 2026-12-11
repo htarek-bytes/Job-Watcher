@@ -1,76 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1796433492,
-   "company": "hearst",
-   "hours_open": 350.8,
-   "title": "Software Engineer ",
-   "uid": "greenhouse:hearst:4467518009"
-  },
-  {
-   "closed_at": 1796433492,
-   "company": "alarmcom",
-   "hours_open": 350.8,
-   "title": "Quality Engineer I",
-   "uid": "greenhouse:alarmcom:8940526002"
-  },
-  {
-   "closed_at": 1796433492,
-   "company": "Nike",
-   "hours_open": 39.3,
-   "title": "Software Engineer 1 - CP&I",
-   "uid": "simplify:listings:c01ce30c-5c00-4692-ba3c-991541d5502d"
-  },
-  {
-   "closed_at": 1796433492,
-   "company": "Honeywell Aerospace",
-   "hours_open": 39.3,
-   "title": "Software Engineer 1",
-   "uid": "simplify:listings:fc0ea2ce-b818-47a7-af19-eeb426077d5a"
-  },
-  {
-   "closed_at": 1796433492,
-   "company": "cloudflare",
-   "hours_open": 350.8,
-   "title": "Software Engineer - Load Balancing",
-   "uid": "greenhouse:cloudflare:8360609"
-  },
-  {
-   "closed_at": 1796442806,
-   "company": "retell-ai",
-   "hours_open": 350.6,
-   "title": "Applied AI Engineer (Customer Facing), Spanish speaking",
-   "uid": "ashby:retell-ai:1b10f02d-d474-4a67-85f4-8697a39a4e38"
-  },
-  {
-   "closed_at": 1796442806,
-   "company": "Workada",
-   "hours_open": 10.8,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50829302"
-  },
-  {
-   "closed_at": 1796442806,
-   "company": "Cotiviti",
-   "hours_open": 59.5,
-   "title": "Associate Software Engineer",
-   "uid": "simplify:listings:55c81698-7c96-4416-a407-d50dd5bc93fb"
-  },
-  {
-   "closed_at": 1796442806,
-   "company": "Amazon",
-   "hours_open": 343.0,
-   "title": "Embedded Software Engineer , Fauna",
-   "uid": "amazon:amazon:10610208"
-  },
-  {
-   "closed_at": 1796442806,
-   "company": "saronic",
-   "hours_open": 2215.9,
-   "title": "Manufacturing Systems Engineer ",
-   "uid": "ashby:saronic:cd6ce7c6-d0f4-4383-b34a-fe3cf4c93132"
-  },
-  {
    "closed_at": 1796442806,
    "company": "stradahq",
    "hours_open": 1381.1,
@@ -5599,8 +5529,78 @@
    "hours_open": 62.6,
    "title": "Software Engineer 1",
    "uid": "simplify:listings:8419dea0-3722-40aa-b291-ea948ff7ecdc"
+  },
+  {
+   "closed_at": 1797003819,
+   "company": "i360technologiesinc",
+   "hours_open": 67.9,
+   "title": "Oracle Fusion Application Security Developer",
+   "uid": "greenhouse:i360technologiesinc:4541150009"
+  },
+  {
+   "closed_at": 1797003819,
+   "company": "Nesda Technologies Ltd",
+   "hours_open": 353.7,
+   "title": "network support technician",
+   "uid": "jobbank:linux administrator:50809257"
+  },
+  {
+   "closed_at": 1797003819,
+   "company": "Davidson Canada",
+   "hours_open": 425.0,
+   "title": "Web developer",
+   "uid": "jobbank:developpeur junior:50785202"
+  },
+  {
+   "closed_at": 1797003819,
+   "company": "digitalai",
+   "hours_open": 473.7,
+   "title": "Security Solutions Engineer - Grade I",
+   "uid": "bamboohr:digitalai:78"
+  },
+  {
+   "closed_at": 1797003819,
+   "company": "specteraerospace",
+   "hours_open": 2374.8,
+   "title": "Full Stack Developer Co-Op - Spring 2027 ",
+   "uid": "bamboohr:specteraerospace:122"
+  },
+  {
+   "closed_at": 1797003819,
+   "company": "specteraerospace",
+   "hours_open": 2374.8,
+   "title": "PLC/Controls Engineer Co-Op - Spring 2027 ",
+   "uid": "bamboohr:specteraerospace:123"
+  },
+  {
+   "closed_at": 1797003819,
+   "company": "specteraerospace",
+   "hours_open": 2031.4,
+   "title": "Controls/PLC Engineer I ",
+   "uid": "bamboohr:specteraerospace:151"
+  },
+  {
+   "closed_at": 1797003819,
+   "company": "Boeing",
+   "hours_open": 1409.0,
+   "title": "Entry-Level Software Engineer Developer",
+   "uid": "simplify:listings:6fdafa9b-5cfa-42af-a06c-8507c8b2f10b"
+  },
+  {
+   "closed_at": 1797003819,
+   "company": "TikTok",
+   "hours_open": 2411.4,
+   "title": "Machine Learning Engineer New Grad - Recommendation",
+   "uid": "simplify:listings:6877141a-26a2-42c6-affa-8795287920b8"
+  },
+  {
+   "closed_at": 1797003819,
+   "company": "GlobalFoundries",
+   "hours_open": 1181.5,
+   "title": "New Graduate Heterogeneous Integration Engineer - Quantum Cryogenic 3D Packaging",
+   "uid": "simplify:listings:83f79aa8-55d8-411d-bcce-9308b80af496"
   }
  ],
- "count": 842,
- "updated_at": 1796984981
+ "count": 810,
+ "updated_at": 1797003820
 }
