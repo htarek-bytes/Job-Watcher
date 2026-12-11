@@ -2,97 +2,6 @@
  "closed": [
   {
    "closed_at": 1796424498,
-   "company": "litellm",
-   "hours_open": 2238.9,
-   "title": "Forward Deployed Engineer (New Grad)",
-   "uid": "ashby:litellm:769df1b5-70bb-40fe-b2e2-ef052eb3afa3"
-  },
-  {
-   "closed_at": 1796424498,
-   "company": "axon",
-   "hours_open": 1175.3,
-   "title": "Field Deployment Engineer, Counter-UAS (LATAM)",
-   "uid": "greenhouse:axon:7855337003"
-  },
-  {
-   "closed_at": 1796424498,
-   "company": "apptronik",
-   "hours_open": 915.2,
-   "title": "Software Engineer - Dexterous Manipulation",
-   "uid": "greenhouse:apptronik:6135687004"
-  },
-  {
-   "closed_at": 1796424498,
-   "company": "mercor",
-   "hours_open": 1895.0,
-   "title": "Software Engineer Intern",
-   "uid": "ashby:mercor:de3025e5-10ca-4d55-b688-eff0e647ac8d"
-  },
-  {
-   "closed_at": 1796424498,
-   "company": "litellm",
-   "hours_open": 2213.8,
-   "title": "AI Engineer",
-   "uid": "ashby:litellm:6e025e39-6f8a-46bd-91f7-8784d1f5076b"
-  },
-  {
-   "closed_at": 1796424498,
-   "company": "medraai",
-   "hours_open": 988.4,
-   "title": "Systems Test Engineer ",
-   "uid": "ashby:medraai:cfaca7f4-d35b-4b5e-a5f4-5dd08abc8b5d"
-  },
-  {
-   "closed_at": 1796424498,
-   "company": "incident",
-   "hours_open": 2116.9,
-   "title": "Solutions Engineer",
-   "uid": "ashby:incident:d4381152-47cd-46fb-a760-03937f552ebb"
-  },
-  {
-   "closed_at": 1796424498,
-   "company": "maticrobots",
-   "hours_open": 2210.8,
-   "title": "Reliability Design Engineer - Motors, Mechanisms and Electronics",
-   "uid": "ashby:maticrobots:1858e85e-c3be-4d05-9a43-083a84ba3255"
-  },
-  {
-   "closed_at": 1796424498,
-   "company": "morse-micro",
-   "hours_open": 1567.6,
-   "title": "Product Quality Engineer I",
-   "uid": "ashby:morse-micro:ca01644b-bb2f-4dda-8ea3-b3c3085e62fc"
-  },
-  {
-   "closed_at": 1796424498,
-   "company": "hipp",
-   "hours_open": 2213.8,
-   "title": "Fullstack Engineer",
-   "uid": "ashby:hipp:51d0ec27-511b-4035-9c25-937d6738803b"
-  },
-  {
-   "closed_at": 1796424498,
-   "company": "coinbase",
-   "hours_open": 348.3,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:coinbase:7985187"
-  },
-  {
-   "closed_at": 1796424498,
-   "company": "illumio",
-   "hours_open": 2206.8,
-   "title": "Full Stack Software Engineer",
-   "uid": "ashby:illumio:823ff2f2-481c-4fc4-a813-a6434b71a1b8"
-  },
-  {
-   "closed_at": 1796424498,
-   "company": "mach9",
-   "hours_open": 1521.1,
-   "title": "Solutions Engineer",
-   "uid": "ashby:mach9:e09c4604-583b-424f-9526-9f62f42439de"
-  },
-  {
-   "closed_at": 1796424498,
    "company": "marianaminerals",
    "hours_open": 2210.8,
    "title": "Machine Learning Engineer ",
@@ -5599,8 +5508,99 @@
    "hours_open": 1850.8,
    "title": "Robotics Software Engineer",
    "uid": "greenhouse:andurilindustries:5248679007"
+  },
+  {
+   "closed_at": 1796952799,
+   "company": "claylabs",
+   "hours_open": 145.7,
+   "title": "GTM Engineer (Sales Assist)",
+   "uid": "ashby:claylabs:d61ac668-999b-4a64-81d1-0d6a599cb3bc"
+  },
+  {
+   "closed_at": 1796952799,
+   "company": "handshake",
+   "hours_open": 463.7,
+   "title": "Forward Deployed Engineer ",
+   "uid": "ashby:handshake:52be2db3-794d-466e-b3be-cae5d1ab5232"
+  },
+  {
+   "closed_at": 1796952799,
+   "company": "clasp-group",
+   "hours_open": 1731.0,
+   "title": "GTM Engineer",
+   "uid": "ashby:clasp-group:27bd4a50-6ea4-4c96-a10e-25acbb7f181e"
+  },
+  {
+   "closed_at": 1796952799,
+   "company": "fuel-cycle",
+   "hours_open": 1148.4,
+   "title": "Associate AI Engineer (Onsite in Los Angeles)",
+   "uid": "ashby:fuel-cycle:0d24c1b6-e79b-4880-890f-a8ddb53b6d0d"
+  },
+  {
+   "closed_at": 1796952799,
+   "company": "etched",
+   "hours_open": 145.7,
+   "title": "Internal Acceleration, Research Engineer (Production)",
+   "uid": "ashby:etched:85731463-f580-48dc-870b-5ba305a22fe4"
+  },
+  {
+   "closed_at": 1796952799,
+   "company": "etched",
+   "hours_open": 145.7,
+   "title": "Internal Acceleration, Research Engineer (Hardware)",
+   "uid": "ashby:etched:252ef868-9c97-4d7d-91fe-66bc4f686765"
+  },
+  {
+   "closed_at": 1796952799,
+   "company": "etched",
+   "hours_open": 145.7,
+   "title": "Internal Acceleration, Research Engineer (ASIC)",
+   "uid": "ashby:etched:6d948f9a-a359-4107-9d30-4d62e8fe7707"
+  },
+  {
+   "closed_at": 1796952799,
+   "company": "etched",
+   "hours_open": 145.7,
+   "title": "Internal Acceleration, Research Engineer (Kernels)",
+   "uid": "ashby:etched:885d8a6d-b1ce-4feb-89f5-f6ac9bef8ca7"
+  },
+  {
+   "closed_at": 1796952799,
+   "company": "commure",
+   "hours_open": 1545.4,
+   "title": "Software Engineer, AI Integrations",
+   "uid": "ashby:commure:39e07152-a3d2-47c0-8c5b-36e8b3a6cdf5"
+  },
+  {
+   "closed_at": 1796952799,
+   "company": "andurilindustries",
+   "hours_open": 2358.9,
+   "title": "Embedded Firmware Engineer",
+   "uid": "greenhouse:andurilindustries:5224716007"
+  },
+  {
+   "closed_at": 1796952799,
+   "company": "andurilindustries",
+   "hours_open": 1855.0,
+   "title": "Firmware Engineer",
+   "uid": "greenhouse:andurilindustries:5224713007"
+  },
+  {
+   "closed_at": 1796952799,
+   "company": "newsbreak",
+   "hours_open": 1753.1,
+   "title": "AI Engineer — AI-Native Product Engineering(frontend focus)",
+   "uid": "greenhouse:newsbreak:4700550006"
+  },
+  {
+   "closed_at": 1796952799,
+   "company": "didero",
+   "hours_open": 492.7,
+   "title": "Forward Deployed Engineer",
+   "uid": "ashby:didero:fa687519-7eb2-4d75-ae70-7041a21745ab"
   }
  ],
- "count": 865,
- "updated_at": 1796949367
+ "count": 813,
+ "updated_at": 1796952799
 }
