@@ -2,34 +2,6 @@
  "closed": [
   {
    "closed_at": 1796442806,
-   "company": "stradahq",
-   "hours_open": 1381.1,
-   "title": "Software Engineer (Intern)",
-   "uid": "ashby:stradahq:d277be89-9d67-48cd-9e67-3b17bbab709e"
-  },
-  {
-   "closed_at": 1796442806,
-   "company": "resurgent-industries",
-   "hours_open": 915.9,
-   "title": "Textile Engineer",
-   "uid": "ashby:resurgent-industries:1b0e634b-8921-485d-bda4-67a04dc98a1f"
-  },
-  {
-   "closed_at": 1796442806,
-   "company": "saronic",
-   "hours_open": 1750.4,
-   "title": "Supplier Development Engineer",
-   "uid": "ashby:saronic:dfd3a5c4-e49e-4db2-af43-7881b7d0024b"
-  },
-  {
-   "closed_at": 1796442806,
-   "company": "hearst",
-   "hours_open": 2.6,
-   "title": "Software Engineer",
-   "uid": "greenhouse:hearst:4466352009"
-  },
-  {
-   "closed_at": 1796442806,
    "company": "andurilindustries",
    "hours_open": 353.4,
    "title": "Hardware Quality & Sustainment Engineer",
@@ -5599,8 +5571,36 @@
    "hours_open": 1181.5,
    "title": "New Graduate Heterogeneous Integration Engineer - Quantum Cryogenic 3D Packaging",
    "uid": "simplify:listings:83f79aa8-55d8-411d-bcce-9308b80af496"
+  },
+  {
+   "closed_at": 1797008797,
+   "company": "robinhood",
+   "hours_open": 43.3,
+   "title": "Software Engineer, AI Security",
+   "uid": "greenhouse:robinhood:8458185"
+  },
+  {
+   "closed_at": 1797008797,
+   "company": "1password",
+   "hours_open": 510.7,
+   "title": "Security Engineer, Corporate Security",
+   "uid": "ashby:1password:13200311-77c5-49ed-a3ce-8460d5c72d91"
+  },
+  {
+   "closed_at": 1797008797,
+   "company": "GRVTY",
+   "hours_open": 63.3,
+   "title": "Junior Software Engineer",
+   "uid": "simplify:listings:ebfd24b8-23b2-49f1-9654-01f9424299af"
+  },
+  {
+   "closed_at": 1797008797,
+   "company": "appian",
+   "hours_open": 1533.0,
+   "title": "Product Engineer",
+   "uid": "greenhouse:appian:8264454"
   }
  ],
- "count": 810,
- "updated_at": 1797003820
+ "count": 804,
+ "updated_at": 1797008799
 }
