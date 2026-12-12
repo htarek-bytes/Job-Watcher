@@ -1,139 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1796462218,
-   "company": "spacex",
-   "hours_open": 2224.3,
-   "title": "Design Verification Engineer (Silicon Engineering)",
-   "uid": "greenhouse:spacex:8632894002"
-  },
-  {
-   "closed_at": 1796462218,
-   "company": "spacex",
-   "hours_open": 2224.3,
-   "title": "Data Engineer (Starlink)",
-   "uid": "greenhouse:spacex:8626535002"
-  },
-  {
-   "closed_at": 1796462218,
-   "company": "spacex",
-   "hours_open": 2224.3,
-   "title": "Site Reliability Engineer — HPC & Automation (Silicon Engineering)",
-   "uid": "greenhouse:spacex:8614963002"
-  },
-  {
-   "closed_at": 1796462218,
-   "company": "agile-defense",
-   "hours_open": 2104.1,
-   "title": "System Administrator (TTC) I",
-   "uid": "lever:agile-defense:9b9c06b5-d902-4d0c-b520-fad21af395e6"
-  },
-  {
-   "closed_at": 1796462218,
-   "company": "spacex",
-   "hours_open": 2224.3,
-   "title": "Factory Software Engineer (Starlink)",
-   "uid": "greenhouse:spacex:8574053002"
-  },
-  {
-   "closed_at": 1796462218,
-   "company": "spacex",
-   "hours_open": 2224.3,
-   "title": "Software Engineer (Starlink)",
-   "uid": "greenhouse:spacex:8706510002"
-  },
-  {
-   "closed_at": 1796474732,
-   "company": "pditechnologies",
-   "hours_open": 351.4,
-   "title": "Software Engineer (Mid-level)",
-   "uid": "lever:pditechnologies:f5ed3143-d632-4edb-bbbe-632f66e03274"
-  },
-  {
-   "closed_at": 1796474732,
-   "company": "ESTI",
-   "hours_open": 3.5,
-   "title": "cloud infrastructure engineer",
-   "uid": "jobbank:specialiste infrastructure:50839303"
-  },
-  {
-   "closed_at": 1796474732,
-   "company": "Future Electronics",
-   "hours_open": 351.9,
-   "title": "front-end developer",
-   "uid": "jobbank:developpeur junior:50770814"
-  },
-  {
-   "closed_at": 1796474732,
-   "company": "Future Electronics",
-   "hours_open": 351.9,
-   "title": "network analyst",
-   "uid": "jobbank:network analyst:50770798"
-  },
-  {
-   "closed_at": 1796474732,
-   "company": "Waterloo West Animal Hospital",
-   "hours_open": 362.3,
-   "title": "computer systems analyst",
-   "uid": "jobbank:systems analyst:50753761"
-  },
-  {
-   "closed_at": 1796474732,
-   "company": "field-ai",
-   "hours_open": 2224.9,
-   "title": "Robotics AI Engineer, Sensor Calibration",
-   "uid": "lever:field-ai:1ff2ae13-b4a7-4800-a52e-d1c858924861"
-  },
-  {
-   "closed_at": 1796474732,
-   "company": "Source Code",
-   "hours_open": 50.8,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50856024"
-  },
-  {
-   "closed_at": 1796474732,
-   "company": "Canadian Canning Inc.",
-   "hours_open": 1073.1,
-   "title": "systems analyst",
-   "uid": "jobbank:systems analyst:50550876"
-  },
-  {
-   "closed_at": 1796474732,
-   "company": "Regime Solutions Inc.",
-   "hours_open": 1242.8,
-   "title": "computer systems analyst",
-   "uid": "jobbank:analyste de systemes:50243696"
-  },
-  {
-   "closed_at": 1796478191,
-   "company": "pointclickcare",
-   "hours_open": 249.6,
-   "title": "US - Technical Solutions Analyst (TAM)",
-   "uid": "lever:pointclickcare:e4ed7770-9c1b-4a24-bc1c-63a134b25605"
-  },
-  {
-   "closed_at": 1796478191,
-   "company": "Métis Nation British Columbia",
-   "hours_open": 1.0,
-   "title": "systems security analyst",
-   "uid": "jobbank:infrastructure analyst:50853134"
-  },
-  {
-   "closed_at": 1796478191,
-   "company": "veeva",
-   "hours_open": 1243.7,
-   "title": "Associate QA Engineer",
-   "uid": "lever:veeva:a35bb73f-41fb-4a2d-be86-bba12a7d74d8"
-  },
-  {
-   "closed_at": 1796478191,
-   "company": "Karmakarah Technologies Inc",
-   "hours_open": 1040.1,
-   "title": "systems analyst",
-   "uid": "jobbank:analyste de systemes:50412027"
-  },
-  {
    "closed_at": 1796478191,
    "company": "Northrop Grumman",
    "hours_open": 51.8,
@@ -5599,8 +5466,141 @@
    "hours_open": 2258.8,
    "title": "Security Analyst",
    "uid": "lever:agile-defense:b86ead18-1ef0-4847-a59a-b7e951d4de94"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "Cela",
+   "hours_open": 17.2,
+   "title": "full stack Web developer",
+   "uid": "jobbank:junior programmer:50899618"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "Ocean Park Mechanical",
+   "hours_open": 114.7,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50855805"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "HireHawk",
+   "hours_open": 340.0,
+   "title": "Associate Software Engineer",
+   "uid": "simplify:listings:f41572e6-04cd-4d41-9f8e-e95b73b9724b"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "spotify",
+   "hours_open": 509.8,
+   "title": "Backend Engineer - Data Infrastructure",
+   "uid": "lever:spotify:ced2c220-6b5c-4e74-8e06-37d50985097c"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "gleanwork",
+   "hours_open": 1058.6,
+   "title": "Solutions Engineer, LATAM",
+   "uid": "greenhouse:gleanwork:4746510005"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "veeva",
+   "hours_open": 1401.7,
+   "title": "Associate DevOps Engineer",
+   "uid": "lever:veeva:7d78e2b9-7916-4d30-b1e4-3ecfb41206e2"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "coinbase",
+   "hours_open": 1518.4,
+   "title": "Enterprise Engineer",
+   "uid": "greenhouse:coinbase:8265721"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "spotify",
+   "hours_open": 1877.9,
+   "title": "Security Engineer - Detection and Response",
+   "uid": "lever:spotify:cb29d857-395b-401d-9749-367e666ff870"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "vercel",
+   "hours_open": 521.2,
+   "title": "Partner Solutions Engineer",
+   "uid": "greenhouse:vercel:6201179004"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "asteraearlycareer2027",
+   "hours_open": 1588.6,
+   "title": "Platform Solutions Engineer Intern (CE)",
+   "uid": "greenhouse:asteraearlycareer2027:4731587005"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "cssmerge",
+   "hours_open": 1040.9,
+   "title": "Robotics Application Engineer",
+   "uid": "greenhouse:cssmerge:8586717002"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "cssmerge",
+   "hours_open": 2386.7,
+   "title": "Robotics Systems Engineer",
+   "uid": "greenhouse:cssmerge:8583191002"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "cssmerge",
+   "hours_open": 2386.7,
+   "title": "Robotics Planning Engineer",
+   "uid": "greenhouse:cssmerge:8583190002"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "cssmerge",
+   "hours_open": 2386.7,
+   "title": "Robotics Controls Engineer",
+   "uid": "greenhouse:cssmerge:8583189002"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "gingerlabsinc",
+   "hours_open": 2405.7,
+   "title": "Junior Engineer, Web Apps",
+   "uid": "greenhouse:gingerlabsinc:4928821008"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "Blue Origin",
+   "hours_open": 1444.4,
+   "title": "Robotics Engineer 1",
+   "uid": "simplify:listings:0de20248-a35f-4a5d-96df-053574c2078e"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "Amentum",
+   "hours_open": 338.1,
+   "title": "Software Engineer 1",
+   "uid": "simplify:listings:f5dc9e6d-9709-46bb-a327-74e4e2142182"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "andurilindustries",
+   "hours_open": 521.2,
+   "title": "Systems Engineer, Ground Maneuver Programs",
+   "uid": "greenhouse:andurilindustries:5289311007"
+  },
+  {
+   "closed_at": 1797046875,
+   "company": "SpaceX",
+   "hours_open": 2366.3,
+   "title": "Software Engineer New Grad - Software",
+   "uid": "simplify:listings:915951dd-70ca-48b8-9767-8d9541dbca43"
   }
  ],
- "count": 825,
- "updated_at": 1797018844
+ "count": 819,
+ "updated_at": 1797046875
 }
