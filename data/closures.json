@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1796682794,
-   "company": "airbnb",
-   "hours_open": 1345.2,
-   "title": "Operations Engineer, BizTech",
-   "uid": "greenhouse:airbnb:8074955"
-  },
-  {
-   "closed_at": 1796682794,
    "company": "nimblerobotics",
    "hours_open": 1588.2,
    "title": "Software Engineer, Robotics Fleet Optimization ",
@@ -5599,8 +5592,15 @@
    "hours_open": 2403.6,
    "title": "System Engineer, Level 1",
    "uid": "workable:avalore:21C454DF00"
+  },
+  {
+   "closed_at": 1797065024,
+   "company": "Workada",
+   "hours_open": 0.8,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50911964"
   }
  ],
- "count": 1008,
- "updated_at": 1797061971
+ "count": 801,
+ "updated_at": 1797065025
 }
