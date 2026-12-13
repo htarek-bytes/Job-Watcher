@@ -1,5 +1,5 @@
 {
- "count": 13813,
+ "count": 13822,
  "uids": {
   "amazon:amazon:10512552": 1788454653,
   "amazon:amazon:10512990": 1788454653,
@@ -6766,9 +6766,11 @@
   "jobbank:developpeur junior:50914937": 1797117965,
   "jobbank:developpeur junior:50915005": 1797101971,
   "jobbank:developpeur junior:50917884": 1797169939,
+  "jobbank:developpeur junior:50917969": 1797205356,
   "jobbank:developpeur junior:50917985": 1797169939,
   "jobbank:developpeur junior:50918109": 1797169939,
   "jobbank:developpeur junior:50918152": 1797169939,
+  "jobbank:developpeur junior:50919221": 1797205356,
   "jobbank:entry level software developer:50032299": 1788390279,
   "jobbank:entry level software developer:50197990": 1788390279,
   "jobbank:entry level software developer:50208511": 1788390279,
@@ -6815,6 +6817,7 @@
   "jobbank:entry level software developer:50817186": 1795818416,
   "jobbank:entry level software developer:50850518": 1796206794,
   "jobbank:entry level software developer:50868351": 1796474732,
+  "jobbank:entry level software developer:50880682": 1797205356,
   "jobbank:entry level software developer:50881348": 1796726929,
   "jobbank:entry level software developer:50881376": 1796726929,
   "jobbank:entry level software developer:50914999": 1797169939,
@@ -7255,6 +7258,7 @@
   "jobbank:junior software developer:50906388": 1797046875,
   "jobbank:junior software developer:50914926": 1797071109,
   "jobbank:junior software developer:50918141": 1797169939,
+  "jobbank:junior software developer:50918482": 1797205356,
   "jobbank:linux administrator:49626621": 1789082121,
   "jobbank:linux administrator:50163764": 1788887337,
   "jobbank:linux administrator:50205276": 1788887337,
@@ -7360,6 +7364,8 @@
   "jobbank:programmeur junior:50495666": 1792135690,
   "jobbank:programmeur junior:50915005": 1797117965,
   "jobbank:programmeur junior:50917969": 1797177766,
+  "jobbank:programmeur junior:50918109": 1797205356,
+  "jobbank:programmeur junior:50918152": 1797205356,
   "jobbank:scada:50203431": 1788887337,
   "jobbank:scada:50248622": 1788947734,
   "jobbank:scada:50248774": 1788947734,
@@ -13740,6 +13746,7 @@
   "workday:vanguard.wd5/vanguard_external:College-to-Corporate-IT-Internship-Risk---Security-Engineer--NC-_182785": 1790993922,
   "workday:vanguard.wd5/vanguard_external:College-to-Corporate-IT-Internship-Risk---Security-Engineer--PA-_182784": 1790993922,
   "workday:veradigm.wd12/VR:Associate-Software-Engineer_JR11219": 1796123054,
+  "workday:veradigm.wd12/VR:Software-Development-Intern_JR11267": 1797205356,
   "workday:vermeer.wd5/externalcareersite:Design-Engineer-Intern---Summer-2027_REQ-22139": 1788410216,
   "workday:vermeer.wd5/externalcareersite:Design-Engineer-Intern_REQ-22255": 1789147240,
   "workday:vermeer.wd5/externalcareersite:Embedded-Software-Engineer-Internship-Summer-2027_REQ-22165": 1788410216,
@@ -13785,6 +13792,7 @@
   "workday:wellsky.wd1/WellSkyCareers:Associate-Software-Engineer_JR5078": 1788377927,
   "workday:wgu.wd5/External:Associate-Software-Engineer_JR-026780": 1796428241,
   "workday:xcelenergy.wd1/External:Reliability-Engineer-Intern--TX_JR115432-2": 1789051470,
+  "workday:zebra.wd501/Zebra_careers:Channel-Sales-Engineer---MI--IN--OH--KY_JR104293": 1797205356,
   "workday:zebra.wd501/Zebra_careers:Cloud-Engineer--I_JR102950": 1788377927,
   "workday:zebra.wd501/Zebra_careers:Dveloppeur-de-logiciels--professionnel-I--Software-Engineer--Professional-I_JR104225": 1796428241,
   "workday:zebra.wd501/Zebra_careers:Firmware-Software-Engineer--Professional-I---Ingnieur-e--en-micrologiciel---logiciel--professionnel-le--I_JR103049": 1789569384,
@@ -13803,6 +13811,7 @@
   "workday:zebra.wd501/Zebra_careers:XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103625": 1792478321,
   "workday:zebra.wd501/Zebra_careers:XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103626": 1793716740,
   "workday:zebra.wd501/Zebra_careers:XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103645": 1793813187,
+  "workday:zebra.wd501/Zebra_careers:XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651": 1797205356,
   "workday:zebra.wd501/Zebra_careers:XMLNAME-2027-Summer-Internship--US----Systems-Engineer_JR103659": 1793813187,
   "workday:zebra.wd501/Zebra_careers:XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933": 1796428241,
   "workday:zebra.wd501/Zebra_careers:XMLNAME-2027-Summer-Internship--US----WWAN-Cellular-Engineer_JR103951": 1795544022,
@@ -13815,5 +13824,5 @@
   "workday:zoll.wd5/ZOLLMedicalCorp:Software-Engineering-Intern_R20923": 1795544022,
   "workday:zoom.wd5/zoom:Solutions-Engineer---Federal_R19541": 1789106107
  },
- "updated_at": 1797177766
+ "updated_at": 1797205357
 }
