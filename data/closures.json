@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1796793072,
-   "company": "AbbVie",
-   "hours_open": 87.3,
-   "title": "Associate Data Engineer I",
-   "uid": "smartrecruiters:AbbVie:3743990017239256"
-  },
-  {
-   "closed_at": 1796793072,
    "company": "nerdio-careers",
    "hours_open": 436.8,
    "title": "Sales Engineer",
@@ -5599,8 +5592,15 @@
    "hours_open": 27.5,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50914926"
+  },
+  {
+   "closed_at": 1797170216,
+   "company": "Analyst Technical Solutions",
+   "hours_open": 555.5,
+   "title": "server administrator",
+   "uid": "jobbank:linux administrator:50768025"
   }
  ],
- "count": 810,
- "updated_at": 1797169940
+ "count": 801,
+ "updated_at": 1797170217
 }
