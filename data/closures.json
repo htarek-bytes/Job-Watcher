@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1796762896,
-   "company": "Amazon",
-   "hours_open": 156.8,
-   "title": "Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services",
-   "uid": "amazon:amazon:10618311"
-  },
-  {
-   "closed_at": 1796762896,
-   "company": "phihong",
-   "hours_open": 1362.2,
-   "title": "Project Engineer I",
-   "uid": "bamboohr:phihong:552"
-  },
-  {
-   "closed_at": 1796762896,
    "company": "alarmcom",
    "hours_open": 2225.8,
    "title": "Sales Engineer - Northeast",
@@ -5599,8 +5585,22 @@
    "hours_open": 339.8,
    "title": "systems analyst",
    "uid": "jobbank:analyste de systemes:50550876"
+  },
+  {
+   "closed_at": 1797122653,
+   "company": "Upstaff",
+   "hours_open": 5.7,
+   "title": "software developer",
+   "uid": "jobbank:developpeur junior:50915005"
+  },
+  {
+   "closed_at": 1797122653,
+   "company": "Workada",
+   "hours_open": 16.0,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50904762"
   }
  ],
- "count": 804,
- "updated_at": 1797122253
+ "count": 802,
+ "updated_at": 1797122653
 }
