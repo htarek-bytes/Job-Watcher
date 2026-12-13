@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1796762896,
-   "company": "alarmcom",
-   "hours_open": 2225.8,
-   "title": "Sales Engineer - Northeast",
-   "uid": "greenhouse:alarmcom:8646370002"
-  },
-  {
-   "closed_at": 1796762896,
    "company": "openeye",
    "hours_open": 431.9,
    "title": "Sales Engineer - Northeast",
@@ -5599,8 +5592,15 @@
    "hours_open": 16.0,
    "title": "information technology (IT) analyst",
    "uid": "jobbank:systems analyst:50904762"
+  },
+  {
+   "closed_at": 1797127922,
+   "company": "Y5 Creative",
+   "hours_open": 440.0,
+   "title": "Web developer",
+   "uid": "jobbank:developpeur junior:50793444"
   }
  ],
- "count": 802,
- "updated_at": 1797122653
+ "count": 801,
+ "updated_at": 1797127922
 }
