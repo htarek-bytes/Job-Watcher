@@ -1,13 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797008797,
-   "company": "appian",
-   "hours_open": 1533.0,
-   "title": "Product Engineer",
-   "uid": "greenhouse:appian:8264454"
-  },
-  {
    "closed_at": 1797009240,
    "company": "thenuclearcompany",
    "hours_open": 2388.9,
@@ -5599,8 +5592,15 @@
    "hours_open": 422.7,
    "title": "Mission Operator - Flight Test Engineer",
    "uid": "ashby:scout-ai:44517003-2d35-4358-a9b6-b20b183595a0"
+  },
+  {
+   "closed_at": 1797224206,
+   "company": "Netholabs",
+   "hours_open": 570.5,
+   "title": "Junior AI/ML Engineer",
+   "uid": "simplify:listings:6f424929-8ec3-4853-902f-a11ffcc2f277"
   }
  ],
- "count": 989,
- "updated_at": 1797223487
+ "count": 801,
+ "updated_at": 1797224207
 }
