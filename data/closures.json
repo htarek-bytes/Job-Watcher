@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1797009240,
-   "company": "thenuclearcompany",
-   "hours_open": 2388.9,
-   "title": "Nuclear Engineer I",
-   "uid": "greenhouse:thenuclearcompany:5389735008"
-  },
-  {
-   "closed_at": 1797009240,
-   "company": "truveta",
-   "hours_open": 935.8,
-   "title": "Software Engineer - Data Fulfillment",
-   "uid": "greenhouse:truveta:6240727004"
-  },
-  {
-   "closed_at": 1797009240,
-   "company": "spacex",
-   "hours_open": 474.7,
-   "title": "Security Operations Analyst ",
-   "uid": "greenhouse:spacex:8955902002"
-  },
-  {
-   "closed_at": 1797009240,
    "company": "systemstechnologyresearch",
    "hours_open": 500.2,
    "title": "Cleared Systems Administrator",
@@ -5599,8 +5578,29 @@
    "hours_open": 570.5,
    "title": "Junior AI/ML Engineer",
    "uid": "simplify:listings:6f424929-8ec3-4853-902f-a11ffcc2f277"
+  },
+  {
+   "closed_at": 1797229312,
+   "company": "topline-pro",
+   "hours_open": 67.9,
+   "title": "Software Engineer (Associate)",
+   "uid": "ashby:topline-pro:9a76592e-9e71-40b2-bf8c-54144a07df6b"
+  },
+  {
+   "closed_at": 1797229312,
+   "company": "Workada",
+   "hours_open": 29.6,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50914943"
+  },
+  {
+   "closed_at": 1797229312,
+   "company": "CarePartners",
+   "hours_open": 1.6,
+   "title": "network administrator",
+   "uid": "jobbank:network administrator:50919634"
   }
  ],
- "count": 801,
- "updated_at": 1797224207
+ "count": 803,
+ "updated_at": 1797229313
 }
