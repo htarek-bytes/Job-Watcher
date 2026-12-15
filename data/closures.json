@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797223486,
-   "company": "parallel",
-   "hours_open": 422.7,
-   "title": "Early Career Software Engineer, Product Engineering",
-   "uid": "ashby:parallel:8b4ff118-444c-425a-b33b-f38d8338d87c"
-  },
-  {
-   "closed_at": 1797223486,
    "company": "ontic",
    "hours_open": 424.0,
    "title": "Solutions Consultant",
@@ -5599,8 +5592,15 @@
    "hours_open": 167.8,
    "title": "ServiceNow Developer",
    "uid": "greenhouse:accenturefederalservices:4452248006"
+  },
+  {
+   "closed_at": 1797350708,
+   "company": "Workada",
+   "hours_open": 64.7,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50911998"
   }
  ],
- "count": 807,
- "updated_at": 1797349591
+ "count": 801,
+ "updated_at": 1797350710
 }
