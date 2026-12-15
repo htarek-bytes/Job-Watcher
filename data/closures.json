@@ -2,55 +2,6 @@
  "closed": [
   {
    "closed_at": 1797223486,
-   "company": "notion",
-   "hours_open": 219.4,
-   "title": "Software Engineer, Trust & Safety",
-   "uid": "ashby:notion:17338911-9313-4146-90f5-abd9fa5a17b0"
-  },
-  {
-   "closed_at": 1797223486,
-   "company": "remarcable-inc",
-   "hours_open": 73.4,
-   "title": "Solutions Engineer (Sales)",
-   "uid": "ashby:remarcable-inc:830f28b3-2676-429d-ba7c-d4b7632b9f61"
-  },
-  {
-   "closed_at": 1797223486,
-   "company": "saronic",
-   "hours_open": 216.9,
-   "title": "Data Visualization Engineer",
-   "uid": "ashby:saronic:1543898a-e263-4057-87ca-c404f728aaa2"
-  },
-  {
-   "closed_at": 1797223486,
-   "company": "radiant-industries",
-   "hours_open": 1743.0,
-   "title": "Reactor Operations Engineer",
-   "uid": "ashby:radiant-industries:b8bd6c63-f809-4350-a980-6756bcd09d66"
-  },
-  {
-   "closed_at": 1797223486,
-   "company": "quanta",
-   "hours_open": 2236.0,
-   "title": "Software Engineer (Implementation)",
-   "uid": "ashby:quanta:bdbee896-e05d-4e0c-b2f1-996dd01db800"
-  },
-  {
-   "closed_at": 1797223486,
-   "company": "shield",
-   "hours_open": 463.6,
-   "title": "2027 Summer Intern - Software Engineering - 5815",
-   "uid": "ashby:shield:f96617c2-a120-4b3b-844d-790fcda42503"
-  },
-  {
-   "closed_at": 1797223486,
-   "company": "saronic",
-   "hours_open": 2432.7,
-   "title": "Mission Operations Engineer (Product)",
-   "uid": "ashby:saronic:7d4461fa-0c32-45e5-8522-1e18ddd9135a"
-  },
-  {
-   "closed_at": 1797223486,
    "company": "parallel",
    "hours_open": 422.7,
    "title": "Early Career Software Engineer, Product Engineering",
@@ -5599,8 +5550,57 @@
    "hours_open": 135.1,
    "title": "Software Development Engineer, Leo Telemetry Platform",
    "uid": "amazon:amazon:10624874"
+  },
+  {
+   "closed_at": 1797349590,
+   "company": "Pekin Insurance",
+   "hours_open": 13.4,
+   "title": "Data Engineer 1",
+   "uid": "simplify:listings:7d09d6b7-8e44-4532-a634-d53d9d9c7d0d"
+  },
+  {
+   "closed_at": 1797349590,
+   "company": "AssetMark",
+   "hours_open": 23.3,
+   "title": "Associate Engineer",
+   "uid": "simplify:listings:a6dbf09f-032e-4a3b-a0f5-0f87fa113db2"
+  },
+  {
+   "closed_at": 1797349590,
+   "company": "Resultant",
+   "hours_open": 319.8,
+   "title": "Junior Data Engineer - Databricks",
+   "uid": "simplify:listings:99312d72-e6a8-48e6-945a-007e91e2cd37"
+  },
+  {
+   "closed_at": 1797349590,
+   "company": "telus-digital",
+   "hours_open": 2470.8,
+   "title": "Software Engineering Intern (US) - Summer 2027",
+   "uid": "ashby:telus-digital:32ee6ede-d3cf-4827-b7af-f8d64f2bca11"
+  },
+  {
+   "closed_at": 1797349590,
+   "company": "andurilindustries",
+   "hours_open": 992.5,
+   "title": "Product Sourcing Engineer, Fury",
+   "uid": "greenhouse:andurilindustries:5283927007"
+  },
+  {
+   "closed_at": 1797349590,
+   "company": "grvty",
+   "hours_open": 94.7,
+   "title": "Software Engineer 1 ",
+   "uid": "greenhouse:grvty:4394819009"
+  },
+  {
+   "closed_at": 1797349590,
+   "company": "accenturefederalservices",
+   "hours_open": 167.8,
+   "title": "ServiceNow Developer",
+   "uid": "greenhouse:accenturefederalservices:4452248006"
   }
  ],
- "count": 1052,
- "updated_at": 1797339302
+ "count": 807,
+ "updated_at": 1797349591
 }
