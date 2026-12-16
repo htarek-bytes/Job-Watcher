@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1797284647,
-   "company": "worldquant",
-   "hours_open": 2440.8,
-   "title": "Linux Systems Engineer",
-   "uid": "greenhouse:worldquant:4618429006"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "humble-robotics",
-   "hours_open": 2449.8,
-   "title": "ML Software Engineer",
-   "uid": "lever:humble-robotics:3aeb08a7-2164-464d-b3da-e84fa4463808"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "togetherai",
-   "hours_open": 2079.0,
-   "title": "Sales Development Engineer",
-   "uid": "greenhouse:togetherai:4967737007"
-  },
-  {
-   "closed_at": 1797284647,
    "company": "field-ai",
    "hours_open": 2449.8,
    "title": "Agentic AI/ML Engineer, Multimodal",
@@ -5599,8 +5578,29 @@
    "hours_open": 320.4,
    "title": "Software Development Engineer, Network Observability, Leo Networking Software",
    "uid": "amazon:amazon:10619591"
+  },
+  {
+   "closed_at": 1797445653,
+   "company": "harbingermotors",
+   "hours_open": 1210.4,
+   "title": "Controls Engineer, Vehicle Controls",
+   "uid": "greenhouse:harbingermotors:5275229007"
+  },
+  {
+   "closed_at": 1797445653,
+   "company": "lilasciences",
+   "hours_open": 483.4,
+   "title": "Engineer I, Research Operations, (1st shift)",
+   "uid": "greenhouse:lilasciences:4277806009"
+  },
+  {
+   "closed_at": 1797445653,
+   "company": "reddit",
+   "hours_open": 1458.7,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
   }
  ],
- "count": 809,
- "updated_at": 1797445196
+ "count": 803,
+ "updated_at": 1797445654
 }
