@@ -2,69 +2,6 @@
  "closed": [
   {
    "closed_at": 1797284647,
-   "company": "redwoodmaterials",
-   "hours_open": 1470.3,
-   "title": "Mechanical Design Engineer, Energy Storage",
-   "uid": "greenhouse:redwoodmaterials:5835808004"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "aeva",
-   "hours_open": 576.7,
-   "title": "NPI Alignment Engineer",
-   "uid": "lever:aeva:a01723ca-cd49-4129-b438-1ad5c8d836a4"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "cgsfederal",
-   "hours_open": 2452.8,
-   "title": "CrowdStrike Engineer",
-   "uid": "lever:cgsfederal:91e6e5bc-8e2c-4010-b55e-12db3ec84bca"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "vast",
-   "hours_open": 1226.0,
-   "title": "Power Electronics Engineer",
-   "uid": "greenhouse:vast:4661962006"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "humble-robotics",
-   "hours_open": 1788.8,
-   "title": "Embedded Software Engineer",
-   "uid": "lever:humble-robotics:af984303-2ef8-4d99-9cc0-f9312fc5bd67"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "worldquant",
-   "hours_open": 2440.8,
-   "title": "Quantitative Developer ",
-   "uid": "greenhouse:worldquant:4649227006"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "erg",
-   "hours_open": 1983.7,
-   "title": "Combustion Engineer / Scientist",
-   "uid": "lever:erg:4b10ae16-826b-41f4-a725-4911d49a3d5f"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "field-ai",
-   "hours_open": 2449.8,
-   "title": "Forward Deployed Engineer (Irvine, CA)",
-   "uid": "lever:field-ai:6fc39622-b8e9-4aab-804a-b5fc61549dc0"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "aeva",
-   "hours_open": 576.7,
-   "title": "Lidar Verification and Validation Engineer",
-   "uid": "lever:aeva:95c659f0-4909-4735-a664-6500170eb0c3"
-  },
-  {
-   "closed_at": 1797284647,
    "company": "worldquant",
    "hours_open": 2440.8,
    "title": "Linux Systems Engineer",
@@ -5599,8 +5536,71 @@
    "hours_open": 630.8,
    "title": "Front End Developer",
    "uid": "greenhouse:accenturefederalservices:4728470006"
+  },
+  {
+   "closed_at": 1797445193,
+   "company": "samsara",
+   "hours_open": 320.4,
+   "title": "Mid-Market Sales Engineer",
+   "uid": "greenhouse:samsara:8433469"
+  },
+  {
+   "closed_at": 1797445193,
+   "company": "lgelectronics",
+   "hours_open": 631.9,
+   "title": "Development Engineer ",
+   "uid": "greenhouse:lgelectronics:5487006008"
+  },
+  {
+   "closed_at": 1797445193,
+   "company": "mongodb",
+   "hours_open": 1299.1,
+   "title": "2027 - Software Engineering Intern, AMER",
+   "uid": "greenhouse:mongodb:8209134"
+  },
+  {
+   "closed_at": 1797445193,
+   "company": "waabi",
+   "hours_open": 2307.7,
+   "title": "Research Engineer, Sensor Signal Processing",
+   "uid": "lever:waabi:4a22f57b-cd17-4533-a22b-e927acef834e"
+  },
+  {
+   "closed_at": 1797445193,
+   "company": "celonis",
+   "hours_open": 2365.0,
+   "title": "Associate Deployment Engineer - Galaxy Graduate Program",
+   "uid": "greenhouse:celonis:7627681003"
+  },
+  {
+   "closed_at": 1797445193,
+   "company": "Workada",
+   "hours_open": 105.6,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50904762"
+  },
+  {
+   "closed_at": 1797445193,
+   "company": "Quora",
+   "hours_open": 1960.6,
+   "title": "Software Engineer New Grad - Machine Learning Platform",
+   "uid": "simplify:listings:3ecd14db-e4e2-468a-9cdf-c4007834664b"
+  },
+  {
+   "closed_at": 1797445193,
+   "company": "NVIDIA",
+   "hours_open": 2534.0,
+   "title": "DFT Engineer – New College Grad",
+   "uid": "simplify:listings:69fae8a8-fe9d-4a65-ac46-321fd29f3a4a"
+  },
+  {
+   "closed_at": 1797445193,
+   "company": "Amazon",
+   "hours_open": 320.4,
+   "title": "Software Development Engineer, Network Observability, Leo Networking Software",
+   "uid": "amazon:amazon:10619591"
   }
  ],
- "count": 822,
- "updated_at": 1797441319
+ "count": 809,
+ "updated_at": 1797445196
 }
