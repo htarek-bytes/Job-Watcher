@@ -2,34 +2,6 @@
  "closed": [
   {
    "closed_at": 1797284647,
-   "company": "togetherai",
-   "hours_open": 1165.7,
-   "title": "Technical Writer Intern, Developer Experience (Summer 2027)",
-   "uid": "greenhouse:togetherai:5271149007"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "starmountaincapital",
-   "hours_open": 1058.3,
-   "title": "Financial Systems Engineer",
-   "uid": "greenhouse:starmountaincapital:4466686009"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "databricks",
-   "hours_open": 1254.3,
-   "title": "Associate Forward Deployed Engineer",
-   "uid": "greenhouse:databricks:8910846002"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "zscaler",
-   "hours_open": 548.4,
-   "title": "Commercial Sales Engineer - East",
-   "uid": "greenhouse:zscaler:5268700007"
-  },
-  {
-   "closed_at": 1797284647,
    "company": "humble-robotics",
    "hours_open": 1316.1,
    "title": "Embedded Software Engineer, 2027 Internship",
@@ -5599,8 +5571,36 @@
    "hours_open": 188.1,
    "title": "Software Development Engineer, Amazon Leo e-commerce",
    "uid": "amazon:amazon:10619560"
+  },
+  {
+   "closed_at": 1797401606,
+   "company": "Maarut",
+   "hours_open": 160.4,
+   "title": "programmer analyst",
+   "uid": "jobbank:junior programmer:50889789"
+  },
+  {
+   "closed_at": 1797401606,
+   "company": "Astra North Infoteck Inc.",
+   "hours_open": 2.3,
+   "title": "software developer",
+   "uid": "jobbank:developpeur junior:50929421"
+  },
+  {
+   "closed_at": 1797401606,
+   "company": "Spirit Omega Inc.",
+   "hours_open": 160.4,
+   "title": "information security analyst",
+   "uid": "jobbank:information security analyst:50889836"
+  },
+  {
+   "closed_at": 1797401606,
+   "company": "General Matter",
+   "hours_open": 2521.9,
+   "title": "Software Engineer New Grad",
+   "uid": "simplify:listings:2b8eaba7-6f38-4420-a729-c5e420e4ae70"
   }
  ],
- "count": 866,
- "updated_at": 1797393440
+ "count": 804,
+ "updated_at": 1797401606
 }
