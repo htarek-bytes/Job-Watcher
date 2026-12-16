@@ -1,5 +1,5 @@
 {
- "count": 14054,
+ "count": 14064,
  "uids": {
   "amazon:amazon:10512552": 1788454653,
   "amazon:amazon:10512990": 1788454653,
@@ -638,10 +638,13 @@
   "amazon:amazon:10629331": 1797349590,
   "amazon:amazon:10630095": 1797371815,
   "amazon:amazon:10630152": 1797371815,
+  "amazon:amazon:10630465": 1797441318,
   "amazon:amazon:10630479": 1797393439,
   "amazon:amazon:10630497": 1797393439,
   "amazon:amazon:10630499": 1797393439,
   "amazon:amazon:10630782": 1797434208,
+  "amazon:amazon:10630913": 1797441318,
+  "amazon:amazon:10630957": 1797441318,
   "ashby:1password:00f861d4-2b4a-4159-b6dc-8aed0cde6e39": 1792768274,
   "ashby:1password:13200311-77c5-49ed-a3ce-8460d5c72d91": 1795170448,
   "ashby:1password:15658971-e4f4-490b-97fe-5e716ddab770": 1795170448,
@@ -2940,6 +2943,7 @@
   "greenhouse:andurilindustries:5286764007": 1795170448,
   "greenhouse:andurilindustries:5287568007": 1795170448,
   "greenhouse:andurilindustries:5287577007": 1795170448,
+  "greenhouse:andurilindustries:5287701007": 1797441318,
   "greenhouse:andurilindustries:5287793007": 1796322152,
   "greenhouse:andurilindustries:5287971007": 1795170448,
   "greenhouse:andurilindustries:5289311007": 1795170448,
@@ -9578,6 +9582,7 @@
   "simplify:listings:99312d72-e6a8-48e6-945a-007e91e2cd37": 1796198357,
   "simplify:listings:99404c39-7108-4b92-89ba-eb3166763456": 1788322770,
   "simplify:listings:99a096e7-a5be-4022-8904-7687e11a9efa": 1789729510,
+  "simplify:listings:99a4076d-d4cd-4316-a1ef-5412089d7efd": 1797441318,
   "simplify:listings:99cd5349-8e9e-40e3-966e-f41ccfd17d61": 1795279744,
   "simplify:listings:99de05ac-50e2-401f-a62d-db4d99b5221e": 1788322770,
   "simplify:listings:99fee0ad-92bd-4ac6-99a0-d812ab1776d0": 1791328929,
@@ -13131,6 +13136,7 @@
   "workday:micron.wd1/External:Engineer--Shift-Equipment_JR89034": 1790041362,
   "workday:micron.wd1/External:Equipment-Engineer--RDA---Metrology-_JR109850": 1790872708,
   "workday:micron.wd1/External:FAB-Engineer_JR116576": 1793897321,
+  "workday:micron.wd1/External:FAB-Equipment-Engineer_JR108614": 1797441318,
   "workday:micron.wd1/External:Intern----AI-Engineer-Platform_JR115934": 1793130055,
   "workday:micron.wd1/External:Intern---AI-Agentic-Systems-Engineer_JR110474": 1788470575,
   "workday:micron.wd1/External:Intern---AMHS-Equipment-Engineer-ID1_JR115126": 1792628251,
@@ -13176,6 +13182,7 @@
   "workday:micron.wd1/External:New-College-Grad---IC-Package-Layout-Engineer_JR108957": 1788981683,
   "workday:micron.wd1/External:New-College-Grad---Manufacturing-Development-Engineering--MDE--Shift-Engineer_JR116705": 1793453154,
   "workday:micron.wd1/External:New-College-Grad---Mixed-Signal-Design-Engineer--HBM_JR110753": 1788393936,
+  "workday:micron.wd1/External:New-College-Grad---Mixed-Signal-Design-Engineer--HBM_JR120683": 1797441318,
   "workday:micron.wd1/External:New-College-Grad---NAND---SSD-Applications-Engineer_JR115037": 1793212139,
   "workday:micron.wd1/External:New-College-Grad---OI-System-Engineer_JR102433": 1791587462,
   "workday:micron.wd1/External:New-College-Grad---Operations-Improvement-Engineer_JR109576": 1788981683,
@@ -13193,6 +13200,7 @@
   "workday:micron.wd1/External:New-College-Grad---Yield-Enhancement-Electrical-Failure-Analysis-Engineer_JR109479": 1788455648,
   "workday:micron.wd1/External:New-College-Grad--Dry-Etch-Equipment-Engineer_JR116865": 1793695440,
   "workday:micron.wd1/External:New-College-Grad--Engineer--Edge-Systems-Architecture_JR116433": 1793695440,
+  "workday:micron.wd1/External:New-College-Grad--IT-Field-Service-Engineer_JR119723": 1797441318,
   "workday:micron.wd1/External:New-College-Grad-Engineer--Manufacturing_JR113007": 1795512550,
   "workday:micron.wd1/External:Photolithography-MDE-Shift-Engineer_JR111985": 1790041362,
   "workday:micron.wd1/External:Process-Control-Engineer--SPC-_JR111994": 1793130055,
@@ -13206,6 +13214,7 @@
   "workday:micron.wd1/External:Sr-Engineer--DPG-Compute-PE-Y-Q_JR98974": 1790210206,
   "workday:micron.wd1/External:Staff-Engineer--Circuit-Design_JR94667": 1788425964,
   "workday:micron.wd1/External:TSE-KEG-Intern-Engineer_JR112283": 1789753663,
+  "workday:micron.wd1/External:Thin-Films-Equipment-Engineer_JR119975": 1797441318,
   "workday:mii.wd5/MiTek:Design-Engineer-I_R06601": 1788393936,
   "workday:mimecast.wd5/Mimecast-Careers:Software-Engineer-I_R6708-1": 1789424861,
   "workday:mimecast.wd5/Mimecast-Careers:Software-Engineer-I_R6829": 1792527453,
@@ -13251,6 +13260,7 @@
   "workday:myview.wd3/paradox_careers:Site-Reliability-Engineering-I_R2000737324": 1795917046,
   "workday:myview.wd3/paradox_careers:Software-Development---Co-op-Student_R2000695577": 1795515359,
   "workday:myview.wd3/paradox_careers:Software-Development---Co-op-Student_R2000699845": 1788848313,
+  "workday:myview.wd3/paradox_careers:Solution-Engineer--Digital-Procurement---Finance-Transformation_R2000737077": 1797441318,
   "workday:myview.wd3/paradox_careers:Systems-Analyst--Supply-Chain---Co-op-Student_R2000698203": 1792473552,
   "workday:nasdaq.wd1/Global_External_Site:Junior-Software-Engineer_R0026959-1": 1795275382,
   "workday:nationwide.wd1/Nationwide_Career:Consultant--Cybersecurity--Agentic-Solutions-Engineer-_099562": 1789074223,
@@ -14056,5 +14066,5 @@
   "workday:zoll.wd5/ZOLLMedicalCorp:Software-Engineering-Intern_R20923": 1795544022,
   "workday:zoom.wd5/zoom:Solutions-Engineer---Federal_R19541": 1789106107
  },
- "updated_at": 1797434209
+ "updated_at": 1797441318
 }
