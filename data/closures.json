@@ -2,279 +2,6 @@
  "closed": [
   {
    "closed_at": 1797284647,
-   "company": "ziprecruiter",
-   "hours_open": 1931.8,
-   "title": "Software Engineer - New Grad",
-   "uid": "greenhouse:ziprecruiter:8127108"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "voloridgeinvestmentmanagement",
-   "hours_open": 1951.3,
-   "title": "Quantitative Developer - New University Graduate",
-   "uid": "greenhouse:voloridgeinvestmentmanagement:4419326009"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "ziprecruiter",
-   "hours_open": 1931.8,
-   "title": "Software Engineer - Intern",
-   "uid": "greenhouse:ziprecruiter:8180455"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "teletrackingtechnologiesinc",
-   "hours_open": 2016.7,
-   "title": "Software Engineer I",
-   "uid": "greenhouse:teletrackingtechnologiesinc:5425154008"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "ziprecruiter",
-   "hours_open": 1931.8,
-   "title": "Software Engineer, Big Data",
-   "uid": "greenhouse:ziprecruiter:8209764"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "togetherai",
-   "hours_open": 2079.0,
-   "title": "Systems Research Engineer Intern - GPU Programming (Summer 2027)",
-   "uid": "greenhouse:togetherai:5238460007"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "field-ai",
-   "hours_open": 2132.9,
-   "title": "Robotics Autonomy Engineer, Perception",
-   "uid": "lever:field-ai:95c1d7a7-f2b4-45ca-9888-2196b14afa77"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "vast",
-   "hours_open": 143.6,
-   "title": "Integration Build Engineer",
-   "uid": "greenhouse:vast:4731819006"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "vailexa",
-   "hours_open": 473.9,
-   "title": "Network Engineer",
-   "uid": "greenhouse:vailexa:4406026009"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "vast",
-   "hours_open": 576.7,
-   "title": "Mechanisms Engineer",
-   "uid": "greenhouse:vast:4727476006"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "undercontrolroboticsinc",
-   "hours_open": 1077.9,
-   "title": "Forward Deployed Engineer",
-   "uid": "greenhouse:undercontrolroboticsinc:4400614009"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "crestoperations",
-   "hours_open": 2307.9,
-   "title": "Developer Intern",
-   "uid": "lever:crestoperations:e012721c-e731-483d-a4e3-1a240c48bfbd"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "crestoperations",
-   "hours_open": 2307.9,
-   "title": "Enterprise Technology Operations Intern",
-   "uid": "lever:crestoperations:79751f7f-fd05-4b5a-8154-f8f2819cf900"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "trovebrands",
-   "hours_open": 1470.3,
-   "title": "Packaging Engineer",
-   "uid": "greenhouse:trovebrands:4398050009"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "undercontrolroboticsinc",
-   "hours_open": 1077.9,
-   "title": "Robotics Software Engineer",
-   "uid": "greenhouse:undercontrolroboticsinc:4396196009"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "field-ai",
-   "hours_open": 2349.4,
-   "title": "Robotics Autonomy Engineer, Planning & Control (Federal)",
-   "uid": "lever:field-ai:ab84f5f7-8c84-4a71-835f-752bffe48de1"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "field-ai",
-   "hours_open": 2402.2,
-   "title": "Robotics Autonomy Engineer, Safety",
-   "uid": "lever:field-ai:80363431-4bee-4c82-b6e4-8b556c1a2fd4"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "field-ai",
-   "hours_open": 2403.3,
-   "title": "Robotics Autonomy Engineer, Manipulation",
-   "uid": "lever:field-ai:669f149b-a7a9-4f6e-8080-79b8b7903c83"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "field-ai",
-   "hours_open": 2403.3,
-   "title": "Robotics Autonomy Engineer, Triage",
-   "uid": "lever:field-ai:1f75d9aa-0411-4f29-805d-a62720cbdeb2"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "vast",
-   "hours_open": 1226.0,
-   "title": "Avionics Mechanical Design Engineer",
-   "uid": "greenhouse:vast:4710375006"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "vast",
-   "hours_open": 1226.0,
-   "title": "Avionics Test Engineer",
-   "uid": "greenhouse:vast:4708985006"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "hottopic",
-   "hours_open": 2449.8,
-   "title": "Junior Systems Analyst, WMS",
-   "uid": "lever:hottopic:b006fecc-6662-4e8d-8f93-eff444c2b6e3"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "vast",
-   "hours_open": 1226.0,
-   "title": "Pre-Sales Engineer",
-   "uid": "greenhouse:vast:4709647006"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "datalabusa",
-   "hours_open": 2452.8,
-   "title": "Database Developer",
-   "uid": "lever:datalabusa:ecc2ec7a-42fc-4ba5-8b24-2f103ff3737e"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "crestoperations",
-   "hours_open": 2331.0,
-   "title": "IT Systems Administrator",
-   "uid": "lever:crestoperations:259963af-e14c-417a-b545-8cc20770bacb"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "field-ai",
-   "hours_open": 2449.8,
-   "title": "Perception Engineer, 3D Representation & Navigation",
-   "uid": "lever:field-ai:bb127cde-930c-446f-908d-52e2c6f24cc9"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "vast",
-   "hours_open": 1226.0,
-   "title": "Test Engineer ",
-   "uid": "greenhouse:vast:4703949006"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "zscaler",
-   "hours_open": 73.8,
-   "title": "Sales Engineer",
-   "uid": "greenhouse:zscaler:5204227007"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "vast",
-   "hours_open": 1226.0,
-   "title": "Test Engineer, Structures Test",
-   "uid": "greenhouse:vast:4702107006"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "vailexa",
-   "hours_open": 473.9,
-   "title": "Junior Linux System Engineer",
-   "uid": "greenhouse:vailexa:4343768009"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "vast",
-   "hours_open": 1226.0,
-   "title": "Systems Engineer",
-   "uid": "greenhouse:vast:4701302006"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "tebra",
-   "hours_open": 2452.8,
-   "title": "Data Engineer",
-   "uid": "greenhouse:tebra:4710332005"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "getwingapp",
-   "hours_open": 1238.8,
-   "title": "QA Engineer (Freelance - 40 hrs/wk)",
-   "uid": "lever:getwingapp:b2448638-9daf-4174-a2f1-31b965b6623e"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "bosonai",
-   "hours_open": 2440.8,
-   "title": "Software Engineer - Platform & Application",
-   "uid": "lever:bosonai:2b520a0f-556a-4dc2-a5a7-d8845a921335"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "vast",
-   "hours_open": 1226.0,
-   "title": "Tooling Engineer I",
-   "uid": "greenhouse:vast:4692866006"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "field-ai",
-   "hours_open": 2449.8,
-   "title": "Embedded Systems Engineer, Humanoid Robotics",
-   "uid": "lever:field-ai:ae6ff0ce-0078-4836-aab1-7e44b1be1893"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "field-ai",
-   "hours_open": 2449.8,
-   "title": "Systems Engineer, Robotics Hardware",
-   "uid": "lever:field-ai:f8b38e05-ef2e-40bf-9f53-842c8955a135"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "field-ai",
-   "hours_open": 576.4,
-   "title": "Manufacturing & NPI Engineer",
-   "uid": "lever:field-ai:61d53082-301f-4a1a-9439-180d10d4ebc0"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "vast",
-   "hours_open": 1226.0,
-   "title": "Propulsion Test Engineer",
-   "uid": "greenhouse:vast:4696280006"
-  },
-  {
-   "closed_at": 1797284647,
    "company": "thebrattlegroup",
    "hours_open": 576.7,
    "title": "Data and AI Engineer - July 2027",
@@ -5599,8 +5326,281 @@
    "hours_open": 73.8,
    "title": "New Grad Engineer I - Summer 2027",
    "uid": "workday:hntb.wd5/hntb_university_careers:New-Grad-Engineer-I---Summer-2027_R-32453"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "purestorage",
+   "hours_open": 17.3,
+   "title": "Designated Services Engineer (Shift: Monday - Friday 9:00 PM - 6:00 AM MST)  ",
+   "uid": "greenhouse:purestorage:8434348"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "purestorage",
+   "hours_open": 41.0,
+   "title": "Designated Services Engineer (Shift: Friday - Monday 7:00 PM - 8:00 AM MST)",
+   "uid": "greenhouse:purestorage:8485665"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "purestorage",
+   "hours_open": 41.0,
+   "title": "Designated Services Engineer  (Shift: Monday - Friday 3:00 PM to 12:00 AM MST)",
+   "uid": "greenhouse:purestorage:8289618"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "purestorage",
+   "hours_open": 41.0,
+   "title": "Designated Services Engineer (Shift: Friday - Sunday 7:00 AM to 8:00 PM MST) ",
+   "uid": "greenhouse:purestorage:8485539"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "altentechnologyusa",
+   "hours_open": 154.5,
+   "title": "Digital Validation Engineer",
+   "uid": "greenhouse:altentechnologyusa:5322130007"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "Maarut",
+   "hours_open": 73.4,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:50914999"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "salesforce",
+   "hours_open": 73.3,
+   "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
+   "uid": "workday:salesforce.wd12/External_Career_Site:Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "lighting",
+   "hours_open": 1039.3,
+   "title": "Development Engineer Mechanics Intern",
+   "uid": "workday:lighting.wd3/jobs-and-careers:Development-Engineer-Mechanics-Intern_365830"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "Nike",
+   "hours_open": 187.4,
+   "title": "Software Engineer 1",
+   "uid": "simplify:listings:3ed8f7f6-65d3-4b64-bc65-8563f8e61060"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "salesforce",
+   "hours_open": 1392.9,
+   "title": "Business Development Associate (Early Career)",
+   "uid": "workday:salesforce.wd12/Futureforce_NewGradRoles:Business-Development-Associate--Early-Career-_JR340479"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "lighting",
+   "hours_open": 456.3,
+   "title": "Procurement engineer intern",
+   "uid": "workday:lighting.wd3/jobs-and-careers:Procurement-engineer-intern_366718-1"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "repligen",
+   "hours_open": 532.2,
+   "title": "Field Service Engineer I",
+   "uid": "workday:repligen.wd108/Repligen_Careers:Field-Service-Engineer-I_R-995"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "shi",
+   "hours_open": 1605.4,
+   "title": "Solutions Engineer - Enterprise (New Jersey)",
+   "uid": "workday:shi.wd12/shicareers:Enterprise-Solutions-Engineer_JR3414"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "shi",
+   "hours_open": 1605.4,
+   "title": "Solutions Engineer - Enterprise - NYC",
+   "uid": "workday:shi.wd12/shicareers:Solutions-Engineer---Enterprise---NYC_JR2605"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "monolithicpower",
+   "hours_open": 604.4,
+   "title": "Applications Engineer (New Grad) (Taipei/Hsinchu)",
+   "uid": "workday:monolithicpower.wd12/MPS_Careers:Applications-Engineer--New-Grad---Taipei-Hsinchu-_R-2112"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "Amazon",
+   "hours_open": 17.3,
+   "title": "Software Development Engineer, Global Operations, AI",
+   "uid": "amazon:amazon:10630152"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "betatechnologiesinc",
+   "hours_open": 620.5,
+   "title": "Stress Engineer, Advanced Concepts",
+   "uid": "greenhouse:betatechnologiesinc:4425495009"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "Workada",
+   "hours_open": 87.8,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50911998"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "shi",
+   "hours_open": 1605.4,
+   "title": "Canada Solutions Engineer",
+   "uid": "workday:shi.wd12/shicareers:Canada-Solutions-Engineer_JR3171"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "shi",
+   "hours_open": 1592.1,
+   "title": "Solutions Engineer - Enterprise",
+   "uid": "workday:shi.wd12/shicareers:Solutions-Engineer---Enterprise_JR3576"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "shi",
+   "hours_open": 1488.1,
+   "title": "Solutions Engineer - Commercial",
+   "uid": "workday:shi.wd12/shicareers:Solutions-Engineer---Commercial_JR3927"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "shi",
+   "hours_open": 1605.4,
+   "title": "Presales Solutions Engineer - Network",
+   "uid": "workday:shi.wd12/shicareers:Presales-Solutions-Engineer---Network_JR2387"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "shi",
+   "hours_open": 1488.1,
+   "title": "Solutions Consultant - IDCS",
+   "uid": "workday:shi.wd12/shicareers:IDCS-Solutions-Consultant_JR3026"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "salesforce",
+   "hours_open": 598.5,
+   "title": "Software Engineering AMTS (College Grad)",
+   "uid": "workday:salesforce.wd12/Futureforce_NewGradRoles:Software-Engineering-AMTS--College-Grad-_JR368047"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "rfcuny",
+   "hours_open": 1285.6,
+   "title": "Technology Solutions Engineer ",
+   "uid": "workday:rfcuny.wd108/RFCUNY:Technology-Solutions-Engineer-_JR5066"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "radiancetech",
+   "hours_open": 1819.4,
+   "title": "Software Engineer Intern Spring/Summer 2027",
+   "uid": "workday:radiancetech.wd12/Radiance_External:Software-Engineer-Intern-Spring-Summer-2027_HR102443"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "nwis",
+   "hours_open": 2515.7,
+   "title": "Software Engineer 1",
+   "uid": "workday:nwis.wd12/NW:Software-Engineer-1_JR100150"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "nwis",
+   "hours_open": 2224.7,
+   "title": "Junior Software Engineer  (SWE0)",
+   "uid": "workday:nwis.wd12/NW:Junior-Software-Engineer_01677525"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "monolithicpower",
+   "hours_open": 1663.9,
+   "title": "Design Engineer (New Grad)",
+   "uid": "workday:monolithicpower.wd12/MPS_Careers:Design-Engineer--New-Grad-_R-768"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "monolithicpower",
+   "hours_open": 1644.7,
+   "title": "New Grad Applications Engineer",
+   "uid": "workday:monolithicpower.wd12/MPS_Careers:New-Grad-Applications-Engineer_R-2040"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "monolithicpower",
+   "hours_open": 1663.9,
+   "title": "Digital Design Engineer (New Grad)",
+   "uid": "workday:monolithicpower.wd12/MPS_Careers:Digital-Design-Engineer--New-Grad-_R-1002"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "monolithicpower",
+   "hours_open": 1663.9,
+   "title": "Layout Engineer (Junior/New Grad)(Taipei/Hsinchu)",
+   "uid": "workday:monolithicpower.wd12/MPS_Careers:Layout-Engineer--New-Grad-_R-558"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "leonardocompany",
+   "hours_open": 77.1,
+   "title": "Industrial Placement Software Engineer",
+   "uid": "workday:leonardocompany.wd3/LeonardoCareerSite:Industrial-Placement-Software-Engineer_R0033875"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "Bristol Myers Squibb",
+   "hours_open": 1104.5,
+   "title": "Associate Engineer - Analytical AI Engineering",
+   "uid": "simplify:listings:0e9101fd-5e85-4911-b076-604e6c2fc6ef"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "Shield AI",
+   "hours_open": 543.3,
+   "title": "Engineer 1 New Grad - Electrical Integration & Test",
+   "uid": "simplify:listings:a30d1d5c-8782-400c-b224-073781eec8ae"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "T-Mobile",
+   "hours_open": 1456.0,
+   "title": "Associate Engineer - Software - Mobile App Development",
+   "uid": "simplify:listings:261d38fb-d89b-4d4e-8f69-57bb0c3586f9"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "litera",
+   "hours_open": 1478.5,
+   "title": "Associate Software Engineer",
+   "uid": "workday:litera.wd12/Litera_Careers:Associate-Software-Engineer_R-501347"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "shi",
+   "hours_open": 202.7,
+   "title": "Solutions Engineer - Global",
+   "uid": "workday:shi.wd12/shicareers:Solutions-Engineer---Global_JR4069"
+  },
+  {
+   "closed_at": 1797434208,
+   "company": "66degrees",
+   "hours_open": 354.9,
+   "title": "Cloud Engineer - Google Cloud Platform",
+   "uid": "greenhouse:66degrees:6275567004"
   }
  ],
- "count": 818,
- "updated_at": 1797414311
+ "count": 839,
+ "updated_at": 1797434209
 }
