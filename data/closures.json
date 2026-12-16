@@ -2,90 +2,6 @@
  "closed": [
   {
    "closed_at": 1797284647,
-   "company": "field-ai",
-   "hours_open": 2449.8,
-   "title": "Agentic AI/ML Engineer, Multimodal",
-   "uid": "lever:field-ai:28935a89-7c6b-4caf-abe7-b83b8a9958e1"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "togetherai",
-   "hours_open": 2079.0,
-   "title": "Platform Engineer, Model Shaping",
-   "uid": "greenhouse:togetherai:4790243007"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "bosonai",
-   "hours_open": 2440.8,
-   "title": "Frontend Engineer",
-   "uid": "lever:bosonai:c019bac7-dbb5-4b0a-a78e-e13fd0d30444"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "field-ai",
-   "hours_open": 2449.8,
-   "title": "Robotics Autonomy Engineer, Systems",
-   "uid": "lever:field-ai:73c30d65-3a05-4ba3-99b6-af2d2b13e85e"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "wonderschool",
-   "hours_open": 2469.8,
-   "title": "Early Career Software Engineer – Applied AI",
-   "uid": "greenhouse:wonderschool:6359139003"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "togetherai",
-   "hours_open": 2079.0,
-   "title": "Machine Learning Engineer - Inference",
-   "uid": "greenhouse:togetherai:4385540007"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "algorex",
-   "hours_open": 1269.1,
-   "title": "Associate Data Ops Engineer",
-   "uid": "lever:algorex:cf93bbb8-6b46-430b-8554-6fab5aa8e719"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "virtu",
-   "hours_open": 2452.8,
-   "title": "Software Engineer - Client Trading Infrastructure (Java)",
-   "uid": "greenhouse:virtu:6072565002"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "virtu",
-   "hours_open": 2452.8,
-   "title": "Software Engineer - Frontend Trading Application (C#/.NET)",
-   "uid": "greenhouse:virtu:4261145002"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "Workada",
-   "hours_open": 15.4,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50908388"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "CLEAR",
-   "hours_open": 1463.1,
-   "title": "Software Development Engineer 1",
-   "uid": "simplify:listings:fa84b6b2-1b89-404d-b27b-e521b6a1c732"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "Micron Technology",
-   "hours_open": 2489.4,
-   "title": "Digital Design Engineer New Grad - Mixed Signal Design Engineer - HBM",
-   "uid": "simplify:listings:b670db2d-c732-42ce-9b3c-0ba2e7ebe208"
-  },
-  {
-   "closed_at": 1797284647,
    "company": "Trinzic",
    "hours_open": 401.6,
    "title": "Junior Data Engineer",
@@ -5599,8 +5515,92 @@
    "hours_open": 1458.7,
    "title": "Machine Learning Engineer",
    "uid": "greenhouse:reddit:7131932"
+  },
+  {
+   "closed_at": 1797450104,
+   "company": "axon",
+   "hours_open": 521.1,
+   "title": " Justice Sales Engineer ",
+   "uid": "greenhouse:axon:8205638003"
+  },
+  {
+   "closed_at": 1797450104,
+   "company": "altentechnologyusa",
+   "hours_open": 633.2,
+   "title": "Lab IT Engineer",
+   "uid": "greenhouse:altentechnologyusa:5301159007"
+  },
+  {
+   "closed_at": 1797450104,
+   "company": "Hi-Tech Solution",
+   "hours_open": 96.7,
+   "title": "telecommunications service tester",
+   "uid": "jobbank:telecommunications analyst:50915517"
+  },
+  {
+   "closed_at": 1797450104,
+   "company": "flexport",
+   "hours_open": 633.2,
+   "title": "Security Engineer, Product Security",
+   "uid": "greenhouse:flexport:8375181"
+  },
+  {
+   "closed_at": 1797450104,
+   "company": "andurilindustries",
+   "hours_open": 1345.6,
+   "title": "2027 Product Sourcing Engineer Intern",
+   "uid": "greenhouse:andurilindustries:5271285007"
+  },
+  {
+   "closed_at": 1797450104,
+   "company": "andurilindustries",
+   "hours_open": 2208.7,
+   "title": "Winter 2027 Systems Engineer Co-op",
+   "uid": "greenhouse:andurilindustries:5236599007"
+  },
+  {
+   "closed_at": 1797450104,
+   "company": "Visfuture Inc.",
+   "hours_open": 630.8,
+   "title": "cybersecurity analyst",
+   "uid": "jobbank:cybersecurity analyst:50690551"
+  },
+  {
+   "closed_at": 1797450104,
+   "company": "SCLB",
+   "hours_open": 1517.0,
+   "title": "installation and repair technician - telecommunications",
+   "uid": "jobbank:telecommunications analyst:50494678"
+  },
+  {
+   "closed_at": 1797450104,
+   "company": "Apex Fibre Limited",
+   "hours_open": 1683.3,
+   "title": "telecommunications equipment technician",
+   "uid": "jobbank:telecommunications analyst:50327086"
+  },
+  {
+   "closed_at": 1797450104,
+   "company": "Hewlett Packard Enterprise",
+   "hours_open": 2033.9,
+   "title": "Platform System/Hardware Engineer - Customer Solutions Engineering",
+   "uid": "simplify:listings:65c39cac-49f5-4b67-b714-c4885e03f9c0"
+  },
+  {
+   "closed_at": 1797450104,
+   "company": "Trinzic",
+   "hours_open": 2.4,
+   "title": "Junior Software Engineer",
+   "uid": "simplify:listings:99a4076d-d4cd-4316-a1ef-5412089d7efd"
+  },
+  {
+   "closed_at": 1797450104,
+   "company": "RTX",
+   "hours_open": 2535.4,
+   "title": "FPGA Engineer 1",
+   "uid": "simplify:listings:f6f48127-bff1-47be-aab1-c96716c9b7b2"
   }
  ],
- "count": 803,
- "updated_at": 1797445654
+ "count": 812,
+ "updated_at": 1797450105
 }
