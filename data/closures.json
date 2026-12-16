@@ -2,104 +2,6 @@
  "closed": [
   {
    "closed_at": 1797284647,
-   "company": "agile-defense",
-   "hours_open": 576.7,
-   "title": "Web Developer - Intermediate (Maven)",
-   "uid": "lever:agile-defense:959c51fa-4c5f-486d-8765-c28257b43b76"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "fantom-corporation",
-   "hours_open": 576.4,
-   "title": "Software Engineer Level 1",
-   "uid": "lever:fantom-corporation:1df86438-4f02-4a8f-97af-7668fc0c8eba"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "fantom-corporation",
-   "hours_open": 576.4,
-   "title": "RF Software Engineer Level 1",
-   "uid": "lever:fantom-corporation:bf7034cb-2767-4e3c-8ad4-b282ac124267"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "fantom-corporation",
-   "hours_open": 576.4,
-   "title": "DevOps Engineer Level 1",
-   "uid": "lever:fantom-corporation:48444f3f-178e-44ec-be76-dc156a30d595"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "fantom-corporation",
-   "hours_open": 576.4,
-   "title": "Mid-Level Systems Engineer",
-   "uid": "lever:fantom-corporation:6550d498-36f6-4770-af08-cf6353195e30"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "voyagertechnologiesinc",
-   "hours_open": 576.7,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:voyagertechnologiesinc:4506412009"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "zone5technologies",
-   "hours_open": 576.7,
-   "title": "Developmental Test Engineer",
-   "uid": "greenhouse:zone5technologies:5481034008"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "erg",
-   "hours_open": 576.4,
-   "title": "Mechanical Design Engineer",
-   "uid": "lever:erg:c4926319-7af4-4990-9e7d-c0767fb3de02"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "hatchit",
-   "hours_open": 576.4,
-   "title": "Junior Test Engineer (DEA)",
-   "uid": "lever:hatchit:c7526aee-ba04-4e5a-9cce-b79e294feb97"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "twosixtechnologies",
-   "hours_open": 984.1,
-   "title": "Information Systems Security Officer",
-   "uid": "greenhouse:twosixtechnologies:6240523004"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "twosixtechnologies",
-   "hours_open": 984.1,
-   "title": "Digital Signal Processing Engineer",
-   "uid": "greenhouse:twosixtechnologies:6241515004"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "twosixtechnologies",
-   "hours_open": 984.1,
-   "title": "Security Operations Intern",
-   "uid": "greenhouse:twosixtechnologies:6142957004"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "voyagertechnologiesinc",
-   "hours_open": 1077.9,
-   "title": "Propulsion Test Engineer",
-   "uid": "greenhouse:voyagertechnologiesinc:4452421009"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "voyagertechnologiesinc",
-   "hours_open": 1101.6,
-   "title": "Electrical Hardware Engineer I",
-   "uid": "greenhouse:voyagertechnologiesinc:4455215009"
-  },
-  {
-   "closed_at": 1797284647,
    "company": "twosixtechnologies",
    "hours_open": 1101.6,
    "title": "Systems Software Engineering Intern",
@@ -5599,8 +5501,106 @@
    "hours_open": 2309.4,
    "title": "Software Integration Engineer - Defense ",
    "uid": "ashby:applied:ecb90d7e-9609-4148-a23b-687bdd9fc6bd"
+  },
+  {
+   "closed_at": 1797463693,
+   "company": "commure",
+   "hours_open": 2302.8,
+   "title": "Sales Engineer, Enterprise",
+   "uid": "ashby:commure:a48d6f50-093f-4008-abb3-3fe3626381d1"
+  },
+  {
+   "closed_at": 1797463693,
+   "company": "base-power",
+   "hours_open": 605.8,
+   "title": "Test Engineer, Abuse Engineering",
+   "uid": "ashby:base-power:6d34e4ff-fd0d-46da-b01a-62be7f1e33e0"
+  },
+  {
+   "closed_at": 1797463693,
+   "company": "base-power",
+   "hours_open": 1307.2,
+   "title": "Battery Safety & Abuse Test Engineer",
+   "uid": "ashby:base-power:a2915462-a9de-49c7-9062-826f3405210f"
+  },
+  {
+   "closed_at": 1797463693,
+   "company": "etched",
+   "hours_open": 287.6,
+   "title": "Manufacturing Test Engineer (Taiwan)",
+   "uid": "ashby:etched:e593a2f6-8f0b-4328-9fd9-b0ff85cf0827"
+  },
+  {
+   "closed_at": 1797463693,
+   "company": "Mercor",
+   "hours_open": 49.7,
+   "title": "server administrator",
+   "uid": "jobbank:infrastructure analyst:50918013"
+  },
+  {
+   "closed_at": 1797463693,
+   "company": "Lakeland Roman Catholic Separate School Division",
+   "hours_open": 173.3,
+   "title": "computer systems analyst",
+   "uid": "jobbank:systems analyst:50891221"
+  },
+  {
+   "closed_at": 1797463693,
+   "company": "DHI Group",
+   "hours_open": 210.9,
+   "title": "Associate Software Engineer",
+   "uid": "simplify:listings:c04ecdf1-d5a2-4f0b-93ef-10b07851120b"
+  },
+  {
+   "closed_at": 1797463693,
+   "company": "Gruve",
+   "hours_open": 189.7,
+   "title": "Junior Full Stack Developer",
+   "uid": "simplify:listings:a882788f-e959-49ab-960a-bcc496421c91"
+  },
+  {
+   "closed_at": 1797463693,
+   "company": "commure",
+   "hours_open": 2020.5,
+   "title": "Software Engineer, Scribe AI",
+   "uid": "ashby:commure:259988fe-0389-461f-823c-36d81840d465"
+  },
+  {
+   "closed_at": 1797463693,
+   "company": "elveo",
+   "hours_open": 1176.7,
+   "title": "Software Engineer",
+   "uid": "ashby:elveo:787ea297-ce48-4d8b-a08d-2df87d524645"
+  },
+  {
+   "closed_at": 1797463693,
+   "company": "confido",
+   "hours_open": 2502.5,
+   "title": "Design Engineer",
+   "uid": "ashby:confido:3155bda4-fdb2-487f-a0ec-719cd876a726"
+  },
+  {
+   "closed_at": 1797463693,
+   "company": "Workada",
+   "hours_open": 94.7,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50914943"
+  },
+  {
+   "closed_at": 1797463693,
+   "company": "True Anomaly",
+   "hours_open": 576.3,
+   "title": "Software Engineer 1 New Grad - Full Stack",
+   "uid": "simplify:listings:915034b3-03ad-47dc-981c-25532141221f"
+  },
+  {
+   "closed_at": 1797463693,
+   "company": "elveo",
+   "hours_open": 287.6,
+   "title": "AWS Engineer | DevOps & Cloud Infrastructure",
+   "uid": "ashby:elveo:76004804-0652-458b-abc0-8f05ecc7287f"
   }
  ],
- "count": 823,
- "updated_at": 1797460942
+ "count": 814,
+ "updated_at": 1797463696
 }
