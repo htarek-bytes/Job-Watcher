@@ -2,97 +2,6 @@
  "closed": [
   {
    "closed_at": 1797284647,
-   "company": "hatchit",
-   "hours_open": 1755.4,
-   "title": "Software Engineer (DEA) - Java Developer & Pega Integration",
-   "uid": "lever:hatchit:ee6a4cce-da57-40aa-9879-43a8a27d7cd8"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "systemstechnologyresearch",
-   "hours_open": 1777.8,
-   "title": "Network Engineer",
-   "uid": "greenhouse:systemstechnologyresearch:4716695006"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "agile-defense",
-   "hours_open": 1827.4,
-   "title": "Java Engineer - Secret Clearance Required",
-   "uid": "lever:agile-defense:fd51b24e-dcbd-45e5-a6fc-ecde758dfee7"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "twosixtechnologies",
-   "hours_open": 1827.4,
-   "title": "Hardware Reverse Engineer",
-   "uid": "greenhouse:twosixtechnologies:6208410004"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "voyagertechnologiesinc",
-   "hours_open": 1847.8,
-   "title": "2027 Software Engineering Intern ",
-   "uid": "greenhouse:voyagertechnologiesinc:4423330009"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "agile-defense",
-   "hours_open": 2090.0,
-   "title": "AI/ML Data Engineer",
-   "uid": "lever:agile-defense:9328b001-f353-4b63-8384-8a5f5e36aa57"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "cx2",
-   "hours_open": 2088.7,
-   "title": "Signal Processing Engineer",
-   "uid": "lever:cx2:54e50140-ec8b-4e1d-913d-f3e7d4745a0b"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "systemstechnologyresearch",
-   "hours_open": 2143.3,
-   "title": "Classified Systems Administrator",
-   "uid": "greenhouse:systemstechnologyresearch:4713796006"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "voyagertechnologiesinc",
-   "hours_open": 2162.7,
-   "title": "Systems Engineer - Aerospace",
-   "uid": "greenhouse:voyagertechnologiesinc:4405625009"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "agile-defense",
-   "hours_open": 2303.9,
-   "title": "Data Engineer (Various Locations)",
-   "uid": "lever:agile-defense:25dca4b0-57d5-4bb5-bc5e-bafd8ab3d7d7"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "twosixtechnologies",
-   "hours_open": 2440.8,
-   "title": "Systems Engineer",
-   "uid": "greenhouse:twosixtechnologies:6179594004"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "andurilindustries",
-   "hours_open": 2451.1,
-   "title": "Algorithm Developer, Tracking Systems",
-   "uid": "greenhouse:andurilindustries:5226940007"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "agile-defense",
-   "hours_open": 2452.8,
-   "title": "Data Engineer",
-   "uid": "lever:agile-defense:ce477d8b-7fd1-4790-bada-4365aaad91bf"
-  },
-  {
-   "closed_at": 1797284647,
    "company": "spacex",
    "hours_open": 2452.8,
    "title": "Automation & Controls Engineer, Launch Pad (Starship)",
@@ -5599,8 +5508,99 @@
    "hours_open": 2150.5,
    "title": "Software Engineer ",
    "uid": "ashby:meow:0db09b6a-9ee7-4787-997c-5aace86322d1"
+  },
+  {
+   "closed_at": 1797469659,
+   "company": "voleon",
+   "hours_open": 2504.2,
+   "title": "Software Engineer, Data Infrastructure",
+   "uid": "ashby:voleon:7349c67c-ddff-48a3-8731-07c158ae331d"
+  },
+  {
+   "closed_at": 1797469659,
+   "company": "shield",
+   "hours_open": 532.0,
+   "title": "2027 Summer Intern - Software Engineering - 5815",
+   "uid": "ashby:shield:f96617c2-a120-4b3b-844d-790fcda42503"
+  },
+  {
+   "closed_at": 1797469659,
+   "company": "triumph-arcade",
+   "hours_open": 490.7,
+   "title": "Infrastructure Engineer",
+   "uid": "ashby:triumph-arcade:1f08553b-3e9b-4c31-afa0-960edf7e5d4c"
+  },
+  {
+   "closed_at": 1797469659,
+   "company": "Wallrus Creative Technologies",
+   "hours_open": 17.6,
+   "title": "computer game developer",
+   "uid": "jobbank:junior programmer:50925217"
+  },
+  {
+   "closed_at": 1797469659,
+   "company": "Amazon",
+   "hours_open": 51.4,
+   "title": "Software Development Engineer, Ads AI Core Infra",
+   "uid": "amazon:amazon:10627529"
+  },
+  {
+   "closed_at": 1797469659,
+   "company": "Amazon",
+   "hours_open": 144.5,
+   "title": "Software Development Engineer, L7 DDoS (Shield Advanced)",
+   "uid": "amazon:amazon:10622545"
+  },
+  {
+   "closed_at": 1797469659,
+   "company": "watershed",
+   "hours_open": 1481.7,
+   "title": "Software engineer, cloud infrastructure",
+   "uid": "ashby:watershed:9dd3ca17-baff-4e36-be75-f13a2a919cbc"
+  },
+  {
+   "closed_at": 1797469659,
+   "company": "shield",
+   "hours_open": 635.8,
+   "title": "Associate Systems Administrator (R5874)",
+   "uid": "ashby:shield:7436698f-9713-4c5d-8ed0-2d7e7ea91325"
+  },
+  {
+   "closed_at": 1797469659,
+   "company": "shield",
+   "hours_open": 635.8,
+   "title": "Associate Systems Administrator (R5698)",
+   "uid": "ashby:shield:90421355-cf6f-4bb4-b1e0-c644842d2d07"
+  },
+  {
+   "closed_at": 1797469659,
+   "company": "saronic",
+   "hours_open": 2355.7,
+   "title": "Forward Deployed Engineer Intern (Summer 2027)",
+   "uid": "ashby:saronic:cffe4bc2-5f34-45bf-904d-e9a6c8a8e5ce"
+  },
+  {
+   "closed_at": 1797469659,
+   "company": "trm-labs",
+   "hours_open": 2521.1,
+   "title": "University Grad – Product Engineer (2026-2027) - Los Angeles or San Francisco",
+   "uid": "ashby:trm-labs:0b8546c0-39ba-44db-aba5-3425bcb2e68d"
+  },
+  {
+   "closed_at": 1797469659,
+   "company": "Workada",
+   "hours_open": 66.8,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50908388"
+  },
+  {
+   "closed_at": 1797469659,
+   "company": "shield",
+   "hours_open": 635.8,
+   "title": "Engineer I, Electrical Integration & Test - New Grad (R5136)",
+   "uid": "ashby:shield:278bdf33-85f0-49ab-a448-567e7e362ca2"
   }
  ],
- "count": 811,
- "updated_at": 1797467601
+ "count": 813,
+ "updated_at": 1797469660
 }
