@@ -1,41 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797323706,
-   "company": "CarePartners",
-   "hours_open": 6.2,
-   "title": "network administrator",
-   "uid": "jobbank:network administrator:50927480"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "hearst",
-   "hours_open": 1113.0,
-   "title": "ServiceNow System Administrator",
-   "uid": "greenhouse:hearst:4466291009"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Accora",
-   "hours_open": 1644.0,
-   "title": "Technology & AI Engineer",
-   "uid": "workable:accora:EE400FA804"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "EQL Tech",
-   "hours_open": 586.3,
-   "title": "Founding AI Engineer (Computer Vision)",
-   "uid": "workable:eqltech:82B0C510DF"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "EQL Tech",
-   "hours_open": 586.3,
-   "title": "Founding Full Stack Engineer (FinTech & EdTech)",
-   "uid": "workable:eqltech:E001CE3E7F"
-  },
-  {
    "closed_at": 1797339301,
    "company": "Fuku",
    "hours_open": 1111.3,
@@ -5599,8 +5564,43 @@
    "hours_open": 2516.8,
    "title": "AI/ML Engineer",
    "uid": "workable:avalore:236521B2C0"
+  },
+  {
+   "closed_at": 1797517641,
+   "company": "INFOYA",
+   "hours_open": 11.6,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:50935564"
+  },
+  {
+   "closed_at": 1797517641,
+   "company": "pathward",
+   "hours_open": 141.3,
+   "title": "Tax Customer Communications Specialist",
+   "uid": "greenhouse:pathward:6279851004"
+  },
+  {
+   "closed_at": 1797517641,
+   "company": "Workada",
+   "hours_open": 109.7,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50914943"
+  },
+  {
+   "closed_at": 1797517641,
+   "company": "addepar1",
+   "hours_open": 0.7,
+   "title": "Software Engineer (EDI)",
+   "uid": "greenhouse:addepar1:8985740002"
+  },
+  {
+   "closed_at": 1797517641,
+   "company": "Eagle Seven",
+   "hours_open": 2517.5,
+   "title": "Technology Operations Engineer",
+   "uid": "workable:eagle-seven:6C47ECD3D5"
   }
  ],
- "count": 828,
- "updated_at": 1797515121
+ "count": 805,
+ "updated_at": 1797517642
 }
