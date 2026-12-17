@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1797284647,
-   "company": "trueanomalyinc",
-   "hours_open": 2465.4,
-   "title": "Flight Software Engineer I (Temp-to-hire)",
-   "uid": "greenhouse:trueanomalyinc:5221572007"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "erg",
-   "hours_open": 1983.7,
-   "title": "Civil Design Engineer",
-   "uid": "lever:erg:3a0eecd3-420c-4312-a55b-3c905d4c27ac"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "hatchit",
-   "hours_open": 2452.8,
-   "title": "Full Stack Developer",
-   "uid": "lever:hatchit:01dc3371-523c-451b-b4e7-14f5b5d7ef9b"
-  },
-  {
-   "closed_at": 1797284647,
    "company": "hatchit",
    "hours_open": 2332.6,
    "title": "Database Administrator",
@@ -5599,8 +5578,29 @@
    "hours_open": 2.5,
    "title": "Software Engineer 1",
    "uid": "simplify:listings:2047add8-0850-4f6e-bb86-db34ceba6343"
+  },
+  {
+   "closed_at": 1797477940,
+   "company": "INFOYA",
+   "hours_open": 0.5,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:50935564"
+  },
+  {
+   "closed_at": 1797477940,
+   "company": "Mercor",
+   "hours_open": 53.7,
+   "title": "server administrator",
+   "uid": "jobbank:infrastructure analyst:50918013"
+  },
+  {
+   "closed_at": 1797477940,
+   "company": "Nike",
+   "hours_open": 290.1,
+   "title": "Software Engineer 1 - CP&I",
+   "uid": "simplify:listings:f29ad5c1-7ba3-4ef5-8641-9a8f9376305a"
   }
  ],
- "count": 804,
- "updated_at": 1797475989
+ "count": 803,
+ "updated_at": 1797477941
 }
