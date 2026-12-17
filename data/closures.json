@@ -2,62 +2,6 @@
  "closed": [
   {
    "closed_at": 1797339301,
-   "company": "City and County of San Francisco",
-   "hours_open": 76.2,
-   "title": "Junior Engineer (Mechanical) [5201] - Citywide (Eligible List ID # C00499)",
-   "uid": "smartrecruiters:CityAndCountyOfSanFrancisco1:3743990017357336"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "City and County of San Francisco",
-   "hours_open": 76.2,
-   "title": "Junior Engineer (Transportation) [5201] - Citywide (Eligible List ID # C00500)",
-   "uid": "smartrecruiters:CityAndCountyOfSanFrancisco1:3743990017357296"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Diversified Services Network, Inc.",
-   "hours_open": 74.5,
-   "title": "(1122125) Product Design Engineer- Fuel Injection Systems",
-   "uid": "workable:dsn:467D48FAFF"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Fuku",
-   "hours_open": 74.5,
-   "title": "Cloud Infrastructure Engineer | AWS / Azure / Alibaba Cloud",
-   "uid": "workable:fuku:677411AC85"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Sia",
-   "hours_open": 76.1,
-   "title": "Junior Engineer",
-   "uid": "smartrecruiters:Sia:744000166675795"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "LinkedIn",
-   "hours_open": 151.5,
-   "title": "Information Security Engineering Intern (Detection & Response), Summer 2027",
-   "uid": "smartrecruiters:LinkedIn3:744000166069249"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "AlphaX",
-   "hours_open": 150.2,
-   "title": "Electrical Project Engineer",
-   "uid": "workable:alphax:F73815B802"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "AlphaX",
-   "hours_open": 150.2,
-   "title": "Project Engineer",
-   "uid": "workable:alphax:121FB47E65"
-  },
-  {
-   "closed_at": 1797339301,
    "company": "Diversified Services Network, Inc.",
    "hours_open": 143.1,
    "title": "(1122834) Electrical Systems Engineer - Defense Powertrain",
@@ -5599,8 +5543,64 @@
    "hours_open": 1487.7,
    "title": "Cleared DevOps Engineer",
    "uid": "greenhouse:accenturefederalservices:4722644006"
+  },
+  {
+   "closed_at": 1797532627,
+   "company": "Amazon",
+   "hours_open": 44.7,
+   "title": "Software Development Engineer, AI/ML",
+   "uid": "amazon:amazon:10630095"
+  },
+  {
+   "closed_at": 1797532627,
+   "company": "Amazon",
+   "hours_open": 44.7,
+   "title": "Software Developer - Live Events, Live Events Engineering Team",
+   "uid": "amazon:amazon:10623379"
+  },
+  {
+   "closed_at": 1797532627,
+   "company": "kairospower",
+   "hours_open": 1393.7,
+   "title": "PITA Pre-Commissioning Engineer",
+   "uid": "greenhouse:kairospower:6183184004"
+  },
+  {
+   "closed_at": 1797532627,
+   "company": "reddit",
+   "hours_open": 1511.7,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
+  },
+  {
+   "closed_at": 1797532627,
+   "company": "CACI",
+   "hours_open": 306.8,
+   "title": "Early Career NASA Spacecraft Flight Software Development Engineer",
+   "uid": "simplify:listings:8c1e487e-6864-42e4-bc7e-31354ddd43a4"
+  },
+  {
+   "closed_at": 1797532627,
+   "company": "General Dynamics",
+   "hours_open": 1323.4,
+   "title": "Junior System Integration Engineer - Qualification & Verification Engineer",
+   "uid": "simplify:listings:6f78f746-4ca2-4c3b-8060-d129ffc182b2"
+  },
+  {
+   "closed_at": 1797532627,
+   "company": "Amazon",
+   "hours_open": 323.5,
+   "title": "Software Development Engineer, Amazon Leo Network Services",
+   "uid": "amazon:amazon:10620655"
+  },
+  {
+   "closed_at": 1797532627,
+   "company": "Amazon",
+   "hours_open": 212.5,
+   "title": "Wireless Embedded Software Developer, RTI, Amazon Leo",
+   "uid": "amazon:amazon:10623854"
   }
  ],
- "count": 806,
- "updated_at": 1797525603
+ "count": 808,
+ "updated_at": 1797532628
 }
