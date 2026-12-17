@@ -2,132 +2,6 @@
  "closed": [
   {
    "closed_at": 1797284647,
-   "company": "hatchit",
-   "hours_open": 2332.6,
-   "title": "Database Administrator",
-   "uid": "lever:hatchit:4b862623-951c-44ae-ad93-7fe5f17efca0"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "hatchit",
-   "hours_open": 2452.8,
-   "title": "Data Engineer",
-   "uid": "lever:hatchit:6ba35e9d-29bb-4625-afd1-e229e5abf022"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "hatchit",
-   "hours_open": 2332.6,
-   "title": "SOC Analyst",
-   "uid": "lever:hatchit:9c8b397e-d943-4c75-98c7-02733931fb62"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "spacex",
-   "hours_open": 2452.8,
-   "title": "Automation & Controls Engineer, Infrastructure & Utility (Starship)",
-   "uid": "greenhouse:spacex:8727906002"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "spacex",
-   "hours_open": 2449.8,
-   "title": "Security Software Engineer (Starlink)",
-   "uid": "greenhouse:spacex:8719860002"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "spacex",
-   "hours_open": 2452.8,
-   "title": "BAW Filter Design Engineer (Starlink/Akoustis)",
-   "uid": "greenhouse:spacex:8662103002"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "twosixtechnologies",
-   "hours_open": 2440.8,
-   "title": "Software Engineer",
-   "uid": "greenhouse:twosixtechnologies:6127635004"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "field-ai",
-   "hours_open": 576.4,
-   "title": "Supply Chain Engineer",
-   "uid": "lever:field-ai:b79366eb-a2b8-4771-8f6d-5ee9d074756a"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "twosixtechnologies",
-   "hours_open": 2440.8,
-   "title": "Automation Engineer",
-   "uid": "greenhouse:twosixtechnologies:6112870004"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "agile-defense",
-   "hours_open": 2469.8,
-   "title": "Software Developer I",
-   "uid": "lever:agile-defense:4d5254dd-8366-4983-9156-a7f989fea964"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "agile-defense",
-   "hours_open": 1827.4,
-   "title": "Software Engineer - Secret Clearance Required",
-   "uid": "lever:agile-defense:3bb95132-8699-4807-97ec-10fa83b57dad"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "spacex",
-   "hours_open": 2452.8,
-   "title": "Manufacturing Integration Engineer (Starship)",
-   "uid": "greenhouse:spacex:8584156002"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "spacex",
-   "hours_open": 2452.8,
-   "title": "Integration Engineer (Super Heavy Booster)",
-   "uid": "greenhouse:spacex:8567325002"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "twosixtechnologies",
-   "hours_open": 2440.8,
-   "title": "UI Developer ",
-   "uid": "greenhouse:twosixtechnologies:6004536004"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "twosixtechnologies",
-   "hours_open": 2440.8,
-   "title": "Automation Test Engineer",
-   "uid": "greenhouse:twosixtechnologies:6001120004"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "spacex",
-   "hours_open": 2452.8,
-   "title": "Welding Build Engineer (Starship)",
-   "uid": "greenhouse:spacex:8563892002"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "trueanomalyinc",
-   "hours_open": 2452.8,
-   "title": "Software Integration Engineer",
-   "uid": "greenhouse:trueanomalyinc:5144935007"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "twosixtechnologies",
-   "hours_open": 2440.8,
-   "title": "DevOps Engineer",
-   "uid": "greenhouse:twosixtechnologies:5775367004"
-  },
-  {
-   "closed_at": 1797284647,
    "company": "twosixtechnologies",
    "hours_open": 2440.8,
    "title": "Cloud DevOps Engineer  ",
@@ -5599,8 +5473,134 @@
    "hours_open": 290.1,
    "title": "Software Engineer 1 - CP&I",
    "uid": "simplify:listings:f29ad5c1-7ba3-4ef5-8641-9a8f9376305a"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "McCain Foods",
+   "hours_open": 180.2,
+   "title": "software developer",
+   "uid": "jobbank:developpeur junior:50890422"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "Lakeland Roman Catholic Separate School Division",
+   "hours_open": 180.2,
+   "title": "computer systems analyst",
+   "uid": "jobbank:systems analyst:50891221"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "relativity",
+   "hours_open": 1398.6,
+   "title": "Software Development Engineer in Test I",
+   "uid": "greenhouse:relativity:8892460002"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "redwoodmaterials",
+   "hours_open": 1526.8,
+   "title": "Power Electronics Engineer, Energy Storage",
+   "uid": "greenhouse:redwoodmaterials:5737886004"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "Rolls-Royce",
+   "hours_open": 2241.7,
+   "title": "Junior Machine Learning Engineer",
+   "uid": "simplify:listings:16d72e19-4fbb-4539-842e-ab1c221c3562"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "spacex",
+   "hours_open": 133.1,
+   "title": " Electromagnetic Effects Test Engineer (Space Environments)",
+   "uid": "greenhouse:spacex:8967789002"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "rocketlab",
+   "hours_open": 349.9,
+   "title": "HITL Engineer I",
+   "uid": "greenhouse:rocketlab:8219680003"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "spacex",
+   "hours_open": 1436.7,
+   "title": "Application Software Engineer, Flight Software",
+   "uid": "greenhouse:spacex:8899128002"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "spacex",
+   "hours_open": 1477.3,
+   "title": "Wifi & RF Compliance Test Engineer (Starlink)",
+   "uid": "greenhouse:spacex:8892607002"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "spacex",
+   "hours_open": 1161.1,
+   "title": "IT Network Administrator",
+   "uid": "greenhouse:spacex:8924408002"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "spacex",
+   "hours_open": 2509.3,
+   "title": "Full Stack Engineer, Flight Software",
+   "uid": "greenhouse:spacex:8769729002"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "spacex",
+   "hours_open": 2509.3,
+   "title": "Security Software Engineer (Starlink)",
+   "uid": "greenhouse:spacex:8719865002"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "spacex",
+   "hours_open": 2509.3,
+   "title": "Antenna Engineer, Satellites (Starlink)",
+   "uid": "greenhouse:spacex:8692241002"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "spacex",
+   "hours_open": 2509.3,
+   "title": "Software Engineer, Starlink UX (Starlink) ",
+   "uid": "greenhouse:spacex:8637755002"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "spacex",
+   "hours_open": 2509.3,
+   "title": "Software Engineer, Design Engineering (Starlink) ",
+   "uid": "greenhouse:spacex:8637713002"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "spacex",
+   "hours_open": 2509.3,
+   "title": "Software Engineer, Mobile Apps (Starlink) ",
+   "uid": "greenhouse:spacex:8637756002"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "spacex",
+   "hours_open": 2509.3,
+   "title": "Software Engineer, Applied AI (Starlink) ",
+   "uid": "greenhouse:spacex:8637712002"
+  },
+  {
+   "closed_at": 1797488269,
+   "company": "spacex",
+   "hours_open": 2509.3,
+   "title": "Hardware Test Engineer (Starlink)",
+   "uid": "greenhouse:spacex:8565090002"
   }
  ],
- "count": 803,
- "updated_at": 1797477941
+ "count": 818,
+ "updated_at": 1797488269
 }
