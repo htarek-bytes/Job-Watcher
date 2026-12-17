@@ -2,34 +2,6 @@
  "closed": [
   {
    "closed_at": 1797284647,
-   "company": "spacex",
-   "hours_open": 2452.8,
-   "title": "Automation & Controls Engineer, Launch Pad (Starship)",
-   "uid": "greenhouse:spacex:8761271002"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "voyagertechnologiesinc",
-   "hours_open": 2452.8,
-   "title": "Project Engineer - Construction",
-   "uid": "greenhouse:voyagertechnologiesinc:4379769009"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "fantom-corporation",
-   "hours_open": 576.4,
-   "title": "Jr Linux Engineer",
-   "uid": "lever:fantom-corporation:4f9649b5-95da-4078-bf60-dd3aaa6aed21"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "trueanomalyinc",
-   "hours_open": 2465.4,
-   "title": "Software Engineer I, Spacecraft Simulation (New Grad)",
-   "uid": "greenhouse:trueanomalyinc:5221555007"
-  },
-  {
-   "closed_at": 1797284647,
    "company": "trueanomalyinc",
    "hours_open": 2465.4,
    "title": "Flight Software Engineer I (Temp-to-hire)",
@@ -5599,8 +5571,36 @@
    "hours_open": 635.8,
    "title": "Engineer I, Electrical Integration & Test - New Grad (R5136)",
    "uid": "ashby:shield:278bdf33-85f0-49ab-a448-567e7e362ca2"
+  },
+  {
+   "closed_at": 1797475989,
+   "company": "baba",
+   "hours_open": 210.4,
+   "title": "Infrastructure Engineer",
+   "uid": "ashby:baba:dc9eed90-9184-49d6-a38d-359c808890ab"
+  },
+  {
+   "closed_at": 1797475989,
+   "company": "backbone",
+   "hours_open": 2503.0,
+   "title": "Founding Engineer, Forward Deployed",
+   "uid": "ashby:backbone:6900ff42-1dde-4fa5-9695-a7ecad7402eb"
+  },
+  {
+   "closed_at": 1797475989,
+   "company": "backbone",
+   "hours_open": 2503.0,
+   "title": "Founding Engineer, Backend & Infra",
+   "uid": "ashby:backbone:ba8c05b9-5553-4b47-bf89-ff841ba0d163"
+  },
+  {
+   "closed_at": 1797475989,
+   "company": "RTX",
+   "hours_open": 2.5,
+   "title": "Software Engineer 1",
+   "uid": "simplify:listings:2047add8-0850-4f6e-bb86-db34ceba6343"
   }
  ],
- "count": 813,
- "updated_at": 1797469660
+ "count": 804,
+ "updated_at": 1797475989
 }
