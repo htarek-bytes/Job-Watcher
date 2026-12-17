@@ -1,202 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797301358,
-   "company": "robinhood",
-   "hours_open": 2457.4,
-   "title": "Android Engineer, Government Products",
-   "uid": "greenhouse:robinhood:6669758"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "robinhood",
-   "hours_open": 2457.4,
-   "title": "iOS Engineer, Government Products",
-   "uid": "greenhouse:robinhood:6674980"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "Workada",
-   "hours_open": 65.6,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50904762"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "Garmin",
-   "hours_open": 1480.6,
-   "title": "EMC Engineer 1",
-   "uid": "simplify:listings:d43487d1-4809-495d-a719-9d722f620595"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "Wolverine Trading",
-   "hours_open": 2089.1,
-   "title": "Entry Level C++ Software Engineer",
-   "uid": "simplify:listings:83d0a294-51a6-4b84-867f-e039c06781af"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "General Dynamics Mission Systems",
-   "hours_open": 97.8,
-   "title": "Software Engineer Entry Level for Crypto and Cross Domain Solutions",
-   "uid": "simplify:listings:f8a25eaa-6202-4ae9-a3ca-a421e14a28f9"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "RTX",
-   "hours_open": 335.5,
-   "title": "Digital Electronics Engineer 1",
-   "uid": "simplify:listings:91b0c870-2252-465d-a7eb-3b7f97ede07d"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "General Dynamics Mission Systems",
-   "hours_open": 250.5,
-   "title": "Entry-Level Electrical Hardware Engineer - FPGA - Networking & Cybersecurity",
-   "uid": "simplify:listings:d9d1b0d7-c811-4daf-a2e6-4e2dde75657c"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "accenturefederalservices",
-   "hours_open": 591.9,
-   "title": "Full Stack Software Engineer ",
-   "uid": "greenhouse:accenturefederalservices:4730659006"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "accenturefederalservices",
-   "hours_open": 1997.1,
-   "title": "Data Engineer",
-   "uid": "greenhouse:accenturefederalservices:4715640006"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "Amazon",
-   "hours_open": 280.4,
-   "title": "Software Development Engineer, Network Operations",
-   "uid": "amazon:amazon:10619653"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "Careers in Ag - Agricultural Manufacturers of Canada",
-   "hours_open": 32.9,
-   "title": "software developer",
-   "uid": "jobbank:developpeur junior:50919221"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "Mercor",
-   "hours_open": 10.8,
-   "title": "server administrator",
-   "uid": "jobbank:infrastructure analyst:50918013"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "Astra North Infoteck Inc.",
-   "hours_open": 165.8,
-   "title": "software developer",
-   "uid": "jobbank:entry level software developer:50881376"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "ESTI",
-   "hours_open": 346.9,
-   "title": "cloud infrastructure engineer",
-   "uid": "jobbank:infrastructure analyst:50839303"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "Zaber Technologies",
-   "hours_open": 32.9,
-   "title": "software developer",
-   "uid": "jobbank:entry level software developer:50880682"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "Fed IT",
-   "hours_open": 598.1,
-   "title": "network administrator",
-   "uid": "jobbank:network administrator:50742748"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "octasic-inc",
-   "hours_open": 1155.8,
-   "title": "System Engineer – Systems Integration ",
-   "uid": "rippling:octasic-inc:469f101b-09a2-4a55-aced-4bade0452d4f"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "flexai",
-   "hours_open": 371.6,
-   "title": "Software Engineer, New Grad",
-   "uid": "rippling:flexai:93ada67c-8527-427c-b2f6-4a5557b00674"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "lyte",
-   "hours_open": 2127.5,
-   "title": "Intern - Software Engineering",
-   "uid": "rippling:lyte:13e9e743-b6bd-4e76-a4ce-27d4dc61c73e"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "momentumcareers",
-   "hours_open": 1719.2,
-   "title": "ME00551-Software Engineer 1",
-   "uid": "rippling:momentumcareers:1f5989db-dba0-4106-94c5-47d60f84383e"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "momentumcareers",
-   "hours_open": 1719.2,
-   "title": "ME00621-Software Engineer 1",
-   "uid": "rippling:momentumcareers:e1151761-ee74-4f66-bbc4-b676f7f7db71"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "momentumcareers",
-   "hours_open": 1719.2,
-   "title": "ME00622-Software Engineer 1",
-   "uid": "rippling:momentumcareers:b620fe82-8833-4b50-bd14-43a298f85619"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "momentumcareers",
-   "hours_open": 1719.2,
-   "title": "ME00682-Software Engineer 1",
-   "uid": "rippling:momentumcareers:bca6bef8-620f-4d9f-bca8-a4503f8d5658"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "nerdio-careers",
-   "hours_open": 147.4,
-   "title": "Enterprise Sales Engineer - East",
-   "uid": "rippling:nerdio-careers:91f70e73-f5d7-4cd2-859c-42415ffd2869"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "nerdio-careers",
-   "hours_open": 147.4,
-   "title": "Enterprise Sales Engineer - West",
-   "uid": "rippling:nerdio-careers:7cd7bd75-dfeb-445e-8cab-485bd3b0fba5"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "worldscape-technology",
-   "hours_open": 1261.1,
-   "title": "Game Engine Engineer, Platform",
-   "uid": "lever:worldscape-technology:599859f7-02f1-45f8-ae01-ff9a412d5743"
-  },
-  {
-   "closed_at": 1797323706,
-   "company": "Centre de communication de santé des capitales",
-   "hours_open": 598.1,
-   "title": "database administrator (DBA)",
-   "uid": "jobbank:linux administrator:50694102"
-  },
-  {
    "closed_at": 1797323706,
    "company": "CarePartners",
    "hours_open": 6.2,
@@ -5599,8 +5403,204 @@
    "hours_open": 528.0,
    "title": "Junior – Intermediate Embedded Software Developer",
    "uid": "smartrecruiters:GDMSI:744000163460374"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Sopra Steria",
+   "hours_open": 45.7,
+   "title": "CSIRT L3 Relay – Coordinateur·trice Opérationnel·le Cybersécurité",
+   "uid": "smartrecruiters:SopraSteria1:744000167047019"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Sopra Steria",
+   "hours_open": 45.7,
+   "title": "Spécialiste DevOps junior (AWS / Terraform) – secteur aéronautique",
+   "uid": "smartrecruiters:SopraSteria1:744000166950466"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Wabtec",
+   "hours_open": 45.7,
+   "title": "Technical Sales Support Employee",
+   "uid": "smartrecruiters:Wabtec:3743990017415866"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "AlphaX",
+   "hours_open": 199.0,
+   "title": "Electrical Project Engineer",
+   "uid": "workable:alphax:F73815B802"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "AlphaX",
+   "hours_open": 199.0,
+   "title": "Project Engineer",
+   "uid": "workable:alphax:121FB47E65"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Western Digital",
+   "hours_open": 331.4,
+   "title": "Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer",
+   "uid": "smartrecruiters:WesternDigital:744000165094193"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Workada",
+   "hours_open": 79.4,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50908388"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "Backup and Recovery Engineer",
+   "uid": "workable:avalore:37E6715ED8"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "Cloud Engineer",
+   "uid": "workable:avalore:E1FC5D9DD1"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "Data Engineer",
+   "uid": "workable:avalore:B542E4DD72"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "Data Security Engineer",
+   "uid": "workable:avalore:118FD94555"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "Database Engineer",
+   "uid": "workable:avalore:6E16E9C618"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "DevSecOps Engineer",
+   "uid": "workable:avalore:ADC024854F"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2396.6,
+   "title": "Information Security Analyst",
+   "uid": "workable:avalore:F1AB30A8E0"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "Infrastructure Engineer",
+   "uid": "workable:avalore:74A2126170"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "Innovation Engineer",
+   "uid": "workable:avalore:EF492F2BE9"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "Integration Engineer",
+   "uid": "workable:avalore:D83F1BE6AF"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "Network Engineer",
+   "uid": "workable:avalore:64459D17CE"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "Platform Engineer",
+   "uid": "workable:avalore:774B6B7B2C"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "Software Developer/Engineer",
+   "uid": "workable:avalore:937906E572"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "Software Tester / QA Engineer",
+   "uid": "workable:avalore:C4D726AFF6"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2434.7,
+   "title": "Solution Engineer",
+   "uid": "workable:avalore:653F3189FC"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "Support Systems Developer/Engineer",
+   "uid": "workable:avalore:60903E3667"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2396.6,
+   "title": "System Administrator",
+   "uid": "workable:avalore:C4E151D7D1"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "Systems Engineer",
+   "uid": "workable:avalore:D96DEC462B"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "Training & Development Specialist",
+   "uid": "workable:avalore:0626868659"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "UI/UX Engineer/Designer",
+   "uid": "workable:avalore:326A158034"
+  },
+  {
+   "closed_at": 1797515120,
+   "company": "Avalore, LLC",
+   "hours_open": 2516.8,
+   "title": "AI/ML Engineer",
+   "uid": "workable:avalore:236521B2C0"
   }
  ],
- "count": 810,
- "updated_at": 1797514176
+ "count": 828,
+ "updated_at": 1797515121
 }
