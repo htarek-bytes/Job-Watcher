@@ -2,34 +2,6 @@
  "closed": [
   {
    "closed_at": 1797339301,
-   "company": "DataVisor",
-   "hours_open": 969.9,
-   "title": "Software Engineer Internship - Winter 2027",
-   "uid": "workable:datavisor-jobs:2FB6A93BF6"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Fuku",
-   "hours_open": 966.4,
-   "title": "Cloud Engineer AWS",
-   "uid": "workable:fuku:547C3491E2"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Flexcompute Inc.",
-   "hours_open": 994.7,
-   "title": "Rarefied Flow Solver Developer",
-   "uid": "workable:flexcompute:9DB3D67B83"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Wellmark, Inc.",
-   "hours_open": 1020.9,
-   "title": "Software Engineer Internship – AI Platform Team",
-   "uid": "smartrecruiters:WellmarkInc:744000159260670"
-  },
-  {
-   "closed_at": 1797339301,
    "company": "Bask Health",
    "hours_open": 586.8,
    "title": "Forward-Deployed Engineer",
@@ -5599,8 +5571,36 @@
    "hours_open": 1208.3,
    "title": "Data Engineer 1",
    "uid": "simplify:listings:4d284738-4d7d-4b47-b60d-aaeda221fb75"
+  },
+  {
+   "closed_at": 1797551803,
+   "company": "Amazon",
+   "hours_open": 171.6,
+   "title": "Software Dev Engineer, Universal Brand Catalog",
+   "uid": "amazon:amazon:10621557"
+  },
+  {
+   "closed_at": 1797551803,
+   "company": "applied",
+   "hours_open": 2555.0,
+   "title": "Software Engineer - New Grad (2027)",
+   "uid": "ashby:applied:a837cbd6-9fe4-4d74-a2dc-84f602c40694"
+  },
+  {
+   "closed_at": 1797551803,
+   "company": "applied",
+   "hours_open": 1918.3,
+   "title": "Full-Stack Software Engineer -  Command & Control",
+   "uid": "ashby:applied:f4c0ee25-b4d4-4f3d-b054-e9c1aeb56104"
+  },
+  {
+   "closed_at": 1797551803,
+   "company": "applied",
+   "hours_open": 1918.3,
+   "title": "Software Engineer - Real-Time Vehicle Telemetry & Visualization",
+   "uid": "ashby:applied:99e36fcf-c027-403b-a926-8b73b6b9e2a6"
   }
  ],
- "count": 806,
- "updated_at": 1797551361
+ "count": 804,
+ "updated_at": 1797551803
 }
