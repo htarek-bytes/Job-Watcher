@@ -2,48 +2,6 @@
  "closed": [
   {
    "closed_at": 1797284647,
-   "company": "cgsfederal",
-   "hours_open": 2452.8,
-   "title": "Workforce Developer (WD) – Journeyman",
-   "uid": "lever:cgsfederal:5f0ebf9d-3b1c-4302-b29a-3a26f54dcd7e"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "cgsfederal",
-   "hours_open": 2469.8,
-   "title": "Workforce Developer (WD) – Junior",
-   "uid": "lever:cgsfederal:39f4b9c0-fe8a-41cd-9646-692691ab7a42"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "cgsfederal",
-   "hours_open": 2452.8,
-   "title": "Drupal Developer",
-   "uid": "lever:cgsfederal:aae5d393-dafb-4999-b4b0-b41292456de9"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "cgsfederal",
-   "hours_open": 2452.8,
-   "title": "Power BI Developer",
-   "uid": "lever:cgsfederal:11d887cb-8447-45e7-bce5-b228a585436c"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "fantom-corporation",
-   "hours_open": 576.4,
-   "title": "Jr. Software Integration Engineer",
-   "uid": "lever:fantom-corporation:160901e0-b5d7-400e-a54f-85c035dd232c"
-  },
-  {
-   "closed_at": 1797284647,
-   "company": "trueanomalyinc",
-   "hours_open": 2452.8,
-   "title": "Perception Engineer",
-   "uid": "greenhouse:trueanomalyinc:5000654007"
-  },
-  {
-   "closed_at": 1797284647,
    "company": "trueanomalyinc",
    "hours_open": 2452.8,
    "title": "GNC Engineer, RPO",
@@ -5599,8 +5557,50 @@
    "hours_open": 2522.2,
    "title": "Software Engineer I, Full Stack (New Grad)",
    "uid": "greenhouse:trueanomalyinc:5092069007"
+  },
+  {
+   "closed_at": 1797491661,
+   "company": "Mercor",
+   "hours_open": 57.5,
+   "title": "server administrator",
+   "uid": "jobbank:infrastructure analyst:50918013"
+  },
+  {
+   "closed_at": 1797491661,
+   "company": "Tsuut'ina Nation",
+   "hours_open": 312.2,
+   "title": "cloud administrator",
+   "uid": "jobbank:cloud administrator:50861000"
+  },
+  {
+   "closed_at": 1797491661,
+   "company": "rainfocus",
+   "hours_open": 1204.9,
+   "title": "Jr. UI Developer (Remote)",
+   "uid": "lever:rainfocus:ae4ee26f-6b97-4e15-9072-433d92a82798"
+  },
+  {
+   "closed_at": 1797491661,
+   "company": "crosscountry-consulting",
+   "hours_open": 1204.9,
+   "title": "Forward Deployed Engineer & Agentic Workflow Engineer",
+   "uid": "lever:crosscountry-consulting:6a386d56-fd29-4c6d-9bd9-3491464ca68e"
+  },
+  {
+   "closed_at": 1797491661,
+   "company": "datalabusa",
+   "hours_open": 2510.3,
+   "title": "Database Developer",
+   "uid": "lever:datalabusa:ecc2ec7a-42fc-4ba5-8b24-2f103ff3737e"
+  },
+  {
+   "closed_at": 1797491661,
+   "company": "erg",
+   "hours_open": 2041.2,
+   "title": "Civil Design Engineer",
+   "uid": "lever:erg:3a0eecd3-420c-4312-a55b-3c905d4c27ac"
   }
  ],
- "count": 813,
- "updated_at": 1797489236
+ "count": 806,
+ "updated_at": 1797491662
 }
