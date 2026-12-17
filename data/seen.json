@@ -1,5 +1,5 @@
 {
- "count": 14289,
+ "count": 14301,
  "uids": {
   "amazon:amazon:10512552": 1788454653,
   "amazon:amazon:10512990": 1788454653,
@@ -660,6 +660,7 @@
   "amazon:amazon:10632127": 1797532627,
   "amazon:amazon:10632440": 1797539212,
   "amazon:amazon:10632481": 1797539212,
+  "amazon:amazon:10632520": 1797540483,
   "ashby:1password:00f861d4-2b4a-4159-b6dc-8aed0cde6e39": 1792768274,
   "ashby:1password:13200311-77c5-49ed-a3ce-8460d5c72d91": 1795170448,
   "ashby:1password:15658971-e4f4-490b-97fe-5e716ddab770": 1795170448,
@@ -9454,6 +9455,7 @@
   "simplify:listings:703508c4-1188-4176-8539-4f1fbaeb8839": 1788322770,
   "simplify:listings:70a2bd03-052e-4163-b668-0d7b79766e19": 1792768274,
   "simplify:listings:70e0cf6f-abc6-4b38-ad63-795ce7e872cc": 1789080617,
+  "simplify:listings:70f915b6-6bbc-41e0-b080-0c87d71f27b3": 1797540483,
   "simplify:listings:714561f6-d9ec-4a2f-b686-e60990d31cc4": 1790706099,
   "simplify:listings:7154abf7-9403-4b4f-b702-044e3be867da": 1796428241,
   "simplify:listings:7162223f-d901-4fff-b611-efabc6e5abce": 1788322770,
@@ -13202,6 +13204,8 @@
   "workday:labcorp.wd1/external:Intern---IT-Operations_2631321": 1789780564,
   "workday:labcorp.wd1/external:Intern---Quality-Engineer_2630918": 1789137582,
   "workday:labcorp.wd1/external:Intern---Software-Developer_2632330": 1789424861,
+  "workday:leidos.wd5/External:Design-Engineer-I---Reno--NV--New-Grads-Welcome--_R-00198453": 1797540483,
+  "workday:leidos.wd5/External:Design-Engineer-I---Seattle--WA--New-Grads-Welcome--_R-00198434": 1797540483,
   "workday:leidos.wd5/External:Junior-Software-Developer_R-00193099": 1793061198,
   "workday:leidos.wd5/External:Junior-Software-Developer_R-00194110": 1791915110,
   "workday:leidos.wd5/external:Design-Engineer-I---Reno--NV--New-Grads-Welcome--_R-00198453": 1796686123,
@@ -13324,7 +13328,10 @@
   "workday:mastercard.wd1/Campus:Corporate-Security-Operations-Intern--Summer-2027---St-Louis--MO--US_R-284925": 1791297144,
   "workday:mastercard.wd1/Campus:Site-Reliability-Engineer--Internship-Program-2027---Dublin--Ireland_R-290953-1": 1789511757,
   "workday:mastercard.wd1/Campus:Site-Reliability-Engineering-Intern--Summer-2027---St-Louis--MO--US_R-287654": 1788465250,
+  "workday:mastercard.wd1/Campus:Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619": 1797540483,
   "workday:mastercard.wd1/Campus:Software-Engineer-Intern--Summer-2027---United-States_R-287618-1": 1788442554,
+  "workday:mastercard.wd1/Campus:Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620": 1797540483,
+  "workday:mastercard.wd1/CorporateCareers:Sales-Engineer_R-294604": 1797540483,
   "workday:mastercard.wd1/CorporateCareers:Site-Reliability-Engineer-I_R-292697-1": 1793897321,
   "workday:mastercard.wd1/CorporateCareers:Software-Development-Engineer_R-284431": 1789424861,
   "workday:mastercard.wd1/CorporateCareers:Software-Engineer-I_R-291661": 1791297144,
@@ -13337,6 +13344,7 @@
   "workday:medtronic.wd1/MedtronicCareers:Software-Engineering-Intern---Summer-2027_R73630-1": 1791444048,
   "workday:medtronic.wd1/redeploymentmedtroniccareers:Software-Engineering-Intern---Summer-2027_R73630": 1788442554,
   "workday:michelinhr.wd3/Michelin:Automation-Engineer-Internship_R-2026038912": 1792111440,
+  "workday:micron.wd1/External:AI-Engineer_JR108949": 1797540483,
   "workday:micron.wd1/External:AMHS-Equipment-Engineer---ID1_JR115382": 1793791333,
   "workday:micron.wd1/External:Associate-Engineer--IT-Eng-System-Mgr_JR112672": 1791364158,
   "workday:micron.wd1/External:DRAM-Device---Cell-Technology-Engineer_JR102424": 1788393936,
@@ -13365,6 +13373,7 @@
   "workday:micron.wd1/External:Intern---Systems-Performance-Engineer_JR109583": 1788410216,
   "workday:micron.wd1/External:Intern--ID1-Equipment-Engineer_JR111232": 1790041362,
   "workday:micron.wd1/External:Intern--Product-Test-Development-Engineer_JR115106": 1793130055,
+  "workday:micron.wd1/External:Intern-TSE-KEG-Engineer_JR119358": 1797540483,
   "workday:micron.wd1/External:Legacy-DRAM-Product-Yield-Enhancement-Engineer_JR110017": 1788393936,
   "workday:micron.wd1/External:Module-Hardware-Engineer_JR113177": 1790643496,
   "workday:micron.wd1/External:New-College-Grad---AI-Infrastructure---HBM-Architecture-Engineer_JR109578": 1789682887,
@@ -13405,6 +13414,8 @@
   "workday:micron.wd1/External:New-College-Grad---Ram-Quality-Engineer_JR110448": 1789073222,
   "workday:micron.wd1/External:New-College-Grad---Semiconductor-Design-Engineer--DRAM-Products-Group_JR114119": 1791224409,
   "workday:micron.wd1/External:New-College-Grad---Software-Engineer_JR109692": 1795258416,
+  "workday:micron.wd1/External:New-College-Grad---Supply-Chain-Engineer_JR119442": 1797540483,
+  "workday:micron.wd1/External:New-College-Grad---Thermals-IC-Packaging-Engineer_JR120088": 1797540483,
   "workday:micron.wd1/External:New-College-Grad---Yield-Enhancement-Electrical-Failure-Analysis-Engineer_JR109479": 1788455648,
   "workday:micron.wd1/External:New-College-Grad--Dry-Etch-Equipment-Engineer_JR116865": 1793695440,
   "workday:micron.wd1/External:New-College-Grad--Engineer--Edge-Systems-Architecture_JR116433": 1793695440,
@@ -13428,6 +13439,7 @@
   "workday:mimecast.wd5/Mimecast-Careers:Software-Engineer-I_R6829": 1792527453,
   "workday:mitel.wd3/mitelcareers:Junior-Full-Stack-Web-Developer_R013211": 1793453154,
   "workday:mizuho.wd1/mizuhoamericas:Derivatives-Analytics---AI-Solutions-Engineer_R7131": 1788756975,
+  "workday:mmc.wd1/MMC:Full-Stack-Engineer--MarshTech_R_354629": 1797540483,
   "workday:mmc.wd1/MMC:Java-Developer_R_303155": 1790872708,
   "workday:mmc.wd1/MMC:Junior-Full-Stack-Engineer--Generative-AI---Marsh-Tech_R_367686": 1790990642,
   "workday:mmc.wd1/MMC:Junior-Python-Engineer--MarshTech_R_362442-1": 1788848313,
@@ -14291,5 +14303,5 @@
   "workday:zoll.wd5/ZOLLMedicalCorp:Software-Engineering-Intern_R20923": 1795544022,
   "workday:zoom.wd5/zoom:Solutions-Engineer---Federal_R19541": 1789106107
  },
- "updated_at": 1797539213
+ "updated_at": 1797540483
 }
