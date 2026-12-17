@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797339301,
-   "company": "Bask Health",
-   "hours_open": 586.8,
-   "title": "Technical Account Engineer",
-   "uid": "workable:bask-health-1:D13D12AFA3"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "BestEx Research",
-   "hours_open": 994.7,
-   "title": "Quant Data Engineer-",
-   "uid": "workable:bestex-research:A67145866A"
-  },
-  {
-   "closed_at": 1797339301,
    "company": "DataVisor",
    "hours_open": 586.8,
    "title": "Infrastructure Engineer, Junior / New Grad (Toronto)",
@@ -5599,8 +5585,22 @@
    "hours_open": 2562.2,
    "title": "Associate Software Engineer",
    "uid": "simplify:listings:58e21683-9b4c-4bda-9bba-b8a3f07a0562"
+  },
+  {
+   "closed_at": 1797548024,
+   "company": "City of Castlegar",
+   "hours_open": 3.6,
+   "title": "geographic information systems (GIS) technician",
+   "uid": "jobbank:specialiste infrastructure:50904651"
+  },
+  {
+   "closed_at": 1797548024,
+   "company": "trinzic",
+   "hours_open": 311.6,
+   "title": "Junior Software Engineer",
+   "uid": "workday:trinzic.wd115/Trinzic_Careers:Junior-Software-Engineer_R3001689"
   }
  ],
- "count": 804,
- "updated_at": 1797546794
+ "count": 802,
+ "updated_at": 1797548025
 }
