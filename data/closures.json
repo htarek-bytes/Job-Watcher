@@ -1,41 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797286504,
-   "company": "Amazon",
-   "hours_open": 407.8,
-   "title": "Software Development Engineer, Amazon Leo - GNC SW",
-   "uid": "amazon:amazon:10615996"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "purestorage",
-   "hours_open": 4.1,
-   "title": "Designated Services Engineer (Shift: Friday - Monday 7:00 PM - 8:00 AM MST)",
-   "uid": "greenhouse:purestorage:8485665"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "purestorage",
-   "hours_open": 4.1,
-   "title": "Designated Services Engineer  (Shift: Monday - Friday 3:00 PM to 12:00 AM MST)",
-   "uid": "greenhouse:purestorage:8289618"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "purestorage",
-   "hours_open": 4.1,
-   "title": "Designated Services Engineer (Shift: Friday - Sunday 7:00 AM to 8:00 PM MST) ",
-   "uid": "greenhouse:purestorage:8485539"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "OneRiver Software",
-   "hours_open": 436.4,
-   "title": "Web developer",
-   "uid": "jobbank:developpeur junior:50807881"
-  },
-  {
    "closed_at": 1797301358,
    "company": "lyft",
    "hours_open": 2265.1,
@@ -5599,8 +5564,43 @@
    "hours_open": 104.6,
    "title": "information technology (IT) analyst",
    "uid": "jobbank:systems analyst:50914943"
+  },
+  {
+   "closed_at": 1797502649,
+   "company": "AbbVie",
+   "hours_open": 45.4,
+   "title": "Associate Engineer, Drug Product",
+   "uid": "smartrecruiters:AbbVie:3743990017442986"
+  },
+  {
+   "closed_at": 1797502649,
+   "company": "Boskalis",
+   "hours_open": 45.4,
+   "title": "Junior Systems Engineer",
+   "uid": "smartrecruiters:Boskalis:744000166743639"
+  },
+  {
+   "closed_at": 1797502649,
+   "company": "Anton Paar",
+   "hours_open": 633.9,
+   "title": "Technical Sales Consultant, Analytical Chemistry",
+   "uid": "smartrecruiters:AntonPaar1:744000162331762"
+  },
+  {
+   "closed_at": 1797502649,
+   "company": "Anton Paar",
+   "hours_open": 633.9,
+   "title": "Technical Sales Consultant Rheology",
+   "uid": "smartrecruiters:AntonPaar1:744000162385749"
+  },
+  {
+   "closed_at": 1797502649,
+   "company": "studyfetch",
+   "hours_open": 1670.2,
+   "title": "IT & Security Operations Intern",
+   "uid": "rippling:studyfetch:5dd7523c-deae-47bd-ab34-f2fa06110892"
   }
  ],
- "count": 808,
- "updated_at": 1797499190
+ "count": 805,
+ "updated_at": 1797502651
 }
