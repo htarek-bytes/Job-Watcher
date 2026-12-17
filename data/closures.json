@@ -2,76 +2,6 @@
  "closed": [
   {
    "closed_at": 1797301358,
-   "company": "lyft",
-   "hours_open": 2265.1,
-   "title": "Data Engineer Intern (Summer 2027)",
-   "uid": "greenhouse:lyft:8797376002"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "Tandem Diabetes Care",
-   "hours_open": 117.6,
-   "title": "Analytics Engineer 1",
-   "uid": "simplify:listings:7d6429af-92bb-4a89-9cf9-2eeb5f738474"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "robinhood",
-   "hours_open": 2187.9,
-   "title": "Android Engineer, Social",
-   "uid": "greenhouse:robinhood:8202874"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "deepgram",
-   "hours_open": 2457.4,
-   "title": "Customer Success Engineer (Scaled)",
-   "uid": "ashby:deepgram:b856d0c2-df8e-492a-9044-62b0fd3c30b6"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "figureai",
-   "hours_open": 2455.7,
-   "title": "Deployment Engineer (Data Collection)",
-   "uid": "greenhouse:figureai:4696724006"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "robinhood",
-   "hours_open": 2457.4,
-   "title": "iOS Engineer, Money Experience",
-   "uid": "greenhouse:robinhood:7794027"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "robinhood",
-   "hours_open": 124.6,
-   "title": "Android Engineer",
-   "uid": "greenhouse:robinhood:7776330"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "robinhood",
-   "hours_open": 2457.4,
-   "title": "Android Engineer, Money Experience",
-   "uid": "greenhouse:robinhood:7350823"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "robinhood",
-   "hours_open": 2457.4,
-   "title": "Software Engineer, Backend",
-   "uid": "greenhouse:robinhood:7263592"
-  },
-  {
-   "closed_at": 1797301358,
-   "company": "aechelontechnology",
-   "hours_open": 82.6,
-   "title": "RTK - Junior Software Engineer - Internship",
-   "uid": "greenhouse:aechelontechnology:4904960008"
-  },
-  {
-   "closed_at": 1797301358,
    "company": "robinhood",
    "hours_open": 2457.4,
    "title": "Android Engineer, Government Products",
@@ -5599,8 +5529,78 @@
    "hours_open": 1670.2,
    "title": "IT & Security Operations Intern",
    "uid": "rippling:studyfetch:5dd7523c-deae-47bd-ab34-f2fa06110892"
+  },
+  {
+   "closed_at": 1797514175,
+   "company": "Lakeland Roman Catholic Separate School Division",
+   "hours_open": 124.7,
+   "title": "computer systems analyst",
+   "uid": "jobbank:analyste de systemes:50891221"
+  },
+  {
+   "closed_at": 1797514175,
+   "company": "City and County of San Francisco",
+   "hours_open": 124.8,
+   "title": "Junior Engineer (Civil) [5201] - Citywide (Eligible List ID # C00496)",
+   "uid": "smartrecruiters:CityAndCountyOfSanFrancisco1:3743990017357456"
+  },
+  {
+   "closed_at": 1797514175,
+   "company": "City and County of San Francisco",
+   "hours_open": 124.8,
+   "title": "Junior Engineer (Electrical) [5201] - Citywide - (Eligible List ID # C00497)",
+   "uid": "smartrecruiters:CityAndCountyOfSanFrancisco1:3743990017357416"
+  },
+  {
+   "closed_at": 1797514175,
+   "company": "City and County of San Francisco",
+   "hours_open": 124.8,
+   "title": "Junior Engineer (Environmental) [5201] - Citywide (Eligible List ID # C00498)",
+   "uid": "smartrecruiters:CityAndCountyOfSanFrancisco1:3743990017357376"
+  },
+  {
+   "closed_at": 1797514175,
+   "company": "City and County of San Francisco",
+   "hours_open": 124.8,
+   "title": "Junior Engineer (Mechanical) [5201] - Citywide (Eligible List ID # C00499)",
+   "uid": "smartrecruiters:CityAndCountyOfSanFrancisco1:3743990017357336"
+  },
+  {
+   "closed_at": 1797514175,
+   "company": "City and County of San Francisco",
+   "hours_open": 124.8,
+   "title": "Junior Engineer (Transportation) [5201] - Citywide (Eligible List ID # C00500)",
+   "uid": "smartrecruiters:CityAndCountyOfSanFrancisco1:3743990017357296"
+  },
+  {
+   "closed_at": 1797514175,
+   "company": "Rocket Lab Corporation",
+   "hours_open": 394.6,
+   "title": "HITL Engineer 1",
+   "uid": "simplify:listings:79089c9e-ffdb-4464-84c5-7f4429d7d67a"
+  },
+  {
+   "closed_at": 1797514175,
+   "company": "Maarut",
+   "hours_open": 22.2,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50935664"
+  },
+  {
+   "closed_at": 1797514175,
+   "company": "N.E.G. Audio Visual Inc.",
+   "hours_open": 651.0,
+   "title": "telecommunications technician",
+   "uid": "jobbank:telecommunications analyst:50723243"
+  },
+  {
+   "closed_at": 1797514175,
+   "company": "General Dynamics Missions System International",
+   "hours_open": 528.0,
+   "title": "Junior – Intermediate Embedded Software Developer",
+   "uid": "smartrecruiters:GDMSI:744000163460374"
   }
  ],
- "count": 805,
- "updated_at": 1797502651
+ "count": 810,
+ "updated_at": 1797514176
 }
