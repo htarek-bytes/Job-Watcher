@@ -1,5 +1,5 @@
 {
- "count": 14424,
+ "count": 14433,
  "uids": {
   "amazon:amazon:10512552": 1788454653,
   "amazon:amazon:10512990": 1788454653,
@@ -6907,6 +6907,7 @@
   "jobbank:control systems analyst:50921106": 1797350708,
   "jobbank:control systems analyst:50929931": 1797350708,
   "jobbank:control systems analyst:50933208": 1797406933,
+  "jobbank:control systems analyst:50959842": 1797625898,
   "jobbank:cybersecurity analyst:49819441": 1788887337,
   "jobbank:cybersecurity analyst:49890153": 1788887337,
   "jobbank:cybersecurity analyst:50253155": 1788988461,
@@ -13282,13 +13283,16 @@
   "workday:kla.wd1/UR:AI-ML-Software-Engineer---Intern_2641701": 1791832243,
   "workday:kla.wd1/UR:AI-Solutions-Engineer--NPI-Function-_2641335": 1790386984,
   "workday:kla.wd1/UR:Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-1": 1790175830,
+  "workday:kla.wd1/UR:Internship-Field-Service-Engineer_2643705-2": 1797625898,
   "workday:kla.wd1/UR:ML-Engineer-Intern_2641872": 1791915110,
   "workday:kla.wd1/UR:Mechanical-Design-Engineer-Intern_2642150-1": 1791915110,
+  "workday:kla.wd1/UR:Mechanical-Design-Engineer-Intern_2643835-1": 1797625898,
   "workday:kla.wd1/UR:Product-Development-Applications-Engineer-Intern---Broadband-Plasma-Division-_2641396-2": 1791444048,
   "workday:kla.wd1/UR:Product-Development-Engineer-Intern_2641521": 1790812097,
   "workday:kla.wd1/UR:Product-Development-Engineer-Intern_2643570": 1795258416,
   "workday:kla.wd1/UR:Product-Development-Engineering-Intern_2641562": 1790812097,
   "workday:kla.wd1/UR:Product-Development-Engineering-Intern_2642439": 1792802847,
+  "workday:kla.wd1/UR:Product-Development-Engineering-intern_2643797": 1797625898,
   "workday:kla.wd1/UR:Product-Development-Intern---Electron-Beam-Instrumentation_2642030-2": 1791971240,
   "workday:kla.wd1/UR:Semiconductor-Field-Service-Engineer---New-College-Grad_2642813": 1792462199,
   "workday:kla.wd1/UR:Software-Application-Engineer-Intern_2643260": 1795258416,
@@ -13298,6 +13302,7 @@
   "workday:kla.wd1/UR:Software-Engineer-Intern_2642151": 1793692815,
   "workday:kla.wd1/UR:Software-Engineer-Intern_2642721": 1793290209,
   "workday:kla.wd1/UR:Software-Engineering-Intern---AI-ML-for-Diagnostics---Calibration_2642129": 1792802847,
+  "workday:kla.wd1/UR:Software-Engineering-Intern---Tooling-Analytics---Automation_2643517": 1797625898,
   "workday:kla.wd1/UR:Software-Engineering-Intern--C----Unix-_2641325": 1790175830,
   "workday:kla.wd1/UR:Software-Engineering-Intern_2641572": 1795258416,
   "workday:kla.wd1/UR:Software-Engineering-Intern_2641581": 1790812097,
@@ -13330,6 +13335,7 @@
   "workday:lennar.wd1/Lennar_Jobs:Cloud-Engineer-I_R26_0000004699": 1793368971,
   "workday:leonardocompany.wd3/LeonardoCareerSite:Industrial-Placement-Software-Engineer_R0033875": 1797156509,
   "workday:leonardocompany.wd3/LeonardoCareerSite:Industrial-Placement-Software-Engineer_R0033876": 1792352626,
+  "workday:leonardocompany.wd3/LeonardoCareerSite:Industrial-Placement-Software-Engineer_R0034283": 1797625898,
   "workday:lifeworks.wd3/External:Cloud---Infrastructure-Specialist_R-22446-1": 1788903151,
   "workday:lighting.wd3/jobs-and-careers:Development-Engineer-Mechanics-Intern_365830": 1793692815,
   "workday:lighting.wd3/jobs-and-careers:Procurement-engineer-intern_366718-1": 1795791509,
@@ -13383,6 +13389,7 @@
   "workday:manulife.wd3/MFCJH_adminJobs:Winter-Co-op-2027---Software-Engineering_JR26081661-1": 1791644718,
   "workday:manulife.wd3/MFCJH_adminJobs:Winter-Co-op-2027---Software-Engineering_JR26081663-1": 1791971240,
   "workday:mars.wd3/external:Associate-Engineer-Technical-Services_R168934-1": 1791586940,
+  "workday:mars.wd3/external:Junior-HSE-Engineer_R174349-1": 1797625898,
   "workday:mars.wd3/external:Solution-Engineer_R161845-1": 1788756975,
   "workday:marvell.wd1/MarvellCareers2:AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829": 1795258416,
   "workday:marvell.wd1/MarvellCareers2:AI-Native-Development-Platform-Engineer-Intern--MS---Summer-2027_2603848": 1790707195,
@@ -13434,6 +13441,7 @@
   "workday:marvell.wd1/MarvellCareers:Security-Verification-Validation-Engineer-Intern--BS---Summer-2027_2604148-1": 1790175830,
   "workday:marvell.wd1/MarvellCareers:Software-Firmware-Engineer---Early-Career_2604933": 1795917046,
   "workday:marvell.wd1/MarvellCareers:Software-Firmware-Engineer-Intern_2604053": 1790096131,
+  "workday:marvell.wd1/MarvellCareers:Technical-Sales-Intern---Account-Management_2604615": 1797625898,
   "workday:marvell.wd1/MarvellCareers:Technical-Sales-Intern--BS---Summer-2027_2603806-1": 1789594680,
   "workday:marvell.wd1/MarvellCareers:Test-Equipment-Engineer-Intern_2603826-1": 1790041362,
   "workday:marvell.wd1/MarvellCareers:Test-Solutions-Engineering-Intern--BS---Summer-2027_2603835": 1788981683,
@@ -13451,6 +13459,7 @@
   "workday:mastercard.wd1/CorporateCareers:Software-Development-Engineer_R-284431": 1789424861,
   "workday:mastercard.wd1/CorporateCareers:Software-Engineer-I_R-291661": 1791297144,
   "workday:mastercard.wd1/CorporateCareers:Software-Engineer-I_R-292618-1": 1791444048,
+  "workday:mastercard.wd1/CorporateCareers:Software-Engineer-I_R-296725": 1797625898,
   "workday:maxar.wd1/Vantor:Junior-Data-Engineer--TS-SCI-_R24867-3": 1793791333,
   "workday:maxar.wd1/Vantor:Solutions-Engineer---New-Products_R24141": 1793791333,
   "workday:mckesson.wd3/External_Careers:Software-Engineer-Intern---Summer-2027_JR0152742": 1793897321,
@@ -14426,5 +14435,5 @@
   "workday:zoll.wd5/ZOLLMedicalCorp:Software-Engineering-Intern_R20923": 1795544022,
   "workday:zoom.wd5/zoom:Solutions-Engineer---Federal_R19541": 1789106107
  },
- "updated_at": 1797624584
+ "updated_at": 1797625899
 }

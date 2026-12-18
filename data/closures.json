@@ -1,83 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797339301,
-   "company": "Avalore, LLC",
-   "hours_open": 2468.0,
-   "title": "UI/UX Engineer/Designer",
-   "uid": "workable:avalore:326A158034"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "General Dynamics Missions System International",
-   "hours_open": 2385.9,
-   "title": " Solutions Engineering, IT",
-   "uid": "smartrecruiters:GDMSI:744000145615878"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Avalore, LLC",
-   "hours_open": 2468.0,
-   "title": "AI/ML Engineer",
-   "uid": "workable:avalore:236521B2C0"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Arondite",
-   "hours_open": 2480.7,
-   "title": "Deployed Software Engineer (New Grad)",
-   "uid": "workable:arondite:5C5C551ADA"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Avalore, LLC",
-   "hours_open": 2480.7,
-   "title": "Software Engineer, Level 1",
-   "uid": "workable:avalore:E58EE9FF24"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Avalore, LLC",
-   "hours_open": 2480.7,
-   "title": "System Engineer, Level 1",
-   "uid": "workable:avalore:21C454DF00"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Amazon",
-   "hours_open": 135.1,
-   "title": "Software Development Engineer, Leo Telemetry Platform",
-   "uid": "amazon:amazon:10624874"
-  },
-  {
-   "closed_at": 1797349590,
-   "company": "Pekin Insurance",
-   "hours_open": 13.4,
-   "title": "Data Engineer 1",
-   "uid": "simplify:listings:7d09d6b7-8e44-4532-a634-d53d9d9c7d0d"
-  },
-  {
-   "closed_at": 1797349590,
-   "company": "AssetMark",
-   "hours_open": 23.3,
-   "title": "Associate Engineer",
-   "uid": "simplify:listings:a6dbf09f-032e-4a3b-a0f5-0f87fa113db2"
-  },
-  {
-   "closed_at": 1797349590,
-   "company": "Resultant",
-   "hours_open": 319.8,
-   "title": "Junior Data Engineer - Databricks",
-   "uid": "simplify:listings:99312d72-e6a8-48e6-945a-007e91e2cd37"
-  },
-  {
-   "closed_at": 1797349590,
-   "company": "telus-digital",
-   "hours_open": 2470.8,
-   "title": "Software Engineering Intern (US) - Summer 2027",
-   "uid": "ashby:telus-digital:32ee6ede-d3cf-4827-b7af-f8d64f2bca11"
-  },
-  {
    "closed_at": 1797349590,
    "company": "andurilindustries",
    "hours_open": 992.5,
@@ -5599,8 +5522,85 @@
    "hours_open": 1.4,
    "title": "information systems analyst - computer systems",
    "uid": "jobbank:analyste de systemes:50295353"
+  },
+  {
+   "closed_at": 1797625898,
+   "company": "Eau Claire Partners Inc.",
+   "hours_open": 0.4,
+   "title": "full stack developer",
+   "uid": "jobbank:developpeur junior:50958173"
+  },
+  {
+   "closed_at": 1797625898,
+   "company": "mastercard",
+   "hours_open": 23.7,
+   "title": "Sales Engineer",
+   "uid": "workday:mastercard.wd1/CorporateCareers:Sales-Engineer_R-294604"
+  },
+  {
+   "closed_at": 1797625898,
+   "company": "Analyst Technical Solutions",
+   "hours_open": 126.6,
+   "title": "server administrator",
+   "uid": "jobbank:infrastructure analyst:50917840"
+  },
+  {
+   "closed_at": 1797625898,
+   "company": "Mercor",
+   "hours_open": 94.8,
+   "title": "server administrator",
+   "uid": "jobbank:infrastructure analyst:50918013"
+  },
+  {
+   "closed_at": 1797625898,
+   "company": "Surrey Police Service",
+   "hours_open": 501.7,
+   "title": "network specialist - computer systems",
+   "uid": "jobbank:specialiste infrastructure:50817000"
+  },
+  {
+   "closed_at": 1797625898,
+   "company": "Nord Quantique",
+   "hours_open": 682.1,
+   "title": "control systems engineer",
+   "uid": "jobbank:control systems analyst:50761031"
+  },
+  {
+   "closed_at": 1797625898,
+   "company": "kbr",
+   "hours_open": 2550.9,
+   "title": "Project Engineer I",
+   "uid": "workday:kbr.wd5/KBR_Careers:Project-Engineer-I_R2129322"
+  },
+  {
+   "closed_at": 1797625898,
+   "company": "reddit",
+   "hours_open": 1537.6,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
+  },
+  {
+   "closed_at": 1797625898,
+   "company": "lplfinancial",
+   "hours_open": 2427.4,
+   "title": "Intern 2027 - Cybersecurity Analyst",
+   "uid": "workday:lplfinancial.wd1/university:Summer-Intern-2027--Cybersecurity_R-052919"
+  },
+  {
+   "closed_at": 1797625898,
+   "company": "lplfinancial",
+   "hours_open": 2550.9,
+   "title": "Intern 2027- Platform Engineer",
+   "uid": "workday:lplfinancial.wd1/university:Summer-Intern-2027--Platform-Engineer_R-052920-1"
+  },
+  {
+   "closed_at": 1797625898,
+   "company": "lplfinancial",
+   "hours_open": 2550.9,
+   "title": "Intern 2027- Software Engineer",
+   "uid": "workday:lplfinancial.wd1/university:Summer-Intern-2027--Software-Engineer_R-052921"
   }
  ],
- "count": 814,
- "updated_at": 1797624584
+ "count": 811,
+ "updated_at": 1797625899
 }
