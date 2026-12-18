@@ -2,62 +2,6 @@
  "closed": [
   {
    "closed_at": 1797371815,
-   "company": "Thorlabs",
-   "hours_open": 595.0,
-   "title": "Photonics Systems Engineer I",
-   "uid": "workable:thorlabs:94444F7056"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Amazon",
-   "hours_open": 191.4,
-   "title": "Software Development Engineer, Checkout Applications Team",
-   "uid": "amazon:amazon:10622642"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Amazon",
-   "hours_open": 337.5,
-   "title": "Software Development Engineer, Amazon Leo for Government",
-   "uid": "amazon:amazon:10617773"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Amazon",
-   "hours_open": 300.0,
-   "title": "Embedded C/C++ Engineer, AWS Hardware Engineering",
-   "uid": "amazon:amazon:10618982"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "appian",
-   "hours_open": 1276.9,
-   "title": "Information Security Analyst",
-   "uid": "greenhouse:appian:8312417"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "coinbase",
-   "hours_open": 1346.6,
-   "title": "Software Engineer - Crypto Data Foundations",
-   "uid": "greenhouse:coinbase:8304038"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "genevatrading",
-   "hours_open": 2041.7,
-   "title": "C++ Developer (Intern) ",
-   "uid": "greenhouse:genevatrading:5242063007"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "openai",
-   "hours_open": 2207.3,
-   "title": "Software Engineer, Applied Emerging Talent (2027)",
-   "uid": "ashby:openai:55150071-fce8-48f5-aea4-14ed78b83511"
-  },
-  {
-   "closed_at": 1797371815,
    "company": "flexport",
    "hours_open": 2477.0,
    "title": "Security Engineer, Corporate Security",
@@ -5599,8 +5543,64 @@
    "hours_open": 1477.1,
    "title": "information systems analyst - computer systems",
    "uid": "jobbank:information systems analyst:50302902"
+  },
+  {
+   "closed_at": 1797637440,
+   "company": "1x",
+   "hours_open": 49.0,
+   "title": "Test Engineer ",
+   "uid": "ashby:1x:fe350cca-d648-4c64-a054-be804bcd1729"
+  },
+  {
+   "closed_at": 1797637440,
+   "company": "magnetforensics",
+   "hours_open": 164.0,
+   "title": "Security Engineer, Data Loss Prevention (DLP)",
+   "uid": "lever:magnetforensics:0c1a207d-0705-4278-bd29-f669c407bcac"
+  },
+  {
+   "closed_at": 1797637440,
+   "company": "Analyst Technical Solutions",
+   "hours_open": 129.8,
+   "title": "server administrator",
+   "uid": "jobbank:infrastructure analyst:50917840"
+  },
+  {
+   "closed_at": 1797637440,
+   "company": "Mercor",
+   "hours_open": 98.0,
+   "title": "server administrator",
+   "uid": "jobbank:infrastructure analyst:50918013"
+  },
+  {
+   "closed_at": 1797637440,
+   "company": "axon",
+   "hours_open": 1228.1,
+   "title": "CMM Programmer (Onsite)",
+   "uid": "greenhouse:axon:8049897003"
+  },
+  {
+   "closed_at": 1797637440,
+   "company": "reddit",
+   "hours_open": 1511.9,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
+  },
+  {
+   "closed_at": 1797637440,
+   "company": "4CAD",
+   "hours_open": 1185.7,
+   "title": "analyst, information systems - computer systems",
+   "uid": "jobbank:systems analyst:50615310"
+  },
+  {
+   "closed_at": 1797637440,
+   "company": "Global Fleet Management Inc.",
+   "hours_open": 2234.1,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:systems analyst:50302902"
   }
  ],
- "count": 810,
- "updated_at": 1797634327
+ "count": 808,
+ "updated_at": 1797637441
 }
