@@ -2,41 +2,6 @@
  "closed": [
   {
    "closed_at": 1797339301,
-   "company": "Credence",
-   "hours_open": 2435.6,
-   "title": "AI Software Engineer",
-   "uid": "workable:credence:545B9377E4"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Arondite",
-   "hours_open": 2468.0,
-   "title": "AI Engineer (Agents)",
-   "uid": "workable:arondite:B90A63A44A"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "General Dynamics Missions System International",
-   "hours_open": 2154.5,
-   "title": "Junior System Integration – Qualification & Verification Engineer",
-   "uid": "smartrecruiters:GDMSI:744000149889730"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Avalore, LLC",
-   "hours_open": 2468.0,
-   "title": "Backup and Recovery Engineer",
-   "uid": "workable:avalore:37E6715ED8"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Avalore, LLC",
-   "hours_open": 2468.0,
-   "title": "Cloud Engineer",
-   "uid": "workable:avalore:E1FC5D9DD1"
-  },
-  {
-   "closed_at": 1797339301,
    "company": "Avalore, LLC",
    "hours_open": 2468.0,
    "title": "Data Engineer",
@@ -5599,8 +5564,43 @@
    "hours_open": 1057.3,
    "title": "System Administrator",
    "uid": "greenhouse:accenturefederalservices:4727000006"
+  },
+  {
+   "closed_at": 1797620350,
+   "company": "INFOYA",
+   "hours_open": 40.1,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:50935564"
+  },
+  {
+   "closed_at": 1797620350,
+   "company": "Wallrus Creative Technologies",
+   "hours_open": 59.5,
+   "title": "computer game developer",
+   "uid": "jobbank:junior programmer:50925217"
+  },
+  {
+   "closed_at": 1797620350,
+   "company": "reddit",
+   "hours_open": 1507.2,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
+  },
+  {
+   "closed_at": 1797620350,
+   "company": "bertramcapitalmanagement",
+   "hours_open": 680.5,
+   "title": "Cybersecurity Analyst",
+   "uid": "greenhouse:bertramcapitalmanagement:7884954002"
+  },
+  {
+   "closed_at": 1797620350,
+   "company": "copart",
+   "hours_open": 657.8,
+   "title": "Software Engineering Intern",
+   "uid": "workday:copart.wd12/copart:Software-Engineering-Intern_JR112593"
   }
  ],
- "count": 815,
- "updated_at": 1797619587
+ "count": 805,
+ "updated_at": 1797620352
 }
