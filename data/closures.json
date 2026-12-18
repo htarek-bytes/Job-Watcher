@@ -2,83 +2,6 @@
  "closed": [
   {
    "closed_at": 1797371815,
-   "company": "flexport",
-   "hours_open": 2477.0,
-   "title": "Security Engineer, Corporate Security",
-   "uid": "greenhouse:flexport:8166040"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "axon",
-   "hours_open": 300.0,
-   "title": "AI Infrastructure Engineer",
-   "uid": "greenhouse:axon:7810798003"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "discord",
-   "hours_open": 2477.0,
-   "title": "QA/DevOps Engineer",
-   "uid": "greenhouse:discord:8703614002"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "robinhood",
-   "hours_open": 1031.4,
-   "title": "Offensive Security Engineer",
-   "uid": "greenhouse:robinhood:7460167"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "point72",
-   "hours_open": 1368.4,
-   "title": "Quantitative Developer Intern",
-   "uid": "greenhouse:point72:7609197002"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Workada",
-   "hours_open": 69.2,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50914943"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Intetics",
-   "hours_open": 595.3,
-   "title": "1226 | Front-end Developer",
-   "uid": "workable:intetics-2:59F74147E5"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Intetics",
-   "hours_open": 595.3,
-   "title": "1229 | M365 Developer / Engineer",
-   "uid": "workable:intetics-2:5D101DD8F5"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Amazon",
-   "hours_open": 117.3,
-   "title": "Software Development Engineer",
-   "uid": "amazon:amazon:10626512"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Raydar",
-   "hours_open": 595.3,
-   "title": "Robotics Software Engineer",
-   "uid": "workable:raydar:0093C570BB"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Third Wave Systems",
-   "hours_open": 147.8,
-   "title": "Product Quality Engineer",
-   "uid": "workable:third-wave-systems:5A06D8ACAA"
-  },
-  {
-   "closed_at": 1797371815,
    "company": "TMEIC Corporation Americas",
    "hours_open": 595.0,
    "title": "Process Automation Engineer - L2 (EE26140)",
@@ -5599,8 +5522,85 @@
    "hours_open": 2234.1,
    "title": "information systems analyst - computer systems",
    "uid": "jobbank:systems analyst:50302902"
+  },
+  {
+   "closed_at": 1797637892,
+   "company": "cerebras",
+   "hours_open": 191.3,
+   "title": "System Engineer Intern",
+   "uid": "ashby:cerebras:088ea695-e264-447a-a5ce-b1534b0bac6b"
+  },
+  {
+   "closed_at": 1797637892,
+   "company": "cerebras",
+   "hours_open": 191.3,
+   "title": "Power Validation Engineer New Grad",
+   "uid": "ashby:cerebras:fb789d52-a72d-4d70-bdd1-44d290980490"
+  },
+  {
+   "closed_at": 1797637892,
+   "company": "S.S.P. TÉLÉCOM",
+   "hours_open": 505.0,
+   "title": "technician, telecommunications",
+   "uid": "jobbank:telecommunications analyst:50814070"
+  },
+  {
+   "closed_at": 1797637892,
+   "company": "Hi-Tech Solution",
+   "hours_open": 674.5,
+   "title": "telecommunications service tester",
+   "uid": "jobbank:telecommunications analyst:50771485"
+  },
+  {
+   "closed_at": 1797637892,
+   "company": "cerebras",
+   "hours_open": 2578.9,
+   "title": "DevOps Engineer - New Grad 2026",
+   "uid": "ashby:cerebras:40e0d3ee-8f0a-4b19-9bf9-79410b1c7735"
+  },
+  {
+   "closed_at": 1797637892,
+   "company": "applied",
+   "hours_open": 2578.9,
+   "title": "Hardware Integration Engineer - New Grad (2027)",
+   "uid": "ashby:applied:4c3cd892-2ef0-40b6-877a-39540a224a5c"
+  },
+  {
+   "closed_at": 1797637892,
+   "company": "applied",
+   "hours_open": 2578.9,
+   "title": "Embedded Software Engineer - New Grad (2027)",
+   "uid": "ashby:applied:6971d533-1536-448b-96b8-544ad5383f44"
+  },
+  {
+   "closed_at": 1797637892,
+   "company": "composio",
+   "hours_open": 2578.9,
+   "title": "Fullstack Engineer, Product Team (New Grad)",
+   "uid": "ashby:composio:01e0e7ad-44a2-44e8-9340-64ca70eff491"
+  },
+  {
+   "closed_at": 1797637892,
+   "company": "composio",
+   "hours_open": 2578.9,
+   "title": "Forward Deployed Engineer (New Grad)",
+   "uid": "ashby:composio:f83a19a0-8188-4100-9dd5-b259efb342e6"
+  },
+  {
+   "closed_at": 1797637892,
+   "company": "cerebras",
+   "hours_open": 2578.9,
+   "title": "Kernel Engineer - New Grad",
+   "uid": "ashby:cerebras:9c7da4b8-446b-4bf2-8d07-23241590bf2e"
+  },
+  {
+   "closed_at": 1797637892,
+   "company": "reddit",
+   "hours_open": 1540.9,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
   }
  ],
- "count": 808,
- "updated_at": 1797637441
+ "count": 811,
+ "updated_at": 1797637893
 }
