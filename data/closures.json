@@ -2,90 +2,6 @@
  "closed": [
   {
    "closed_at": 1797339301,
-   "company": "Bask Health",
-   "hours_open": 586.8,
-   "title": "Forward-Deployed Engineer",
-   "uid": "workable:bask-health-1:E8449FA983"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Fuku",
-   "hours_open": 1087.5,
-   "title": "Cost Control & Contract Engineer",
-   "uid": "workable:fuku:B1E3D5AD7D"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Fuku",
-   "hours_open": 1087.5,
-   "title": "IT Executive - Network & Infrastructure Support",
-   "uid": "workable:fuku:022228ABDB"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Fuku",
-   "hours_open": 1111.3,
-   "title": "AI Engineer",
-   "uid": "workable:fuku:1A9684305E"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Fuku",
-   "hours_open": 1111.3,
-   "title": "AI Engineer--Conversational AI",
-   "uid": "workable:fuku:47B19406ED"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Genetec",
-   "hours_open": 2467.7,
-   "title": "Développeur(euse) logiciel / Software Developer - Clearance",
-   "uid": "workable:genetec-inc:ED58D548F4"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Fuku",
-   "hours_open": 1111.3,
-   "title": "Android Developer",
-   "uid": "workable:fuku:0340FA2C3F"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Fuku",
-   "hours_open": 1111.3,
-   "title": "Java Developer",
-   "uid": "workable:fuku:1D7BAAF1BD"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Fuku",
-   "hours_open": 1111.3,
-   "title": "Risk and Technical Specialist",
-   "uid": "workable:fuku:F0781A2D17"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Infleqtion",
-   "hours_open": 2467.7,
-   "title": "Quantum Software Engineer - QEC",
-   "uid": "workable:coldquanta:FD59935B99"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Fuku",
-   "hours_open": 1111.3,
-   "title": "IT Infrastructure & Support Engineers Maritime Industry",
-   "uid": "workable:fuku:200ADAA770"
-  },
-  {
-   "closed_at": 1797339301,
-   "company": "Fuku",
-   "hours_open": 1111.3,
-   "title": "Cloud Network Engineer",
-   "uid": "workable:fuku:01D85973EB"
-  },
-  {
-   "closed_at": 1797339301,
    "company": "AMAX",
    "hours_open": 2468.0,
    "title": "Quality Engineer",
@@ -5599,8 +5515,92 @@
    "hours_open": 1918.3,
    "title": "Software Engineer - Real-Time Vehicle Telemetry & Visualization",
    "uid": "ashby:applied:99e36fcf-c027-403b-a926-8b73b6b9e2a6"
+  },
+  {
+   "closed_at": 1797558106,
+   "company": "INFOYA",
+   "hours_open": 22.8,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:50935564"
+  },
+  {
+   "closed_at": 1797558106,
+   "company": "Mercor",
+   "hours_open": 76.0,
+   "title": "server administrator",
+   "uid": "jobbank:infrastructure analyst:50918013"
+  },
+  {
+   "closed_at": 1797558106,
+   "company": "Lakeland Roman Catholic Separate School Division",
+   "hours_open": 199.6,
+   "title": "computer systems analyst",
+   "uid": "jobbank:systems analyst:50891221"
+  },
+  {
+   "closed_at": 1797558106,
+   "company": "City of Calgary",
+   "hours_open": 351.7,
+   "title": "applications analyst - computer systems",
+   "uid": "jobbank:systems analyst:50855477"
+  },
+  {
+   "closed_at": 1797558106,
+   "company": "Amazon",
+   "hours_open": 243.1,
+   "title": "Software Development Engineer, Fleet Telematics and Traceability",
+   "uid": "amazon:amazon:10622229"
+  },
+  {
+   "closed_at": 1797558106,
+   "company": "illumio",
+   "hours_open": 2521.7,
+   "title": "Full Stack Software Engineer",
+   "uid": "ashby:illumio:823ff2f2-481c-4fc4-a813-a6434b71a1b8"
+  },
+  {
+   "closed_at": 1797558106,
+   "company": "Workada",
+   "hours_open": 137.0,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50904762"
+  },
+  {
+   "closed_at": 1797558106,
+   "company": "harvey",
+   "hours_open": 660.7,
+   "title": "Associate Legal Engineer",
+   "uid": "ashby:harvey:ac406ea9-bd7f-4a50-9341-8370ceca3949"
+  },
+  {
+   "closed_at": 1797558106,
+   "company": "Amentum",
+   "hours_open": 1687.8,
+   "title": "Software Engineer 1",
+   "uid": "simplify:listings:4939e8a4-f378-418b-bf25-abaebfdf3b33"
+  },
+  {
+   "closed_at": 1797558106,
+   "company": "Applied Intuition",
+   "hours_open": 2565.4,
+   "title": "Software Engineer New Grad - December 2026",
+   "uid": "simplify:listings:ee50e885-5709-43c5-adf1-bd280a6e8786"
+  },
+  {
+   "closed_at": 1797558106,
+   "company": "Garmin",
+   "hours_open": 559.5,
+   "title": "Embedded Software Engineer 1",
+   "uid": "simplify:listings:243d9414-8ab4-4ca2-b1d1-79505d3f970c"
+  },
+  {
+   "closed_at": 1797558106,
+   "company": "Capgemini",
+   "hours_open": 351.7,
+   "title": "Junior Data & AI Engineer",
+   "uid": "simplify:listings:216d218c-5382-4100-8109-8dce34044642"
   }
  ],
- "count": 804,
- "updated_at": 1797551803
+ "count": 812,
+ "updated_at": 1797558107
 }
