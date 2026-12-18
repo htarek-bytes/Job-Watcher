@@ -1,160 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797349590,
-   "company": "andurilindustries",
-   "hours_open": 992.5,
-   "title": "Product Sourcing Engineer, Fury",
-   "uid": "greenhouse:andurilindustries:5283927007"
-  },
-  {
-   "closed_at": 1797349590,
-   "company": "grvty",
-   "hours_open": 94.7,
-   "title": "Software Engineer 1 ",
-   "uid": "greenhouse:grvty:4394819009"
-  },
-  {
-   "closed_at": 1797349590,
-   "company": "accenturefederalservices",
-   "hours_open": 167.8,
-   "title": "ServiceNow Developer",
-   "uid": "greenhouse:accenturefederalservices:4452248006"
-  },
-  {
-   "closed_at": 1797350708,
-   "company": "Workada",
-   "hours_open": 64.7,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50911998"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Raydar",
-   "hours_open": 1118.9,
-   "title": "AI Engineer, RL & Evals",
-   "uid": "workable:raydar:4EEDF5DAD4"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Raydar",
-   "hours_open": 595.3,
-   "title": "Engineer, New Grad",
-   "uid": "workable:raydar:99A94AA059"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "TMEIC Corporation Americas",
-   "hours_open": 1504.7,
-   "title": "Associate Engineer - Engineering Excellence Program (EE26061)",
-   "uid": "workable:tmeic-corporation-americas:FDAF3FD837"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "alayacare",
-   "hours_open": 611.5,
-   "title": "Junior Fullstack Developer (Python) ",
-   "uid": "greenhouse:alayacare:8936280002"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "bertramcapitalmanagement",
-   "hours_open": 611.5,
-   "title": "Data Operations Engineer",
-   "uid": "greenhouse:bertramcapitalmanagement:8950730002"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Centre de services scolaire des monts-et-marees",
-   "hours_open": 86.1,
-   "title": "systems specialist - computer systems",
-   "uid": "jobbank:analyste de systemes:50801718"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "DMC Engineering",
-   "hours_open": 90.3,
-   "title": "Entry Level Software Engineer",
-   "uid": "simplify:listings:f3c4d84c-6ead-4417-86b1-e5953aa9f0c5"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "PlanetArt",
-   "hours_open": 75.0,
-   "title": "Cloud Infrastructure Engineer",
-   "uid": "workable:planetart:539019225B"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Motorola Solutions",
-   "hours_open": 164.2,
-   "title": "Entry Level Software Engineer",
-   "uid": "simplify:listings:0a855998-684d-45b9-b758-0d97699ddf03"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Thorlabs",
-   "hours_open": 147.8,
-   "title": "Analytics Engineer I",
-   "uid": "workable:thorlabs:40BC2A67B2"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Validus Risk Management",
-   "hours_open": 595.0,
-   "title": "Corporate IT Engineer",
-   "uid": "workable:validus-risk-management:33801519BA"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Validus Risk Management",
-   "hours_open": 2470.0,
-   "title": "Full Stack Software Engineer (Python)",
-   "uid": "workable:validus-risk-management:F81DD0E33E"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Validus Risk Management",
-   "hours_open": 1163.1,
-   "title": "Python Developer",
-   "uid": "workable:validus-risk-management:FED5BD6280"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "RAVE Aerospace LLC",
-   "hours_open": 147.8,
-   "title": "Intern - Software Engineering",
-   "uid": "workable:raveaerospace:0BCE5B00A6"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "RAVE Aerospace LLC",
-   "hours_open": 147.8,
-   "title": "Intern - Software Engineering (Test Automation)",
-   "uid": "workable:raveaerospace:CB75F1E391"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Third Wave Systems",
-   "hours_open": 147.8,
-   "title": "Software Development Engineer",
-   "uid": "workable:third-wave-systems:CA3B53B825"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Raydar",
-   "hours_open": 278.6,
-   "title": "Legal Solutions Consultant",
-   "uid": "workable:raydar:A23B8712F2"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Valsoft Corporation",
-   "hours_open": 278.6,
-   "title": "Systems & Cloud Administrator (AWS)",
-   "uid": "workable:valsoft-corp:F9614BA011"
-  },
-  {
    "closed_at": 1797371815,
    "company": "Persimmons",
    "hours_open": 278.6,
@@ -5599,8 +5445,162 @@
    "hours_open": 2550.9,
    "title": "Intern 2027- Software Engineer",
    "uid": "workday:lplfinancial.wd1/university:Summer-Intern-2027--Software-Engineer_R-052921"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "INFOYA",
+   "hours_open": 43.6,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:50935564"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "EMONSTER SOLUTIONS LTD.",
+   "hours_open": 63.0,
+   "title": "software developer",
+   "uid": "jobbank:junior programmer:50934642"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "Astra North Infoteck Inc.",
+   "hours_open": 85.9,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:50928727"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "360insights",
+   "hours_open": 1391.7,
+   "title": "Platform Data Engineer",
+   "uid": "rippling:360insights:d438293b-0e49-43c8-809b-0f35da708d07"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "Infleqtion",
+   "hours_open": 72.5,
+   "title": "Summer 2027 Software Engineering Intern",
+   "uid": "workable:coldquanta:C9C9A6A200"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "Infleqtion",
+   "hours_open": 72.5,
+   "title": "Summer 2027 Test Automation Engineering Intern",
+   "uid": "workable:coldquanta:22DA2E4F8D"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "nvidia",
+   "hours_open": 1663.3,
+   "title": "ASIC Clocks Verification Engineer - New College Grad 2026",
+   "uid": "workday:nvidia.wd5/NVIDIAExternalCareerSite:ASIC-Clocks-Verification-Engineer---New-College-Grad-2026_JR2027579"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "Amazon",
+   "hours_open": 180.0,
+   "title": "Software Development Engineer, AWS Quick",
+   "uid": "amazon:amazon:10626380"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "Amazon",
+   "hours_open": 52.2,
+   "title": "Software Development Engineer, AWS Elastic Disaster Recovery",
+   "uid": "amazon:amazon:10626887"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "Amazon",
+   "hours_open": 157.8,
+   "title": "Software Development Engineer, AI/ML, AWS Neuron, Model Inference",
+   "uid": "amazon:amazon:10627458"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "Amazon",
+   "hours_open": 189.9,
+   "title": "Software Development Engineer, AWS Simple Storage Service, S3 ",
+   "uid": "amazon:amazon:10626449"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "Amazon",
+   "hours_open": 216.7,
+   "title": "Software Development Engineer, Amazon MSK",
+   "uid": "amazon:amazon:10624803"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "Amazon",
+   "hours_open": 53.2,
+   "title": "Software Development Engineer, Kiro",
+   "uid": "amazon:amazon:10630465"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "Amazon",
+   "hours_open": 96.8,
+   "title": "Software Development Engineer, CloudTrail ",
+   "uid": "amazon:amazon:10628771"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "Amazon",
+   "hours_open": 236.7,
+   "title": "Software Development Engineer, Brand Measurement",
+   "uid": "amazon:amazon:10623976"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "andurilindustries",
+   "hours_open": 684.0,
+   "title": "2027 New Grad Information Security Engineer",
+   "uid": "greenhouse:andurilindustries:5270839007"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "CDK Global",
+   "hours_open": 684.0,
+   "title": "Associate Software Engineer",
+   "uid": "simplify:listings:5661c34a-0210-43e8-97dd-734c341fa13c"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "Infleqtion",
+   "hours_open": 2549.3,
+   "title": "Quantum Software Engineer - QEC",
+   "uid": "workable:coldquanta:FD59935B99"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "Boeing",
+   "hours_open": 1102.5,
+   "title": "Entry Level Design and Analysis Engineer - Support Equipt Design, Elect",
+   "uid": "simplify:listings:67e50615-aefb-42db-9faa-45a6f990591b"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "Infleqtion",
+   "hours_open": 2549.3,
+   "title": "Quantum Software Engineer - Quantum Error Correction (QEC)",
+   "uid": "workable:coldquanta:870912B832"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "andurilindustries",
+   "hours_open": 2547.8,
+   "title": "Mission Software Engineer, EW",
+   "uid": "greenhouse:andurilindustries:5161108007"
+  },
+  {
+   "closed_at": 1797632995,
+   "company": "Amazon",
+   "hours_open": 96.8,
+   "title": "Software Development Engineer, Central Tracking OTA",
+   "uid": "amazon:amazon:10628145"
   }
  ],
- "count": 811,
- "updated_at": 1797625899
+ "count": 822,
+ "updated_at": 1797632995
 }
