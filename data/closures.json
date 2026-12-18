@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797371815,
-   "company": "Persimmons",
-   "hours_open": 278.6,
-   "title": "Silicon Design Engineer, New Grad (AI-Driven)",
-   "uid": "workable:persimmons-ai:36B8626D97"
-  },
-  {
-   "closed_at": 1797371815,
    "company": "Sword Group",
    "hours_open": 278.6,
    "title": "Junior Systems Engineer",
@@ -5599,8 +5592,15 @@
    "hours_open": 96.8,
    "title": "Software Development Engineer, Central Tracking OTA",
    "uid": "amazon:amazon:10628145"
+  },
+  {
+   "closed_at": 1797633740,
+   "company": "Métis Nation British Columbia",
+   "hours_open": 321.9,
+   "title": "systems security analyst",
+   "uid": "jobbank:infrastructure analyst:50853134"
   }
  ],
- "count": 822,
- "updated_at": 1797632995
+ "count": 801,
+ "updated_at": 1797633740
 }
