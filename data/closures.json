@@ -2,34 +2,6 @@
  "closed": [
   {
    "closed_at": 1797371815,
-   "company": "Saalex",
-   "hours_open": 2175.6,
-   "title": "System Administrator I",
-   "uid": "workable:saalex:E0F617B2F4"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Saalex",
-   "hours_open": 2175.6,
-   "title": "Systems Engineer I",
-   "uid": "workable:saalex:245BFB87D7"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "andurilindustries",
-   "hours_open": 2475.3,
-   "title": "Software Engineer, Generalist",
-   "uid": "greenhouse:andurilindustries:5009117007"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "andurilindustries",
-   "hours_open": 1013.3,
-   "title": "Software Engineer, Robotics",
-   "uid": "greenhouse:andurilindustries:4959625007"
-  },
-  {
-   "closed_at": 1797371815,
    "company": "Amazon",
    "hours_open": 144.2,
    "title": "Software Dev Engineer, Developer Experience",
@@ -5599,8 +5571,36 @@
    "hours_open": 157.8,
    "title": "New Grad Engineer I - Summer 2027",
    "uid": "workday:hntb.wd5/hntb_university_careers:New-Grad-Engineer-I---Summer-2027_R-32453"
+  },
+  {
+   "closed_at": 1797717532,
+   "company": "ncratleos",
+   "hours_open": 47.5,
+   "title": "Junior Software Engineer - Belgrade, Serbia",
+   "uid": "workday:ncratleos.wd1/ext_non_usalteos:PS-SW-Engineer-I_R1153942"
+  },
+  {
+   "closed_at": 1797717532,
+   "company": "reddit",
+   "hours_open": 1563.0,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
+  },
+  {
+   "closed_at": 1797717532,
+   "company": "ncratleos",
+   "hours_open": 678.4,
+   "title": "Software Engineering Internship",
+   "uid": "workday:ncratleos.wd1/ext_non_usalteos:Software-Engineering-Internship_R1154942"
+  },
+  {
+   "closed_at": 1797717532,
+   "company": "ncratleos",
+   "hours_open": 47.5,
+   "title": "Customer Engineer",
+   "uid": "workday:ncratleos.wd1/ext_non_usalteos:Customer-Engineer_R1154832"
   }
  ],
- "count": 805,
- "updated_at": 1797716759
+ "count": 804,
+ "updated_at": 1797717532
 }
