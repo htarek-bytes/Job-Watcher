@@ -2,125 +2,6 @@
  "closed": [
   {
    "closed_at": 1797371815,
-   "company": "Sigma Defense",
-   "hours_open": 147.8,
-   "title": "1797 - Systems Engineer",
-   "uid": "workable:sigmadefense:9FF576A85E"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Sigma Defense",
-   "hours_open": 147.8,
-   "title": "1799 - Information Systems Security Officer (ISSO)",
-   "uid": "workable:sigmadefense:C4CB09992F"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "andurilindustries",
-   "hours_open": 291.6,
-   "title": "Optical Hardware Test Engineer",
-   "uid": "greenhouse:andurilindustries:5315990007"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "accenturefederalservices",
-   "hours_open": 300.0,
-   "title": "Corporate Quality Engineer",
-   "uid": "greenhouse:accenturefederalservices:4733440006"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Prosync",
-   "hours_open": 278.6,
-   "title": "Computer Systems Security Specialist I",
-   "uid": "workable:prosync:05D82476A2"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Thorlabs",
-   "hours_open": 1610.9,
-   "title": "Photonics Solutions Engineer I",
-   "uid": "workable:thorlabs:FE2FDA5C4A"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "andurilindustries",
-   "hours_open": 611.5,
-   "title": "Laser Test Engineer",
-   "uid": "greenhouse:andurilindustries:5301996007"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "andurilindustries",
-   "hours_open": 611.5,
-   "title": "Hardware Test Engineer",
-   "uid": "greenhouse:andurilindustries:5301994007"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Saalex",
-   "hours_open": 595.3,
-   "title": "Journeyman Server and Computer Systems Administrator",
-   "uid": "workable:saalex:4279001DD1"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "grvty",
-   "hours_open": 100.8,
-   "title": "Personnel Security Administrator ",
-   "uid": "greenhouse:grvty:4511158009"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Saalex",
-   "hours_open": 595.3,
-   "title": "Communications Engineer",
-   "uid": "workable:saalex:12C538C816"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Saalex",
-   "hours_open": 595.3,
-   "title": "Junior Mission Planning Engineer",
-   "uid": "workable:saalex:27F142BCA3"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "andurilindustries",
-   "hours_open": 291.6,
-   "title": "Electrical Test Engineer",
-   "uid": "greenhouse:andurilindustries:5315992007"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Prosync",
-   "hours_open": 1271.7,
-   "title": "Security Specialist I",
-   "uid": "workable:prosync:C4B9BAE615"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Raydar",
-   "hours_open": 595.3,
-   "title": "Front End Software Engineer",
-   "uid": "workable:raydar:919183586C"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Prosync",
-   "hours_open": 595.3,
-   "title": "System OR Software Engineer I",
-   "uid": "workable:prosync:D688809AE6"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Prosync",
-   "hours_open": 1271.7,
-   "title": "Security Specialist - International (Mid-level)",
-   "uid": "workable:prosync:7BB8C14DF0"
-  },
-  {
-   "closed_at": 1797371815,
    "company": "Prosync",
    "hours_open": 1271.7,
    "title": "Security Specialist - Operations (Junior-level)",
@@ -5599,8 +5480,127 @@
    "hours_open": 1092.5,
    "title": "Quant Data Engineer-",
    "uid": "workable:bestex-research:A67145866A"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "newsbreak",
+   "hours_open": 255.8,
+   "title": "Data Infra Engineer, New Grad",
+   "uid": "greenhouse:newsbreak:4735080006"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "homedepot",
+   "hours_open": 2564.2,
+   "title": "2027 Summer Internship - Software Engineering",
+   "uid": "workday:homedepot.wd5/careerdepot:XMLNAME-2027-Summer-Internship---Software-Engineering_Req191937"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "ilitch",
+   "hours_open": 74.3,
+   "title": "Applied AI Engineer I",
+   "uid": "workday:ilitch.wd5/lc:Applied-AI-Engineer-I_R9639"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "iff",
+   "hours_open": 74.3,
+   "title": "Intern Engineer",
+   "uid": "workday:iff.wd5/IFF_Careers:Intern-Engineer_R22904"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "hp",
+   "hours_open": 74.3,
+   "title": "Presales Technical Consultant",
+   "uid": "workday:hp.wd5/EXTEU-AC-CareerSite:Presales-Technical-Consultant_JET0275"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "reddit",
+   "hours_open": 1529.8,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "icf",
+   "hours_open": 1929.1,
+   "title": "2027 Summer Intern, AI Engineer (Master's Degree, Reston, VA)",
+   "uid": "workday:icf.wd5/icfexternal_career_site:XMLNAME-2027-Summer-Intern--AI-Engineer--Reston--VA-_R2603312-1"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "hpe",
+   "hours_open": 1248.7,
+   "title": "Pre-Sales Graduate",
+   "uid": "workday:hpe.wd5/jobsathpe:Pre-Sales-Graduate_1216735"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "PlanetArt",
+   "hours_open": 1292.3,
+   "title": "Application Security Analyst",
+   "uid": "workable:planetart:9E9E9517F0"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "PlanetArt",
+   "hours_open": 1292.3,
+   "title": "Network Security Engineer",
+   "uid": "workable:planetart:1383602442"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "Raydar",
+   "hours_open": 370.2,
+   "title": "Founding Product Engineer",
+   "uid": "workable:raydar:82A3C193BF"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "Raydar",
+   "hours_open": 1210.5,
+   "title": "Customer Solutions Engineer",
+   "uid": "workable:raydar:04415405EB"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "Raydar",
+   "hours_open": 1210.5,
+   "title": "Mechanical Design Engineer",
+   "uid": "workable:raydar:EA6F4B321E"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "Fuku",
+   "hours_open": 1211.9,
+   "title": "Sales Engineer",
+   "uid": "workable:fuku:7CF66DC399"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "Raydar",
+   "hours_open": 540.8,
+   "title": "Full-Stack Software Engineer",
+   "uid": "workable:raydar:C5B14BACAC"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "Fuku",
+   "hours_open": 686.9,
+   "title": "Project Engineer/C&S Engineer/Architectural Coordinator",
+   "uid": "workable:fuku:009F14FE17"
+  },
+  {
+   "closed_at": 1797701609,
+   "company": "Raydar",
+   "hours_open": 1169.6,
+   "title": "Frontend Software Engineer",
+   "uid": "workable:raydar:F604A9FFC7"
   }
  ],
- "count": 803,
- "updated_at": 1797691477
+ "count": 817,
+ "updated_at": 1797701611
 }
