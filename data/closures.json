@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1797371815,
-   "company": "Raydar",
-   "hours_open": 595.3,
-   "title": "Mid-Level Software Engineer",
-   "uid": "workable:raydar:DB5879849A"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Raydar",
-   "hours_open": 1118.9,
-   "title": "Founding Engineer, AI Platform",
-   "uid": "workable:raydar:57DDF59C05"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Raydar",
-   "hours_open": 1118.9,
-   "title": "Full-Stack Engineer (Backend-Focused)",
-   "uid": "workable:raydar:8269ABB98C"
-  },
-  {
-   "closed_at": 1797371815,
    "company": "Saalex",
    "hours_open": 75.0,
    "title": "Systems Administrator",
@@ -5599,8 +5578,29 @@
    "hours_open": 1370.7,
    "title": "Associate Software Engineer",
    "uid": "simplify:listings:2254ac53-779c-4e35-af27-c955600704ba"
+  },
+  {
+   "closed_at": 1797685879,
+   "company": "Analyst Technical Solutions",
+   "hours_open": 143.2,
+   "title": "server administrator",
+   "uid": "jobbank:infrastructure analyst:50917840"
+  },
+  {
+   "closed_at": 1797685879,
+   "company": "Mercor",
+   "hours_open": 111.5,
+   "title": "server administrator",
+   "uid": "jobbank:infrastructure analyst:50918013"
+  },
+  {
+   "closed_at": 1797685879,
+   "company": "reddit",
+   "hours_open": 1525.4,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
   }
  ],
- "count": 805,
- "updated_at": 1797685203
+ "count": 803,
+ "updated_at": 1797685879
 }
