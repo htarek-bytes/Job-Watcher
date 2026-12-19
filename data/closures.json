@@ -2,6 +2,34 @@
  "closed": [
   {
    "closed_at": 1797371815,
+   "company": "Raydar",
+   "hours_open": 1118.9,
+   "title": "Legal Engineer",
+   "uid": "workable:raydar:4ED104DB6C"
+  },
+  {
+   "closed_at": 1797371815,
+   "company": "RainFocus",
+   "hours_open": 1174.8,
+   "title": "Junior UI Developer",
+   "uid": "simplify:listings:40f1cb6d-ba5b-4991-8b2a-dd09c54f239a"
+  },
+  {
+   "closed_at": 1797371815,
+   "company": "Trexquant Investment",
+   "hours_open": 1183.3,
+   "title": "C++ Software Engineer - Market Data Infrastructure (USA)",
+   "uid": "workable:trexquant:266CDF40FD"
+  },
+  {
+   "closed_at": 1797371815,
+   "company": "PlanetArt",
+   "hours_open": 1200.7,
+   "title": "Application Security Analyst",
+   "uid": "workable:planetart:9E9E9517F0"
+  },
+  {
+   "closed_at": 1797371815,
    "company": "PlanetArt",
    "hours_open": 1200.7,
    "title": "Network Security Engineer",
@@ -305,7 +333,7 @@
    "closed_at": 1797371815,
    "company": "Valsoft Corporation",
    "hours_open": 595.0,
-   "title": "Développeur en IA - Québec | AI Developer - Quebec",
+   "title": "D\u00e9veloppeur en IA - Qu\u00e9bec | AI Developer - Quebec",
    "uid": "workable:valsoft-corp:8733CEF690"
   },
   {
@@ -739,7 +767,7 @@
    "closed_at": 1797371815,
    "company": "RTX",
    "hours_open": 1735.7,
-   "title": "Receiver – Exciter - & Processing Architecture Software Engineer I",
+   "title": "Receiver \u2013 Exciter - & Processing Architecture Software Engineer I",
    "uid": "simplify:listings:f4abd014-83a4-4f62-b404-1fe28a2f422a"
   },
   {
@@ -914,14 +942,14 @@
    "closed_at": 1797393439,
    "company": "generalmotors",
    "hours_open": 2486.4,
-   "title": "2027 Co-Op – Manufacturing Controls Engineer",
+   "title": "2027 Co-Op \u2013 Manufacturing Controls Engineer",
    "uid": "workday:generalmotors.wd5/Careers_GM:XMLNAME-2027-Co-Op---Manufacturing-Controls-Engineer_JR-202618863"
   },
   {
    "closed_at": 1797393439,
    "company": "generalmotors",
    "hours_open": 2486.4,
-   "title": "2027 Co-Op Student – Manufacturing Quality Engineer",
+   "title": "2027 Co-Op Student \u2013 Manufacturing Quality Engineer",
    "uid": "workday:generalmotors.wd5/Careers_GM:XMLNAME-2027-Co-Op-Student---Manufacturing-Quality-Engineer_JR-202619309"
   },
   {
@@ -1677,7 +1705,7 @@
    "closed_at": 1797434208,
    "company": "rfcuny",
    "hours_open": 1285.6,
-   "title": "Technology Solutions Engineer ",
+   "title": "Technology Solutions Engineer\u202f",
    "uid": "workday:rfcuny.wd108/RFCUNY:Technology-Solutions-Engineer-_JR5066"
   },
   {
@@ -1985,7 +2013,7 @@
    "closed_at": 1797445193,
    "company": "NVIDIA",
    "hours_open": 2534.0,
-   "title": "DFT Engineer – New College Grad",
+   "title": "DFT Engineer \u2013 New College Grad",
    "uid": "simplify:listings:69fae8a8-fe9d-4a65-ac46-321fd29f3a4a"
   },
   {
@@ -2601,7 +2629,7 @@
    "closed_at": 1797469659,
    "company": "trm-labs",
    "hours_open": 2521.1,
-   "title": "University Grad – Product Engineer (2026-2027) - Los Angeles or San Francisco",
+   "title": "University Grad \u2013 Product Engineer (2026-2027) - Los Angeles or San Francisco",
    "uid": "ashby:trm-labs:0b8546c0-39ba-44db-aba5-3425bcb2e68d"
   },
   {
@@ -3084,21 +3112,21 @@
    "closed_at": 1797514175,
    "company": "General Dynamics Missions System International",
    "hours_open": 528.0,
-   "title": "Junior – Intermediate Embedded Software Developer",
+   "title": "Junior \u2013 Intermediate Embedded Software Developer",
    "uid": "smartrecruiters:GDMSI:744000163460374"
   },
   {
    "closed_at": 1797515120,
    "company": "Sopra Steria",
    "hours_open": 45.7,
-   "title": "CSIRT L3 Relay – Coordinateur·trice Opérationnel·le Cybersécurité",
+   "title": "CSIRT L3 Relay \u2013 Coordinateur\u00b7trice Op\u00e9rationnel\u00b7le Cybers\u00e9curit\u00e9",
    "uid": "smartrecruiters:SopraSteria1:744000167047019"
   },
   {
    "closed_at": 1797515120,
    "company": "Sopra Steria",
    "hours_open": 45.7,
-   "title": "Spécialiste DevOps junior (AWS / Terraform) – secteur aéronautique",
+   "title": "Sp\u00e9cialiste DevOps junior (AWS / Terraform) \u2013 secteur a\u00e9ronautique",
    "uid": "smartrecruiters:SopraSteria1:744000166950466"
   },
   {
@@ -3364,7 +3392,7 @@
    "closed_at": 1797522953,
    "company": "BRP",
    "hours_open": 13.0,
-   "title": "Auditrice ou auditeur, Cybersécurité des véhicules",
+   "title": "Auditrice ou auditeur, Cybers\u00e9curit\u00e9 des v\u00e9hicules",
    "uid": "jobillico:analyste cybersecurite:17576718"
   },
   {
@@ -3385,7 +3413,7 @@
    "closed_at": 1797522953,
    "company": "accenture",
    "hours_open": 36.0,
-   "title": "Front-end Developer Intern – Sitecore & AI Academy",
+   "title": "Front-end Developer Intern \u2013 Sitecore & AI Academy",
    "uid": "workday:accenture.wd103/AvanadeCareers:Front-end-Developer-Intern---Sitecore---AI-Academy_R00371685-1"
   },
   {
@@ -4216,7 +4244,7 @@
   },
   {
    "closed_at": 1797578139,
-   "company": "Ville de Québec",
+   "company": "Ville de Qu\u00e9bec",
    "hours_open": 668.8,
    "title": "programmer analyst",
    "uid": "jobbank:junior programmer:50758427"
@@ -4461,7 +4489,7 @@
   },
   {
    "closed_at": 1797584721,
-   "company": "Métis Nation British Columbia",
+   "company": "M\u00e9tis Nation British Columbia",
    "hours_open": 308.3,
    "title": "systems security analyst",
    "uid": "jobbank:infrastructure analyst:50853134"
@@ -4498,7 +4526,7 @@
    "closed_at": 1797588413,
    "company": "AECOM",
    "hours_open": 23.8,
-   "title": "Junior Engineer - Bridges & Structures / Asystent (-tka) Projektanta Mostów i Konstrukcji",
+   "title": "Junior Engineer - Bridges & Structures / Asystent (-tka) Projektanta Most\u00f3w i Konstrukcji",
    "uid": "smartrecruiters:AECOM2:744000167608349"
   },
   {
@@ -4666,7 +4694,7 @@
    "closed_at": 1797602462,
    "company": "General Dynamics Missions System International",
    "hours_open": 2227.6,
-   "title": "Junior System Integration – Qualification & Verification Engineer",
+   "title": "Junior System Integration \u2013 Qualification & Verification Engineer",
    "uid": "smartrecruiters:GDMSI:744000149889730"
   },
   {
@@ -4750,7 +4778,7 @@
    "closed_at": 1797619586,
    "company": "mirego",
    "hours_open": 98.3,
-   "title": "Développeur(euse) logiciel Back-End/DevOps",
+   "title": "D\u00e9veloppeur(euse) logiciel Back-End/DevOps",
    "uid": "lever:mirego:8cbe740c-fda4-40ce-95ad-eea6cfb64dd6"
   },
   {
@@ -5245,7 +5273,7 @@
   },
   {
    "closed_at": 1797633740,
-   "company": "Métis Nation British Columbia",
+   "company": "M\u00e9tis Nation British Columbia",
    "hours_open": 321.9,
    "title": "systems security analyst",
    "uid": "jobbank:infrastructure analyst:50853134"
@@ -5392,7 +5420,7 @@
   },
   {
    "closed_at": 1797637892,
-   "company": "S.S.P. TÉLÉCOM",
+   "company": "S.S.P. T\u00c9L\u00c9COM",
    "hours_open": 505.0,
    "title": "technician, telecommunications",
    "uid": "jobbank:telecommunications analyst:50814070"
@@ -5552,6 +5580,27 @@
    "uid": "jobbank:information systems analyst:50302902"
   },
   {
+   "closed_at": 1797648319,
+   "company": "Amazon",
+   "hours_open": 194.2,
+   "title": "Software Development Engineer, CoRe Relations",
+   "uid": "amazon:amazon:10626419"
+  },
+  {
+   "closed_at": 1797648319,
+   "company": "NVIDIA",
+   "hours_open": 1176.4,
+   "title": "ASIC Design Engineer New Grad",
+   "uid": "simplify:listings:896852cc-417e-4bba-ba7f-1e1cb726008d"
+  },
+  {
+   "closed_at": 1797648319,
+   "company": "Amazon",
+   "hours_open": 198.4,
+   "title": "Software Development Engineer, Guidance Navigation and Control Software and Propulsion",
+   "uid": "amazon:amazon:10626058"
+  },
+  {
    "closed_at": 1797648427,
    "company": "Analyst Technical Solutions",
    "hours_open": 132.8,
@@ -5600,7 +5649,5 @@
    "title": "Software Development Engineer, Guidance Navigation and Control Software and Propulsion",
    "uid": "amazon:amazon:10626058"
   }
- ],
- "count": 807,
- "updated_at": 1797648427
+ ]
 }
