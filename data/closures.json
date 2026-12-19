@@ -1,13 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797371815,
-   "company": "Amazon",
-   "hours_open": 144.2,
-   "title": "Software Dev Engineer, Developer Experience",
-   "uid": "amazon:amazon:10624883"
-  },
-  {
    "closed_at": 1797393439,
    "company": "Pekin Insurance",
    "hours_open": 25.6,
@@ -5599,8 +5592,15 @@
    "hours_open": 47.5,
    "title": "Customer Engineer",
    "uid": "workday:ncratleos.wd1/ext_non_usalteos:Customer-Engineer_R1154832"
+  },
+  {
+   "closed_at": 1797723120,
+   "company": "salesforce",
+   "hours_open": 2279.2,
+   "title": "Business Development Associate, Early Career",
+   "uid": "workday:salesforce.wd12/External_Career_Site:Business-Development-Associate_JR347430-1"
   }
  ],
- "count": 800,
- "updated_at": 1797722671
+ "count": 801,
+ "updated_at": 1797723120
 }
