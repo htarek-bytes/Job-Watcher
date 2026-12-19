@@ -2,62 +2,6 @@
  "closed": [
   {
    "closed_at": 1797371815,
-   "company": "TMEIC Corporation Americas",
-   "hours_open": 1504.7,
-   "title": "Power Electronics Test Engineer (EE26098)",
-   "uid": "workable:tmeic-corporation-americas:74A0C7A0A9"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "TMEIC Corporation Americas",
-   "hours_open": 1504.7,
-   "title": "Power Electronics Test Engineer (EE26097)",
-   "uid": "workable:tmeic-corporation-americas:72010D9F81"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Solirius Reply",
-   "hours_open": 2470.5,
-   "title": "Automation Engineer (Back End) - (Security Cleared)",
-   "uid": "workable:solirius-consulting-1:AAE044648F"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "TMEIC Corporation Americas",
-   "hours_open": 1504.7,
-   "title": "Development Engineer - System Development (EE26090)",
-   "uid": "workable:tmeic-corporation-americas:3B551A9D52"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Raydar",
-   "hours_open": 147.8,
-   "title": "Product Engineer",
-   "uid": "workable:raydar:C209169389"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "TMEIC Corporation Americas",
-   "hours_open": 1504.7,
-   "title": "Intern - Engineer (Spring2027) IS (ET26080)",
-   "uid": "workable:tmeic-corporation-americas:532EE44DFB"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Trexquant Investment",
-   "hours_open": 2470.0,
-   "title": "Python Engineer- Trade Operations (USA)",
-   "uid": "workable:trexquant:F508325449"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Raydar",
-   "hours_open": 1118.9,
-   "title": "Site Reliability Engineer (SRE)",
-   "uid": "workable:raydar:6506215DCB"
-  },
-  {
-   "closed_at": 1797371815,
    "company": "RAVE Aerospace LLC",
    "hours_open": 975.4,
    "title": "Systems Engineer, Connectivity Sustaining",
@@ -5599,8 +5543,64 @@
    "hours_open": 1485.2,
    "title": "information systems analyst - computer systems",
    "uid": "jobbank:information systems analyst:50302902"
+  },
+  {
+   "closed_at": 1797663929,
+   "company": "trovebrands",
+   "hours_open": 1575.6,
+   "title": "Packaging Engineer",
+   "uid": "greenhouse:trovebrands:4398050009"
+  },
+  {
+   "closed_at": 1797663929,
+   "company": "reddit",
+   "hours_open": 1519.3,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
+  },
+  {
+   "closed_at": 1797663929,
+   "company": "toshibaglobalcommercesolutions",
+   "hours_open": 1271.0,
+   "title": "Mobile Developer- FLEX/ CONTRACT",
+   "uid": "greenhouse:toshibaglobalcommercesolutions:5272973007"
+  },
+  {
+   "closed_at": 1797663929,
+   "company": "spacex",
+   "hours_open": 2558.1,
+   "title": "AMS Verification Engineer (RFIC Engineering)",
+   "uid": "greenhouse:spacex:8742411002"
+  },
+  {
+   "closed_at": 1797663929,
+   "company": "spacex",
+   "hours_open": 2558.1,
+   "title": "Full Stack Software Engineer, Operations Software (Starlink) ",
+   "uid": "greenhouse:spacex:8722645002"
+  },
+  {
+   "closed_at": 1797663929,
+   "company": "spacex",
+   "hours_open": 2555.2,
+   "title": "Security Software Engineer (Starlink)",
+   "uid": "greenhouse:spacex:8719860002"
+  },
+  {
+   "closed_at": 1797663929,
+   "company": "spacex",
+   "hours_open": 2558.1,
+   "title": "IT Operations Engineer",
+   "uid": "greenhouse:spacex:8684618002"
+  },
+  {
+   "closed_at": 1797663929,
+   "company": "spacex",
+   "hours_open": 2558.1,
+   "title": "EDA Engineer (RFIC Engineering)",
+   "uid": "greenhouse:spacex:8632982002"
   }
  ],
- "count": 805,
- "updated_at": 1797663743
+ "count": 808,
+ "updated_at": 1797663929
 }
