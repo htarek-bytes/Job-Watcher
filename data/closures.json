@@ -2,76 +2,6 @@
  "closed": [
   {
    "closed_at": 1797371815,
-   "company": "Prosync",
-   "hours_open": 1271.7,
-   "title": "Security Specialist - Industrial (Mid-level)",
-   "uid": "workable:prosync:5AEB5917D0"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "SciTec",
-   "hours_open": 2199.3,
-   "title": "Software Security Engineer",
-   "uid": "workable:scitec:F09ABB200B"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "SciTec",
-   "hours_open": 1365.3,
-   "title": "PKI and Certificate Lifecycle Engineer (Clearance Required)",
-   "uid": "workable:scitec:DEAB60B853"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "SciTec",
-   "hours_open": 1320.1,
-   "title": "Aerospace Systems Engineer",
-   "uid": "workable:scitec:493795F6E0"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "SciTec",
-   "hours_open": 1365.3,
-   "title": "Platform Software Engineer",
-   "uid": "workable:scitec:3DAB79A03D"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Raydar",
-   "hours_open": 1078.0,
-   "title": "Frontend Software Engineer",
-   "uid": "workable:raydar:F604A9FFC7"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Saalex",
-   "hours_open": 1823.3,
-   "title": "Journeyman Software Developer",
-   "uid": "workable:saalex:ABC5ECA0D9"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "accenturefederalservices",
-   "hours_open": 1943.9,
-   "title": "Information System Security Engineer (ISSE)",
-   "uid": "greenhouse:accenturefederalservices:4716108006"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "SciTec",
-   "hours_open": 527.2,
-   "title": "Test Automation Engineer",
-   "uid": "workable:scitec:04549F76AB"
-  },
-  {
-   "closed_at": 1797371815,
-   "company": "Thorlabs",
-   "hours_open": 2129.0,
-   "title": "Test Engineer",
-   "uid": "workable:thorlabs:8D3F0A0DE3"
-  },
-  {
-   "closed_at": 1797371815,
    "company": "RTX",
    "hours_open": 1735.7,
    "title": "Receiver – Exciter - & Processing Architecture Software Engineer I",
@@ -5599,8 +5529,78 @@
    "hours_open": 23.9,
    "title": "Software Engineering Intern",
    "uid": "workday:copart.wd12/copart:Software-Engineering-Intern_JR109689"
+  },
+  {
+   "closed_at": 1797712206,
+   "company": "thomsonreuters",
+   "hours_open": 72.8,
+   "title": "Pre-Sales Legal Engineer - GLLF",
+   "uid": "workday:thomsonreuters.wd5/External_Career_Site:Pre-Sales-Legal-Engineer---GLLF_JREQ206583"
+  },
+  {
+   "closed_at": 1797712206,
+   "company": "Astra North Infoteck Inc.",
+   "hours_open": 107.9,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:50928727"
+  },
+  {
+   "closed_at": 1797712206,
+   "company": "strongtie",
+   "hours_open": 148.5,
+   "title": "Associate Equipment Software Engineer (Early Career / New Graduate)",
+   "uid": "workday:strongtie.wd1/External:Equipment-Software-Engineer_R8127"
+  },
+  {
+   "closed_at": 1797712206,
+   "company": "thrivent",
+   "hours_open": 568.0,
+   "title": "Associate Engineer - QA, Thrivent Asset Management",
+   "uid": "workday:thrivent.wd5/external:Associate-Engineer---QA--Thrivent-Asset-Management_REQ-48353"
+  },
+  {
+   "closed_at": 1797712206,
+   "company": "finastra",
+   "hours_open": 49.3,
+   "title": "Pre-Sales Solution Consultant – Financial Messaging",
+   "uid": "workday:finastra.wd3/FINC:Pre-Sales-Solution-Consultant---Financial-Messaging_REQ1126_0038506"
+  },
+  {
+   "closed_at": 1797712206,
+   "company": "flir",
+   "hours_open": 2489.5,
+   "title": "Technical Sales Engineer – Early Career/Development Program",
+   "uid": "workday:flir.wd1/flircareers:Technical-Sales-Engineer---Early-Career-Development-Program_REQ32619"
+  },
+  {
+   "closed_at": 1797712206,
+   "company": "synnex",
+   "hours_open": 2592.9,
+   "title": "Test Engineer I",
+   "uid": "workday:synnex.wd5/hyvecareers:Test-Engineer-I_R51397"
+  },
+  {
+   "closed_at": 1797712206,
+   "company": "thrivent",
+   "hours_open": 1580.4,
+   "title": "IT Application Engineer Intern, Investments - Summer 2027",
+   "uid": "workday:thrivent.wd5/external:IT-Application-Engineer-Intern--Investments---Summer-2027_REQ-48511-2"
+  },
+  {
+   "closed_at": 1797712206,
+   "company": "transperfect",
+   "hours_open": 2451.4,
+   "title": "Junior QA Engineer",
+   "uid": "workday:transperfect.wd5/transperfect:Junior-QA-Engineer_R2025-244109"
+  },
+  {
+   "closed_at": 1797712206,
+   "company": "synnex",
+   "hours_open": 2592.9,
+   "title": "Power Design Engineer (New College Grad)",
+   "uid": "workday:synnex.wd5/hyvecareers:Electrical-Analysis-Engineer--New-Graduate_R54982"
   }
  ],
- "count": 804,
- "updated_at": 1797706567
+ "count": 810,
+ "updated_at": 1797712206
 }
