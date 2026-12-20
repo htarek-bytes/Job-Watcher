@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797393439,
-   "company": "k2spacecorporation",
-   "hours_open": 1738.9,
-   "title": "Propulsion Electrical Test Engineer",
-   "uid": "greenhouse:k2spacecorporation:5386564008"
-  },
-  {
-   "closed_at": 1797393439,
    "company": "accenturefederalservices",
    "hours_open": 366.2,
    "title": "Cloud Systems Administrator",
@@ -5599,8 +5592,15 @@
    "hours_open": 1989.7,
    "title": "Associate Software Engineer",
    "uid": "workday:boeing.wd1/EXTERNAL_CAREERS:Associate-Software-Engineer_JR2026511462-1"
+  },
+  {
+   "closed_at": 1797797497,
+   "company": "equiniti",
+   "hours_open": 48.9,
+   "title": "Junior Software Engineer",
+   "uid": "workday:equiniti.wd3/Opportunities:Senior-Software-Engineer_R16824-1"
   }
  ],
- "count": 826,
- "updated_at": 1797795539
+ "count": 801,
+ "updated_at": 1797797497
 }
