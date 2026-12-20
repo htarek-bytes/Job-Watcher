@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1797393439,
-   "company": "Entrust",
-   "hours_open": 123.4,
-   "title": "Software Developer 1",
-   "uid": "simplify:listings:ef3033ff-c283-4c79-bfd0-d7e52d324f92"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "Weekday AI",
-   "hours_open": 76.5,
-   "title": "Technical Sales Engineer (West) - WEGoT",
-   "uid": "workable:weekday-1:81079F370A"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "Life Fitness",
-   "hours_open": 153.8,
-   "title": "Software Engineer 1",
-   "uid": "simplify:listings:8a05a2a2-8257-405e-b7d8-99b6b13eb75c"
-  },
-  {
-   "closed_at": 1797393439,
    "company": "asml",
    "hours_open": 569.7,
    "title": "Internship-Field Service Engineer",
@@ -5599,8 +5578,29 @@
    "hours_open": 178.8,
    "title": "software developer",
    "uid": "jobbank:junior programmer:50847927"
+  },
+  {
+   "closed_at": 1797755086,
+   "company": "INFOYA",
+   "hours_open": 77.5,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:50935564"
+  },
+  {
+   "closed_at": 1797755086,
+   "company": "Astra North Infoteck Inc.",
+   "hours_open": 119.8,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:50928727"
+  },
+  {
+   "closed_at": 1797755086,
+   "company": "NewsBreak",
+   "hours_open": 2620.1,
+   "title": "Applied AI Engineer New Grad - Advertising Agents",
+   "uid": "simplify:listings:e3baf487-91f1-4382-825c-a0b8cbdd9ea8"
   }
  ],
- "count": 800,
- "updated_at": 1797753660
+ "count": 803,
+ "updated_at": 1797755086
 }
