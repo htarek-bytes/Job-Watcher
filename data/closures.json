@@ -2,34 +2,6 @@
  "closed": [
   {
    "closed_at": 1797393439,
-   "company": "Weekday AI",
-   "hours_open": 76.5,
-   "title": "SAP ABAP HR Payroll Developer",
-   "uid": "workable:weekday-1:C065B388B4"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "Weekday AI",
-   "hours_open": 76.5,
-   "title": "Technical Sales Engineer",
-   "uid": "workable:weekday-1:BA3F0F11AB"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "generalmotors",
-   "hours_open": 2486.4,
-   "title": "2027 Co-Op – Manufacturing Controls Engineer",
-   "uid": "workday:generalmotors.wd5/Careers_GM:XMLNAME-2027-Co-Op---Manufacturing-Controls-Engineer_JR-202618863"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "generalmotors",
-   "hours_open": 2486.4,
-   "title": "2027 Co-Op Student – Manufacturing Quality Engineer",
-   "uid": "workday:generalmotors.wd5/Careers_GM:XMLNAME-2027-Co-Op-Student---Manufacturing-Quality-Engineer_JR-202619309"
-  },
-  {
-   "closed_at": 1797393439,
    "company": "Entrust",
    "hours_open": 123.4,
    "title": "Software Developer 1",
@@ -5599,8 +5571,36 @@
    "hours_open": 1569.9,
    "title": "Machine Learning Engineer",
    "uid": "greenhouse:reddit:7131934"
+  },
+  {
+   "closed_at": 1797745521,
+   "company": "Eau Claire Partners Inc.",
+   "hours_open": 33.6,
+   "title": "full stack developer",
+   "uid": "jobbank:developpeur junior:50958173"
+  },
+  {
+   "closed_at": 1797745521,
+   "company": "EMONSTER SOLUTIONS LTD.",
+   "hours_open": 95.5,
+   "title": "software developer",
+   "uid": "jobbank:developpeur junior:50934642"
+  },
+  {
+   "closed_at": 1797745521,
+   "company": "reddit",
+   "hours_open": 1542.0,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
+  },
+  {
+   "closed_at": 1797745521,
+   "company": "Mosaic Smart Farm",
+   "hours_open": 178.8,
+   "title": "software developer",
+   "uid": "jobbank:junior programmer:50847927"
   }
  ],
- "count": 801,
- "updated_at": 1797742155
+ "count": 804,
+ "updated_at": 1797745521
 }
