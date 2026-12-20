@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1797414310,
-   "company": "jci",
-   "hours_open": 2207.3,
-   "title": "ACE Technical Sales - Fire Detection (Southeast)",
-   "uid": "workday:jci.wd5/JCI:ACE-Technical-Sales---Fire-Detection_WD30279390"
-  },
-  {
-   "closed_at": 1797414310,
-   "company": "hpe",
-   "hours_open": 1641.1,
-   "title": "Software Engineer Intern",
-   "uid": "workday:hpe.wd5/jobsathpe:Software-Engineer-Intern_1213625"
-  },
-  {
-   "closed_at": 1797414310,
-   "company": "hpe",
-   "hours_open": 1528.6,
-   "title": "Technical Sales Graduate",
-   "uid": "workday:hpe.wd5/acjobsite:Technical-Sales-Graduate_1213591"
-  },
-  {
-   "closed_at": 1797414310,
    "company": "hpe",
    "hours_open": 1168.9,
    "title": "Pre-Sales Graduate",
@@ -5599,8 +5578,29 @@
    "hours_open": 24.4,
    "title": "Test Automation Engineer I",
    "uid": "workday:labcorp.wd1/external:Test-Automation-Engineer-I_2642828"
+  },
+  {
+   "closed_at": 1797804835,
+   "company": "ngc",
+   "hours_open": 2303.2,
+   "title": "2027 Cyber Systems Engineer Intern - Roy UT",
+   "uid": "workday:ngc.wd1/Northrop_Grumman_External_Site:XMLNAME-2027-Cyber-Systems-Engineer-Intern---Roy-UT_R10249471"
+  },
+  {
+   "closed_at": 1797804835,
+   "company": "niagarawater",
+   "hours_open": 99.9,
+   "title": "Systems Development Engineer I",
+   "uid": "workday:niagarawater.wd5/niagara:Systems-Development-Engineer-I_R57494"
+  },
+  {
+   "closed_at": 1797804835,
+   "company": "reddit",
+   "hours_open": 1587.3,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
   }
  ],
- "count": 802,
- "updated_at": 1797804516
+ "count": 803,
+ "updated_at": 1797804836
 }
