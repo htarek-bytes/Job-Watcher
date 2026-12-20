@@ -3,13 +3,6 @@
   {
    "closed_at": 1797393439,
    "company": "aero",
-   "hours_open": 1034.1,
-   "title": "2027 Software Engineering Grad Intern",
-   "uid": "workday:aero.wd5/external:XMLNAME-2027-Software-Engineering-Grad-Intern_R017101"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "aero",
    "hours_open": 1325.2,
    "title": "2027 Embedded Software Engineering Grad Intern",
    "uid": "workday:aero.wd5/external:XMLNAME-2027-Embedded-Software-Engineering-Grad-Intern_R016950"
@@ -5599,8 +5592,15 @@
    "hours_open": 165.4,
    "title": "software developer",
    "uid": "jobbank:developpeur junior:50858806"
+  },
+  {
+   "closed_at": 1797776434,
+   "company": "Astra North Infoteck Inc.",
+   "hours_open": 125.8,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:50928727"
   }
  ],
  "count": 801,
- "updated_at": 1797765349
+ "updated_at": 1797776434
 }
