@@ -2,34 +2,6 @@
  "closed": [
   {
    "closed_at": 1797393439,
-   "company": "Workada",
-   "hours_open": 45.6,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50908388"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "giro",
-   "hours_open": 594.3,
-   "title": "Winter 2027 - Software Development Intern (Algorithms and Operations Research)",
-   "uid": "workday:giro.wd10/GIRO:Hiver-2027---Stagiaire-en-dveloppement-logiciel--Algorithmes-et-recherche-oprationnelle-_R-100000314"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "centricsoftware",
-   "hours_open": 1656.0,
-   "title": "PostgreSQL Database Administrator (Production DBA)",
-   "uid": "workday:centricsoftware.wd501/Centric:PostgreSQL-Database-Administrator--Production-DBA-_JR192"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "Viggle AI",
-   "hours_open": 1177.6,
-   "title": "Full-Stack Software Engineer New Grad - AI & 3D Creator Tools",
-   "uid": "simplify:listings:366fbb61-7a96-4f27-b9bd-bf5aa16fea31"
-  },
-  {
-   "closed_at": 1797393439,
    "company": "ebi",
    "hours_open": 562.6,
    "title": "Analytical Engineer Intern",
@@ -5599,8 +5571,36 @@
    "hours_open": 1387.4,
    "title": "Associate Software Engineer",
    "uid": "workday:ascensushr.wd1/ascensuscareers:Associate-Software-Engineer_R0021231"
+  },
+  {
+   "closed_at": 1797793076,
+   "company": "Adaptive Canada Technologies Inc",
+   "hours_open": 122.9,
+   "title": "electrical controls engineer",
+   "uid": "jobbank:control systems analyst:50929931"
+  },
+  {
+   "closed_at": 1797793076,
+   "company": "Sure Grip Hand Controls",
+   "hours_open": 122.9,
+   "title": "computer numerical control (CNC) programmer",
+   "uid": "jobbank:control systems analyst:50921106"
+  },
+  {
+   "closed_at": 1797793076,
+   "company": "centricsoftware",
+   "hours_open": 1767.0,
+   "title": "PostgreSQL Database Administrator (Production DBA)",
+   "uid": "workday:centricsoftware.wd501/Centric:PostgreSQL-Database-Administrator--Production-DBA-_JR192"
+  },
+  {
+   "closed_at": 1797793076,
+   "company": "compassion",
+   "hours_open": 673.6,
+   "title": "2027 Summer Internship - Data and Software Engineering",
+   "uid": "workday:compassion.wd5/compassioncareers:XMLNAME-2027-Summer-Internship---Data-and-Software-Engineering_R8840"
   }
  ],
- "count": 802,
- "updated_at": 1797792036
+ "count": 804,
+ "updated_at": 1797793076
 }
