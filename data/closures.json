@@ -1,139 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797393439,
-   "company": "accenturefederalservices",
-   "hours_open": 366.2,
-   "title": "Cloud Systems Administrator",
-   "uid": "greenhouse:accenturefederalservices:4732339006"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "ManTech",
-   "hours_open": 2519.6,
-   "title": "Software Engineer 1",
-   "uid": "simplify:listings:76c3f204-9af7-4adb-8e3a-577de865f6cf"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "Amazon",
-   "hours_open": 188.1,
-   "title": "Software Development Engineer, Amazon Leo e-commerce",
-   "uid": "amazon:amazon:10619560"
-  },
-  {
-   "closed_at": 1797401606,
-   "company": "Maarut",
-   "hours_open": 160.4,
-   "title": "programmer analyst",
-   "uid": "jobbank:junior programmer:50889789"
-  },
-  {
-   "closed_at": 1797401606,
-   "company": "Astra North Infoteck Inc.",
-   "hours_open": 2.3,
-   "title": "software developer",
-   "uid": "jobbank:developpeur junior:50929421"
-  },
-  {
-   "closed_at": 1797401606,
-   "company": "Spirit Omega Inc.",
-   "hours_open": 160.4,
-   "title": "information security analyst",
-   "uid": "jobbank:information security analyst:50889836"
-  },
-  {
-   "closed_at": 1797401606,
-   "company": "General Matter",
-   "hours_open": 2521.9,
-   "title": "Software Engineer New Grad",
-   "uid": "simplify:listings:2b8eaba7-6f38-4420-a729-c5e420e4ae70"
-  },
-  {
-   "closed_at": 1797406285,
-   "company": "EMONSTER SOLUTIONS LTD.",
-   "hours_open": 1.3,
-   "title": "software developer",
-   "uid": "jobbank:developpeur junior:50934642"
-  },
-  {
-   "closed_at": 1797406285,
-   "company": "Wallrus Creative Technologies",
-   "hours_open": 33.3,
-   "title": "computer game developer",
-   "uid": "jobbank:developpeur junior:50925217"
-  },
-  {
-   "closed_at": 1797406285,
-   "company": "Studio Blue Spirit Canada",
-   "hours_open": 517.3,
-   "title": "computer programmer",
-   "uid": "jobbank:junior programmer:50792398"
-  },
-  {
-   "closed_at": 1797406285,
-   "company": "Guellala Inc.",
-   "hours_open": 517.3,
-   "title": "network system administrator",
-   "uid": "jobbank:systems administrator:50792058"
-  },
-  {
-   "closed_at": 1797406285,
-   "company": "Entrust",
-   "hours_open": 111.8,
-   "title": "AI Software Developer 1",
-   "uid": "simplify:listings:d638e615-4c8a-4877-8d5d-44b08f44669d"
-  },
-  {
-   "closed_at": 1797406285,
-   "company": "Iowa State University",
-   "hours_open": 179.7,
-   "title": "Software Developer 1",
-   "uid": "simplify:listings:b71331ac-4c71-40e0-937d-5f6f23d358c1"
-  },
-  {
-   "closed_at": 1797406285,
-   "company": "Princeton IT Services Inc",
-   "hours_open": 2504.4,
-   "title": "software development programmer",
-   "uid": "jobbank:junior programmer:50092595"
-  },
-  {
-   "closed_at": 1797406933,
-   "company": "Workada",
-   "hours_open": 79.0,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50914943"
-  },
-  {
-   "closed_at": 1797406933,
-   "company": "edmentum",
-   "hours_open": 621.2,
-   "title": "Software Engineer 1",
-   "uid": "simplify:listings:788e4fa2-855c-4290-a24e-47ddccdf7692"
-  },
-  {
-   "closed_at": 1797414310,
-   "company": "imh",
-   "hours_open": 73.8,
-   "title": "AI/ML Engineer 1",
-   "uid": "workday:imh.wd108/IntermountainCareers:AI-ML-Engineer-1_R191476"
-  },
-  {
-   "closed_at": 1797414310,
-   "company": "Iowa State University",
-   "hours_open": 2.2,
-   "title": "Software Developer 1",
-   "uid": "simplify:listings:f93ea1b6-d63f-4659-ab0e-a15aeabb6ed8"
-  },
-  {
-   "closed_at": 1797414310,
-   "company": "jci",
-   "hours_open": 73.8,
-   "title": "ACE Technical Sales - Controls BAS Northwest",
-   "uid": "workday:jci.wd5/JCI:ACE-Technical-Sales---Controls-BAS-Northwest_WD30285350"
-  },
-  {
    "closed_at": 1797414310,
    "company": "jci",
    "hours_open": 490.6,
@@ -5599,8 +5466,141 @@
    "hours_open": 48.9,
    "title": "Junior Software Engineer",
    "uid": "workday:equiniti.wd3/Opportunities:Senior-Software-Engineer_R16824-1"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "micron",
+   "hours_open": 73.2,
+   "title": "New College Grad - Thermals IC Packaging Engineer",
+   "uid": "workday:micron.wd1/External:New-College-Grad---Thermals-IC-Packaging-Engineer_JR120088"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "micron",
+   "hours_open": 73.2,
+   "title": "New College Grad - AI Engineer",
+   "uid": "workday:micron.wd1/External:AI-Engineer_JR108949"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "highmarkhealth",
+   "hours_open": 73.5,
+   "title": "Associate Technical Engineer",
+   "uid": "workday:highmarkhealth.wd1/highmark:Associate-Technical-Engineer_J288320"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "mastercard",
+   "hours_open": 73.2,
+   "title": "Software Engineer Intern, Summer 2027 - Vancouver, Canada",
+   "uid": "workday:mastercard.wd1/Campus:Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "mastercard",
+   "hours_open": 73.2,
+   "title": "Software Engineer Intern, Summer 2027 - Toronto, Canada",
+   "uid": "workday:mastercard.wd1/Campus:Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "Métis Nation British Columbia",
+   "hours_open": 369.2,
+   "title": "systems security analyst",
+   "uid": "jobbank:infrastructure analyst:50853134"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "micron",
+   "hours_open": 100.7,
+   "title": "New College Grad - Mixed Signal Design Engineer, HBM",
+   "uid": "workday:micron.wd1/External:New-College-Grad---Mixed-Signal-Design-Engineer--HBM_JR120683"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "micron",
+   "hours_open": 100.7,
+   "title": "New College Grad - FAB Equipment Engineer",
+   "uid": "workday:micron.wd1/External:FAB-Equipment-Engineer_JR108614"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "micron",
+   "hours_open": 100.7,
+   "title": "New College Grad - Thin Films Equipment Engineer",
+   "uid": "workday:micron.wd1/External:Thin-Films-Equipment-Engineer_JR119975"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "mmc",
+   "hours_open": 73.2,
+   "title": "Junior Full-Stack Engineer, Gen AI @MarshTech",
+   "uid": "workday:mmc.wd1/MMC:Full-Stack-Engineer--MarshTech_R_354629"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "itw",
+   "hours_open": 639.4,
+   "title": "Software or Computer Engineer Intern - Summer 2027",
+   "uid": "workday:itw.wd5/external:Software-or-Computer-Engineer-Intern---Summer-2027_JR11356"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "micron",
+   "hours_open": 73.2,
+   "title": "New College Grad - Supply Chain Engineer",
+   "uid": "workday:micron.wd1/External:New-College-Grad---Supply-Chain-Engineer_JR119442"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "micron",
+   "hours_open": 73.2,
+   "title": "Intern - TSE KEG Engineer",
+   "uid": "workday:micron.wd1/External:Intern-TSE-KEG-Engineer_JR119358"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "reddit",
+   "hours_open": 1558.2,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "Apex Fibre Limited",
+   "hours_open": 1781.5,
+   "title": "telecommunications equipment technician",
+   "uid": "jobbank:telecommunications analyst:50327086"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "itw",
+   "hours_open": 707.7,
+   "title": "Textile Engineer Intern",
+   "uid": "workday:itw.wd5/external:Textile-Engineer-Intern_JR10591"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "hntb",
+   "hours_open": 1318.2,
+   "title": "Returning New Grad Software Engineer I (For Current/Previous HNTB Interns ONLY)",
+   "uid": "workday:hntb.wd5/hntb_careers:Returning-New-Grad-Software-Engineer-I--For-Current-Previous-HNTB-Interns-ONLY-_R-32175-1"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "leidos",
+   "hours_open": 73.2,
+   "title": "Design Engineer I - Seattle, WA (New Grads Welcome!)",
+   "uid": "workday:leidos.wd5/External:Design-Engineer-I---Seattle--WA--New-Grads-Welcome--_R-00198434"
+  },
+  {
+   "closed_at": 1797803830,
+   "company": "leidos",
+   "hours_open": 73.2,
+   "title": "Design Engineer I - Reno, NV (New Grads Welcome!)",
+   "uid": "workday:leidos.wd5/External:Design-Engineer-I---Reno--NV--New-Grads-Welcome--_R-00198453"
   }
  ],
- "count": 801,
- "updated_at": 1797797497
+ "count": 819,
+ "updated_at": 1797803831
 }
