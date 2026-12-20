@@ -1,27 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797371815,
-   "company": "Amazon",
-   "hours_open": 144.2,
-   "title": "Software Dev Engineer, Developer Experience",
-   "uid": "amazon:amazon:10624883"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "Pekin Insurance",
-   "hours_open": 25.6,
-   "title": "Data Engineer 1",
-   "uid": "simplify:listings:7d09d6b7-8e44-4532-a634-d53d9d9c7d0d"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "chaosindustries",
-   "hours_open": 153.0,
-   "title": "Hardware Systems Engineer Intern",
-   "uid": "greenhouse:chaosindustries:5306893007"
-  },
-  {
    "closed_at": 1797393439,
    "company": "Amentum",
    "hours_open": 35.5,
@@ -95,14 +74,14 @@
    "closed_at": 1797393439,
    "company": "generalmotors",
    "hours_open": 2486.4,
-   "title": "2027 Co-Op \u2013 Manufacturing Controls Engineer",
+   "title": "2027 Co-Op – Manufacturing Controls Engineer",
    "uid": "workday:generalmotors.wd5/Careers_GM:XMLNAME-2027-Co-Op---Manufacturing-Controls-Engineer_JR-202618863"
   },
   {
    "closed_at": 1797393439,
    "company": "generalmotors",
    "hours_open": 2486.4,
-   "title": "2027 Co-Op Student \u2013 Manufacturing Quality Engineer",
+   "title": "2027 Co-Op Student – Manufacturing Quality Engineer",
    "uid": "workday:generalmotors.wd5/Careers_GM:XMLNAME-2027-Co-Op-Student---Manufacturing-Quality-Engineer_JR-202619309"
   },
   {
@@ -858,7 +837,7 @@
    "closed_at": 1797434208,
    "company": "rfcuny",
    "hours_open": 1285.6,
-   "title": "Technology Solutions Engineer\u202f",
+   "title": "Technology Solutions Engineer ",
    "uid": "workday:rfcuny.wd108/RFCUNY:Technology-Solutions-Engineer-_JR5066"
   },
   {
@@ -1166,7 +1145,7 @@
    "closed_at": 1797445193,
    "company": "NVIDIA",
    "hours_open": 2534.0,
-   "title": "DFT Engineer \u2013 New College Grad",
+   "title": "DFT Engineer – New College Grad",
    "uid": "simplify:listings:69fae8a8-fe9d-4a65-ac46-321fd29f3a4a"
   },
   {
@@ -1782,7 +1761,7 @@
    "closed_at": 1797469659,
    "company": "trm-labs",
    "hours_open": 2521.1,
-   "title": "University Grad \u2013 Product Engineer (2026-2027) - Los Angeles or San Francisco",
+   "title": "University Grad – Product Engineer (2026-2027) - Los Angeles or San Francisco",
    "uid": "ashby:trm-labs:0b8546c0-39ba-44db-aba5-3425bcb2e68d"
   },
   {
@@ -2265,21 +2244,21 @@
    "closed_at": 1797514175,
    "company": "General Dynamics Missions System International",
    "hours_open": 528.0,
-   "title": "Junior \u2013 Intermediate Embedded Software Developer",
+   "title": "Junior – Intermediate Embedded Software Developer",
    "uid": "smartrecruiters:GDMSI:744000163460374"
   },
   {
    "closed_at": 1797515120,
    "company": "Sopra Steria",
    "hours_open": 45.7,
-   "title": "CSIRT L3 Relay \u2013 Coordinateur\u00b7trice Op\u00e9rationnel\u00b7le Cybers\u00e9curit\u00e9",
+   "title": "CSIRT L3 Relay – Coordinateur·trice Opérationnel·le Cybersécurité",
    "uid": "smartrecruiters:SopraSteria1:744000167047019"
   },
   {
    "closed_at": 1797515120,
    "company": "Sopra Steria",
    "hours_open": 45.7,
-   "title": "Sp\u00e9cialiste DevOps junior (AWS / Terraform) \u2013 secteur a\u00e9ronautique",
+   "title": "Spécialiste DevOps junior (AWS / Terraform) – secteur aéronautique",
    "uid": "smartrecruiters:SopraSteria1:744000166950466"
   },
   {
@@ -2545,7 +2524,7 @@
    "closed_at": 1797522953,
    "company": "BRP",
    "hours_open": 13.0,
-   "title": "Auditrice ou auditeur, Cybers\u00e9curit\u00e9 des v\u00e9hicules",
+   "title": "Auditrice ou auditeur, Cybersécurité des véhicules",
    "uid": "jobillico:analyste cybersecurite:17576718"
   },
   {
@@ -2566,7 +2545,7 @@
    "closed_at": 1797522953,
    "company": "accenture",
    "hours_open": 36.0,
-   "title": "Front-end Developer Intern \u2013 Sitecore & AI Academy",
+   "title": "Front-end Developer Intern – Sitecore & AI Academy",
    "uid": "workday:accenture.wd103/AvanadeCareers:Front-end-Developer-Intern---Sitecore---AI-Academy_R00371685-1"
   },
   {
@@ -3397,7 +3376,7 @@
   },
   {
    "closed_at": 1797578139,
-   "company": "Ville de Qu\u00e9bec",
+   "company": "Ville de Québec",
    "hours_open": 668.8,
    "title": "programmer analyst",
    "uid": "jobbank:junior programmer:50758427"
@@ -3642,7 +3621,7 @@
   },
   {
    "closed_at": 1797584721,
-   "company": "M\u00e9tis Nation British Columbia",
+   "company": "Métis Nation British Columbia",
    "hours_open": 308.3,
    "title": "systems security analyst",
    "uid": "jobbank:infrastructure analyst:50853134"
@@ -3679,7 +3658,7 @@
    "closed_at": 1797588413,
    "company": "AECOM",
    "hours_open": 23.8,
-   "title": "Junior Engineer - Bridges & Structures / Asystent (-tka) Projektanta Most\u00f3w i Konstrukcji",
+   "title": "Junior Engineer - Bridges & Structures / Asystent (-tka) Projektanta Mostów i Konstrukcji",
    "uid": "smartrecruiters:AECOM2:744000167608349"
   },
   {
@@ -3847,7 +3826,7 @@
    "closed_at": 1797602462,
    "company": "General Dynamics Missions System International",
    "hours_open": 2227.6,
-   "title": "Junior System Integration \u2013 Qualification & Verification Engineer",
+   "title": "Junior System Integration – Qualification & Verification Engineer",
    "uid": "smartrecruiters:GDMSI:744000149889730"
   },
   {
@@ -3931,7 +3910,7 @@
    "closed_at": 1797619586,
    "company": "mirego",
    "hours_open": 98.3,
-   "title": "D\u00e9veloppeur(euse) logiciel Back-End/DevOps",
+   "title": "Développeur(euse) logiciel Back-End/DevOps",
    "uid": "lever:mirego:8cbe740c-fda4-40ce-95ad-eea6cfb64dd6"
   },
   {
@@ -4426,7 +4405,7 @@
   },
   {
    "closed_at": 1797633740,
-   "company": "M\u00e9tis Nation British Columbia",
+   "company": "Métis Nation British Columbia",
    "hours_open": 321.9,
    "title": "systems security analyst",
    "uid": "jobbank:infrastructure analyst:50853134"
@@ -4573,7 +4552,7 @@
   },
   {
    "closed_at": 1797637892,
-   "company": "S.S.P. T\u00c9L\u00c9COM",
+   "company": "S.S.P. TÉLÉCOM",
    "hours_open": 505.0,
    "title": "technician, telecommunications",
    "uid": "jobbank:telecommunications analyst:50814070"
@@ -4841,7 +4820,7 @@
    "closed_at": 1797663410,
    "company": "abb",
    "hours_open": 2475.9,
-   "title": "Sales Engineer \u2013 Service Division",
+   "title": "Sales Engineer – Service Division",
    "uid": "workday:abb.wd3/external_career_page:Service-Sales-specialist_JR00003209"
   },
   {
@@ -5478,14 +5457,14 @@
    "closed_at": 1797712206,
    "company": "finastra",
    "hours_open": 49.3,
-   "title": "Pre-Sales Solution Consultant \u2013 Financial Messaging",
+   "title": "Pre-Sales Solution Consultant – Financial Messaging",
    "uid": "workday:finastra.wd3/FINC:Pre-Sales-Solution-Consultant---Financial-Messaging_REQ1126_0038506"
   },
   {
    "closed_at": 1797712206,
    "company": "flir",
    "hours_open": 2489.5,
-   "title": "Technical Sales Engineer \u2013 Early Career/Development Program",
+   "title": "Technical Sales Engineer – Early Career/Development Program",
    "uid": "workday:flir.wd1/flircareers:Technical-Sales-Engineer---Early-Career-Development-Program_REQ32619"
   },
   {
@@ -5541,7 +5520,7 @@
    "closed_at": 1797371815,
    "company": "RTX",
    "hours_open": 1735.7,
-   "title": "Receiver \u2013 Exciter - & Processing Architecture Software Engineer I",
+   "title": "Receiver – Exciter - & Processing Architecture Software Engineer I",
    "uid": "simplify:listings:f4abd014-83a4-4f62-b404-1fe28a2f422a"
   },
   {
@@ -5606,6 +5585,22 @@
    "hours_open": 2279.2,
    "title": "Business Development Associate, Early Career",
    "uid": "workday:salesforce.wd12/External_Career_Site:Business-Development-Associate_JR347430-1"
+  },
+  {
+   "closed_at": 1797725215,
+   "company": "salesforce",
+   "hours_open": 2279.8,
+   "title": "Business Development Associate, Early Career",
+   "uid": "workday:salesforce.wd12/External_Career_Site:Business-Development-Associate_JR347430-1"
+  },
+  {
+   "closed_at": 1797725215,
+   "company": "trinzic",
+   "hours_open": 76.4,
+   "title": "Image Processing Software Engineer Intern",
+   "uid": "workday:trinzic.wd115/Trinzic_Careers:Image-Processing-Software-Engineer-Intern_R2130067"
   }
- ]
+ ],
+ "count": 803,
+ "updated_at": 1797725215
 }
