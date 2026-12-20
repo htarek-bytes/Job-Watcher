@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797393439,
-   "company": "edmentum",
-   "hours_open": 609.2,
-   "title": "Software Engineer I",
-   "uid": "greenhouse:edmentum:6255572004"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "altentechnologyusa",
-   "hours_open": 2481.3,
-   "title": "Test Automation Engineer",
-   "uid": "greenhouse:altentechnologyusa:5168796007"
-  },
-  {
-   "closed_at": 1797393439,
    "company": "Workada",
    "hours_open": 45.6,
    "title": "information technology (IT) analyst",
@@ -5599,8 +5585,22 @@
    "hours_open": 72.3,
    "title": "AI Workforce Pre-Sales",
    "uid": "workday:accenture.wd103/AvanadeCareers:AI-Workplace---Architect-Tech-Lead_R00302473"
+  },
+  {
+   "closed_at": 1797792036,
+   "company": "barclays",
+   "hours_open": 74.0,
+   "title": "BPL Technical Solution Consultant",
+   "uid": "workday:barclays.wd3/External_Career_Site_Barclays:BPL-Technical-Solution-Consultant_JR-0000144535"
+  },
+  {
+   "closed_at": 1797792036,
+   "company": "ascensushr",
+   "hours_open": 1387.4,
+   "title": "Associate Software Engineer",
+   "uid": "workday:ascensushr.wd1/ascensuscareers:Associate-Software-Engineer_R0021231"
   }
  ],
- "count": 801,
- "updated_at": 1797783291
+ "count": 802,
+ "updated_at": 1797792036
 }
