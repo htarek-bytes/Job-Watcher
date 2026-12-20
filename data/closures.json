@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797393439,
-   "company": "asml",
-   "hours_open": 569.7,
-   "title": "Internship-Field Service Engineer",
-   "uid": "workday:asml.wd3/asmlext1:Internship-Field-Service-Engineer_J-00355817"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "Everfox",
-   "hours_open": 196.2,
-   "title": "Software Engineer 1",
-   "uid": "simplify:listings:e4c9afac-dcb1-4148-a536-45c045b8ed97"
-  },
-  {
-   "closed_at": 1797393439,
    "company": "adobe",
    "hours_open": 76.5,
    "title": "2027 University Graduate - Research Scientist/Engineer",
@@ -5599,8 +5585,22 @@
    "hours_open": 2620.1,
    "title": "Applied AI Engineer New Grad - Advertising Agents",
    "uid": "simplify:listings:e3baf487-91f1-4382-825c-a0b8cbdd9ea8"
+  },
+  {
+   "closed_at": 1797755309,
+   "company": "Eau Claire Partners Inc.",
+   "hours_open": 36.3,
+   "title": "full stack developer",
+   "uid": "jobbank:developpeur junior:50958173"
+  },
+  {
+   "closed_at": 1797755309,
+   "company": "zscaler",
+   "hours_open": 204.6,
+   "title": "Sales Engineer",
+   "uid": "greenhouse:zscaler:5204227007"
   }
  ],
- "count": 803,
- "updated_at": 1797755086
+ "count": 802,
+ "updated_at": 1797755309
 }
