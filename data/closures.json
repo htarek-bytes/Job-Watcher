@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797393439,
-   "company": "asml",
-   "hours_open": 76.5,
-   "title": "Internship-EUV Software Engineer",
-   "uid": "workday:asml.wd3/asmlext1:Internship-EUV-Software-Engineer_J-00359439"
-  },
-  {
-   "closed_at": 1797393439,
    "company": "edmentum",
    "hours_open": 609.2,
    "title": "Software Engineer I",
@@ -5599,8 +5592,15 @@
    "hours_open": 1552.0,
    "title": "Machine Learning Engineer",
    "uid": "greenhouse:reddit:7131932"
+  },
+  {
+   "closed_at": 1797783290,
+   "company": "accenture",
+   "hours_open": 72.3,
+   "title": "AI Workforce Pre-Sales",
+   "uid": "workday:accenture.wd103/AvanadeCareers:AI-Workplace---Architect-Tech-Lead_R00302473"
   }
  ],
- "count": 802,
- "updated_at": 1797781594
+ "count": 801,
+ "updated_at": 1797783291
 }
