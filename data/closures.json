@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797393439,
-   "company": "Amazon",
-   "hours_open": 153.0,
-   "title": "Software Development Engineer",
-   "uid": "amazon:amazon:10624601"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "Amazon",
-   "hours_open": 113.5,
-   "title": "Software Development Engineer, Data Center Life Cycle (DCLC)",
-   "uid": "amazon:amazon:10626605"
-  },
-  {
-   "closed_at": 1797393439,
    "company": "asml",
    "hours_open": 76.5,
    "title": "Internship-EUV Software Engineer",
@@ -5599,8 +5585,22 @@
    "hours_open": 1579.8,
    "title": "Machine Learning Engineer",
    "uid": "greenhouse:reddit:7131934"
+  },
+  {
+   "closed_at": 1797781593,
+   "company": "tenstorrent",
+   "hours_open": 619.1,
+   "title": "CAD Infra Engineer",
+   "uid": "greenhouse:tenstorrent:5307322007"
+  },
+  {
+   "closed_at": 1797781593,
+   "company": "reddit",
+   "hours_open": 1552.0,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
   }
  ],
- "count": 801,
- "updated_at": 1797778026
+ "count": 802,
+ "updated_at": 1797781594
 }
