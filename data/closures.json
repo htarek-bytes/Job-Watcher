@@ -4,13 +4,6 @@
    "closed_at": 1797393439,
    "company": "Weekday AI",
    "hours_open": 76.5,
-   "title": "DevOps Engineer",
-   "uid": "workable:weekday-1:35B5FF6CBF"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "Weekday AI",
-   "hours_open": 76.5,
    "title": "SAP ABAP HR Payroll Developer",
    "uid": "workable:weekday-1:C065B388B4"
   },
@@ -5599,8 +5592,15 @@
    "hours_open": 2260.7,
    "title": "information systems analyst - computer systems",
    "uid": "jobbank:systems analyst:50302902"
+  },
+  {
+   "closed_at": 1797742155,
+   "company": "reddit",
+   "hours_open": 1569.9,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
   }
  ],
  "count": 801,
- "updated_at": 1797733074
+ "updated_at": 1797742155
 }
