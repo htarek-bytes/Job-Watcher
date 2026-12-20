@@ -3,20 +3,6 @@
   {
    "closed_at": 1797414310,
    "company": "jci",
-   "hours_open": 490.6,
-   "title": "Controls Application Engineer I",
-   "uid": "workday:jci.wd5/JCI:Controls-Application-Engineer-I_WD30285752"
-  },
-  {
-   "closed_at": 1797414310,
-   "company": "icf",
-   "hours_open": 1849.3,
-   "title": "2027 Summer Intern, AI Engineer (Master's Degree, Reston, VA)",
-   "uid": "workday:icf.wd5/icfexternal_career_site:XMLNAME-2027-Summer-Intern--AI-Engineer--Reston--VA-_R2603312-1"
-  },
-  {
-   "closed_at": 1797414310,
-   "company": "jci",
    "hours_open": 2207.3,
    "title": "ACE Technical Sales - Fire Detection (Southeast)",
    "uid": "workday:jci.wd5/JCI:ACE-Technical-Sales---Fire-Detection_WD30279390"
@@ -5599,8 +5585,22 @@
    "hours_open": 73.2,
    "title": "Design Engineer I - Reno, NV (New Grads Welcome!)",
    "uid": "workday:leidos.wd5/External:Design-Engineer-I---Reno--NV--New-Grads-Welcome--_R-00198453"
+  },
+  {
+   "closed_at": 1797804515,
+   "company": "liberty",
+   "hours_open": 24.4,
+   "title": "Broadcast Engineer I",
+   "uid": "workday:liberty.wd5/lu_job_board_staff:Broadcast-Engineer-I_R0012686"
+  },
+  {
+   "closed_at": 1797804515,
+   "company": "labcorp",
+   "hours_open": 24.4,
+   "title": "Test Automation Engineer I",
+   "uid": "workday:labcorp.wd1/external:Test-Automation-Engineer-I_2642828"
   }
  ],
- "count": 819,
- "updated_at": 1797803831
+ "count": 802,
+ "updated_at": 1797804516
 }
