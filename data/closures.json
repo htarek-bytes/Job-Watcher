@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797393439,
-   "company": "adobe",
-   "hours_open": 76.5,
-   "title": "2027 University Graduate - Research Scientist/Engineer",
-   "uid": "workday:adobe.wd5/external_experienced:XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582"
-  },
-  {
-   "closed_at": 1797393439,
-   "company": "aero",
-   "hours_open": 601.0,
-   "title": "2027 Software Systems Engineer and Acquisition Grad Intern",
-   "uid": "workday:aero.wd5/external:XMLNAME-2027-Software-Systems-Engineer-and-Acquisition-Grad-Intern_R017175"
-  },
-  {
-   "closed_at": 1797393439,
    "company": "Volga Partners",
    "hours_open": 601.0,
    "title": "AI/ML Engineer - Production AI & LLM Systems (India)",
@@ -5599,8 +5585,22 @@
    "hours_open": 204.6,
    "title": "Sales Engineer",
    "uid": "greenhouse:zscaler:5204227007"
+  },
+  {
+   "closed_at": 1797762499,
+   "company": "Eau Claire Partners Inc.",
+   "hours_open": 2.0,
+   "title": "full stack developer",
+   "uid": "jobbank:programmeur junior:50958173"
+  },
+  {
+   "closed_at": 1797762499,
+   "company": "Global Fleet Management Inc.",
+   "hours_open": 39.7,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:analyste de systemes:50302902"
   }
  ],
  "count": 802,
- "updated_at": 1797755309
+ "updated_at": 1797762499
 }
