@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797393439,
-   "company": "aero",
-   "hours_open": 1325.2,
-   "title": "2027 Embedded Software Engineering Grad Intern",
-   "uid": "workday:aero.wd5/external:XMLNAME-2027-Embedded-Software-Engineering-Grad-Intern_R016950"
-  },
-  {
-   "closed_at": 1797393439,
    "company": "Amazon",
    "hours_open": 153.0,
    "title": "Software Development Engineer",
@@ -5599,8 +5592,15 @@
    "hours_open": 125.8,
    "title": "software developer",
    "uid": "jobbank:entry level software developer:50928727"
+  },
+  {
+   "closed_at": 1797778026,
+   "company": "reddit",
+   "hours_open": 1579.8,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
   }
  ],
- "count": 800,
- "updated_at": 1797777856
+ "count": 801,
+ "updated_at": 1797778026
 }
