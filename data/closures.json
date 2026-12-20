@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797393439,
-   "company": "Duly Health and Care",
-   "hours_open": 96.3,
-   "title": "Data Engineer 1",
-   "uid": "simplify:listings:6b33ec3f-1f86-487d-a036-9c0296dd5257"
-  },
-  {
-   "closed_at": 1797393439,
    "company": "Weekday AI",
    "hours_open": 76.5,
    "title": "DevOps Engineer",
@@ -5599,8 +5592,15 @@
    "hours_open": 1504.5,
    "title": "information systems analyst - computer systems",
    "uid": "jobbank:information systems analyst:50302902"
+  },
+  {
+   "closed_at": 1797733074,
+   "company": "Global Fleet Management Inc.",
+   "hours_open": 2260.7,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:systems analyst:50302902"
   }
  ],
- "count": 803,
- "updated_at": 1797732955
+ "count": 801,
+ "updated_at": 1797733074
 }
