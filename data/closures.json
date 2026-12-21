@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797434208,
-   "company": "rfcuny",
-   "hours_open": 1285.6,
-   "title": "Technology Solutions Engineer ",
-   "uid": "workday:rfcuny.wd108/RFCUNY:Technology-Solutions-Engineer-_JR5066"
-  },
-  {
-   "closed_at": 1797434208,
    "company": "radiancetech",
    "hours_open": 1819.4,
    "title": "Software Engineer Intern Spring/Summer 2027",
@@ -5599,8 +5592,15 @@
    "hours_open": 95.8,
    "title": "Technicien informatique",
    "uid": "jobillico:technicien informatique:17716749"
+  },
+  {
+   "closed_at": 1797836787,
+   "company": "robinhood",
+   "hours_open": 2345.2,
+   "title": "Software Engineering Intern, Android (Summer 2027)",
+   "uid": "greenhouse:robinhood:8142961"
   }
  ],
- "count": 816,
- "updated_at": 1797821034
+ "count": 801,
+ "updated_at": 1797836787
 }
