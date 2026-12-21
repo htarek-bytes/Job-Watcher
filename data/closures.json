@@ -2,34 +2,6 @@
  "closed": [
   {
    "closed_at": 1797467600,
-   "company": "radiant-industries",
-   "hours_open": 1810.8,
-   "title": "Reactor Operations Engineer",
-   "uid": "ashby:radiant-industries:b8bd6c63-f809-4350-a980-6756bcd09d66"
-  },
-  {
-   "closed_at": 1797467600,
-   "company": "Lakeland Roman Catholic Separate School Division",
-   "hours_open": 174.4,
-   "title": "computer systems analyst",
-   "uid": "jobbank:systems analyst:50891221"
-  },
-  {
-   "closed_at": 1797467600,
-   "company": "Chlyn Safety Services Ltd.",
-   "hours_open": 289.3,
-   "title": "cloud administrator",
-   "uid": "jobbank:cloud administrator:50866031"
-  },
-  {
-   "closed_at": 1797467600,
-   "company": "maya-htt",
-   "hours_open": 1132.3,
-   "title": "AI solutions developer",
-   "uid": "ashby:maya-htt:8b8a7250-7015-4b8f-b3e3-509a31a55a9d"
-  },
-  {
-   "closed_at": 1797467600,
    "company": "ontic",
    "hours_open": 2503.6,
    "title": "Analytics Engineer ",
@@ -5599,8 +5571,36 @@
    "hours_open": 1110.8,
    "title": "Software Design/Engineer New Grad",
    "uid": "simplify:listings:d443fe25-1d32-477b-ac73-07787d1cc05a"
+  },
+  {
+   "closed_at": 1797896373,
+   "company": "capitalone",
+   "hours_open": 52.7,
+   "title": "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
+   "uid": "workday:capitalone.wd12/Capital_One:Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201"
+  },
+  {
+   "closed_at": 1797896373,
+   "company": "capitalone",
+   "hours_open": 52.7,
+   "title": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
+   "uid": "workday:capitalone.wd12/Capital_One:Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266"
+  },
+  {
+   "closed_at": 1797896373,
+   "company": "cat",
+   "hours_open": 2646.8,
+   "title": "2027 Entry Level Gas Turbine Product Engineer (GTPE)",
+   "uid": "workday:cat.wd5/solarturbines:XMLNAME-2027-Entry-Level-Gas-Turbine-Product-Engineer--GTPE-_R0000382291"
+  },
+  {
+   "closed_at": 1797896373,
+   "company": "copart",
+   "hours_open": 76.7,
+   "title": "Software Engineering Intern",
+   "uid": "workday:copart.wd12/copart:Software-Engineering-Intern_JR109689"
   }
  ],
- "count": 803,
- "updated_at": 1797896297
+ "count": 804,
+ "updated_at": 1797896374
 }
