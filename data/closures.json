@@ -2,118 +2,6 @@
  "closed": [
   {
    "closed_at": 1797434208,
-   "company": "Nike",
-   "hours_open": 187.4,
-   "title": "Software Engineer 1",
-   "uid": "simplify:listings:3ed8f7f6-65d3-4b64-bc65-8563f8e61060"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "salesforce",
-   "hours_open": 1392.9,
-   "title": "Business Development Associate (Early Career)",
-   "uid": "workday:salesforce.wd12/Futureforce_NewGradRoles:Business-Development-Associate--Early-Career-_JR340479"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "lighting",
-   "hours_open": 456.3,
-   "title": "Procurement engineer intern",
-   "uid": "workday:lighting.wd3/jobs-and-careers:Procurement-engineer-intern_366718-1"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "repligen",
-   "hours_open": 532.2,
-   "title": "Field Service Engineer I",
-   "uid": "workday:repligen.wd108/Repligen_Careers:Field-Service-Engineer-I_R-995"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "shi",
-   "hours_open": 1605.4,
-   "title": "Solutions Engineer - Enterprise (New Jersey)",
-   "uid": "workday:shi.wd12/shicareers:Enterprise-Solutions-Engineer_JR3414"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "shi",
-   "hours_open": 1605.4,
-   "title": "Solutions Engineer - Enterprise - NYC",
-   "uid": "workday:shi.wd12/shicareers:Solutions-Engineer---Enterprise---NYC_JR2605"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "monolithicpower",
-   "hours_open": 604.4,
-   "title": "Applications Engineer (New Grad) (Taipei/Hsinchu)",
-   "uid": "workday:monolithicpower.wd12/MPS_Careers:Applications-Engineer--New-Grad---Taipei-Hsinchu-_R-2112"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "Amazon",
-   "hours_open": 17.3,
-   "title": "Software Development Engineer, Global Operations, AI",
-   "uid": "amazon:amazon:10630152"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "betatechnologiesinc",
-   "hours_open": 620.5,
-   "title": "Stress Engineer, Advanced Concepts",
-   "uid": "greenhouse:betatechnologiesinc:4425495009"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "Workada",
-   "hours_open": 87.8,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50911998"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "shi",
-   "hours_open": 1605.4,
-   "title": "Canada Solutions Engineer",
-   "uid": "workday:shi.wd12/shicareers:Canada-Solutions-Engineer_JR3171"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "shi",
-   "hours_open": 1592.1,
-   "title": "Solutions Engineer - Enterprise",
-   "uid": "workday:shi.wd12/shicareers:Solutions-Engineer---Enterprise_JR3576"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "shi",
-   "hours_open": 1488.1,
-   "title": "Solutions Engineer - Commercial",
-   "uid": "workday:shi.wd12/shicareers:Solutions-Engineer---Commercial_JR3927"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "shi",
-   "hours_open": 1605.4,
-   "title": "Presales Solutions Engineer - Network",
-   "uid": "workday:shi.wd12/shicareers:Presales-Solutions-Engineer---Network_JR2387"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "shi",
-   "hours_open": 1488.1,
-   "title": "Solutions Consultant - IDCS",
-   "uid": "workday:shi.wd12/shicareers:IDCS-Solutions-Consultant_JR3026"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "salesforce",
-   "hours_open": 598.5,
-   "title": "Software Engineering AMTS (College Grad)",
-   "uid": "workday:salesforce.wd12/Futureforce_NewGradRoles:Software-Engineering-AMTS--College-Grad-_JR368047"
-  },
-  {
-   "closed_at": 1797434208,
    "company": "rfcuny",
    "hours_open": 1285.6,
    "title": "Technology Solutions Engineer ",
@@ -5599,8 +5487,120 @@
    "hours_open": 1561.8,
    "title": "Machine Learning Engineer",
    "uid": "greenhouse:reddit:7131932"
+  },
+  {
+   "closed_at": 1797821034,
+   "company": "EXFO inc",
+   "hours_open": 95.8,
+   "title": "Développeur(euse) d'applications d'entreprise / Enterprise Applications Developer",
+   "uid": "jobillico:software developer:17704014"
+  },
+  {
+   "closed_at": 1797821034,
+   "company": "Groupe Gilbert",
+   "hours_open": 95.8,
+   "title": "Analyste en cybersécurité",
+   "uid": "jobillico:analyste cybersecurite:17775636"
+  },
+  {
+   "closed_at": 1797821034,
+   "company": "BlüNetwork",
+   "hours_open": 2335.4,
+   "title": "Technicien informatique",
+   "uid": "jobillico:technicien informatique:14674058"
+  },
+  {
+   "closed_at": 1797821034,
+   "company": "Groupe DCM",
+   "hours_open": 2253.8,
+   "title": "Programmeur CNC / CNC Programmer",
+   "uid": "jobillico:programmeur junior:17534679"
+  },
+  {
+   "closed_at": 1797821034,
+   "company": "EXFO inc",
+   "hours_open": 95.8,
+   "title": "Business Systems Analyst / Analyste des systèmes d'affaires",
+   "uid": "jobillico:analyste de systemes:17772918"
+  },
+  {
+   "closed_at": 1797821034,
+   "company": "Cooptel",
+   "hours_open": 2481.6,
+   "title": "Administrateur réseau (réseau interne)",
+   "uid": "jobillico:analyste reseau:17185258"
+  },
+  {
+   "closed_at": 1797821034,
+   "company": "Cooptel",
+   "hours_open": 2481.6,
+   "title": "Administrateur réseau",
+   "uid": "jobillico:analyste reseau:17185045"
+  },
+  {
+   "closed_at": 1797821034,
+   "company": "Logesco Informatique",
+   "hours_open": 95.8,
+   "title": "Technicien en informatique",
+   "uid": "jobillico:technicien informatique:17758863"
+  },
+  {
+   "closed_at": 1797821034,
+   "company": "BRP",
+   "hours_open": 95.8,
+   "title": "Analyste en cybersécurité opérationnelle",
+   "uid": "jobillico:analyste cybersecurite:17674839"
+  },
+  {
+   "closed_at": 1797821034,
+   "company": "Groupe Coderr",
+   "hours_open": 95.8,
+   "title": "Technicien informatique",
+   "uid": "jobillico:technicien informatique:17752608"
+  },
+  {
+   "closed_at": 1797821034,
+   "company": "InnovMetric",
+   "hours_open": 95.8,
+   "title": "Développeur DevOps",
+   "uid": "jobillico:software developer:17745198"
+  },
+  {
+   "closed_at": 1797821034,
+   "company": "FOP Experts Conseils inc.",
+   "hours_open": 2118.0,
+   "title": "Administrateur système et réseau (Int.)",
+   "uid": "jobillico:administrateur systeme:17528100"
+  },
+  {
+   "closed_at": 1797821034,
+   "company": "CGI",
+   "hours_open": 95.8,
+   "title": "Guidewire Developer",
+   "uid": "jobillico:software developer:17583219"
+  },
+  {
+   "closed_at": 1797821034,
+   "company": "BRP",
+   "hours_open": 82.8,
+   "title": "Auditrice ou auditeur, Cybersécurité des véhicules",
+   "uid": "jobillico:analyste cybersecurite:17455836"
+  },
+  {
+   "closed_at": 1797821034,
+   "company": "reddit",
+   "hours_open": 1591.8,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
+  },
+  {
+   "closed_at": 1797821034,
+   "company": "Filgo",
+   "hours_open": 95.8,
+   "title": "Technicien informatique",
+   "uid": "jobillico:technicien informatique:17716749"
   }
  ],
- "count": 801,
- "updated_at": 1797817061
+ "count": 816,
+ "updated_at": 1797821034
 }
