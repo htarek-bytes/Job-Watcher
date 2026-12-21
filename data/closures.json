@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797434208,
-   "company": "lighting",
-   "hours_open": 1039.3,
-   "title": "Development Engineer Mechanics Intern",
-   "uid": "workday:lighting.wd3/jobs-and-careers:Development-Engineer-Mechanics-Intern_365830"
-  },
-  {
-   "closed_at": 1797434208,
    "company": "Nike",
    "hours_open": 187.4,
    "title": "Software Engineer 1",
@@ -5599,8 +5592,15 @@
    "hours_open": 1590.3,
    "title": "Machine Learning Engineer",
    "uid": "greenhouse:reddit:7131934"
+  },
+  {
+   "closed_at": 1797817061,
+   "company": "reddit",
+   "hours_open": 1561.8,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
   }
  ],
- "count": 800,
- "updated_at": 1797816136
+ "count": 801,
+ "updated_at": 1797817061
 }
