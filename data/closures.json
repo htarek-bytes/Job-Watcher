@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797434208,
-   "company": "radiancetech",
-   "hours_open": 1819.4,
-   "title": "Software Engineer Intern Spring/Summer 2027",
-   "uid": "workday:radiancetech.wd12/Radiance_External:Software-Engineer-Intern-Spring-Summer-2027_HR102443"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "nwis",
-   "hours_open": 2515.7,
-   "title": "Software Engineer 1",
-   "uid": "workday:nwis.wd12/NW:Software-Engineer-1_JR100150"
-  },
-  {
-   "closed_at": 1797434208,
    "company": "nwis",
    "hours_open": 2224.7,
    "title": "Junior Software Engineer  (SWE0)",
@@ -5599,8 +5585,22 @@
    "hours_open": 2345.2,
    "title": "Software Engineering Intern, Android (Summer 2027)",
    "uid": "greenhouse:robinhood:8142961"
+  },
+  {
+   "closed_at": 1797837793,
+   "company": "PolicyAdvisor Brokerage Inc.",
+   "hours_open": 59.2,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50958147"
+  },
+  {
+   "closed_at": 1797837793,
+   "company": "reddit",
+   "hours_open": 1567.6,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
   }
  ],
- "count": 801,
- "updated_at": 1797836787
+ "count": 802,
+ "updated_at": 1797837794
 }
