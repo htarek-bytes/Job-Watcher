@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797434208,
-   "company": "Maarut",
-   "hours_open": 73.4,
-   "title": "software developer",
-   "uid": "jobbank:entry level software developer:50914999"
-  },
-  {
-   "closed_at": 1797434208,
-   "company": "salesforce",
-   "hours_open": 73.3,
-   "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
-   "uid": "workday:salesforce.wd12/External_Career_Site:Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
-  },
-  {
-   "closed_at": 1797434208,
    "company": "lighting",
    "hours_open": 1039.3,
    "title": "Development Engineer Mechanics Intern",
@@ -5599,8 +5585,22 @@
    "hours_open": 1894.7,
    "title": "College to Corporate IT Internship-Risk & Security-Engineer (NC)",
    "uid": "workday:vanguard.wd5/vanguard_external:College-to-Corporate-IT-Internship-Risk---Security-Engineer--NC-_182785"
+  },
+  {
+   "closed_at": 1797815689,
+   "company": "Métis Nation British Columbia",
+   "hours_open": 372.5,
+   "title": "systems security analyst",
+   "uid": "jobbank:infrastructure analyst:50853134"
+  },
+  {
+   "closed_at": 1797815689,
+   "company": "reddit",
+   "hours_open": 1590.3,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
   }
  ],
- "count": 803,
- "updated_at": 1797814741
+ "count": 802,
+ "updated_at": 1797815689
 }
