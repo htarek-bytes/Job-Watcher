@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797441318,
-   "company": "Workada",
-   "hours_open": 88.5,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50914943"
-  },
-  {
-   "closed_at": 1797441318,
    "company": "unitytech",
    "hours_open": 630.8,
    "title": "Junior Software Engineer, Platform Support",
@@ -5599,8 +5592,15 @@
    "hours_open": 1940.1,
    "title": "Solution Engineer (Third Shift)",
    "uid": "greenhouse:appian:8108575"
+  },
+  {
+   "closed_at": 1797873520,
+   "company": "Northwestern Memorial Healthcare",
+   "hours_open": 75.1,
+   "title": "Solutions Engineer Associate ",
+   "uid": "smartrecruiters:NorthwesternMedicine:744000167762919"
   }
  ],
- "count": 807,
- "updated_at": 1797873141
+ "count": 801,
+ "updated_at": 1797873520
 }
