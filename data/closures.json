@@ -1,69 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797491661,
-   "company": "Tsuut'ina Nation",
-   "hours_open": 312.2,
-   "title": "cloud administrator",
-   "uid": "jobbank:cloud administrator:50861000"
-  },
-  {
-   "closed_at": 1797491661,
-   "company": "rainfocus",
-   "hours_open": 1204.9,
-   "title": "Jr. UI Developer (Remote)",
-   "uid": "lever:rainfocus:ae4ee26f-6b97-4e15-9072-433d92a82798"
-  },
-  {
-   "closed_at": 1797491661,
-   "company": "crosscountry-consulting",
-   "hours_open": 1204.9,
-   "title": "Forward Deployed Engineer & Agentic Workflow Engineer",
-   "uid": "lever:crosscountry-consulting:6a386d56-fd29-4c6d-9bd9-3491464ca68e"
-  },
-  {
-   "closed_at": 1797491661,
-   "company": "datalabusa",
-   "hours_open": 2510.3,
-   "title": "Database Developer",
-   "uid": "lever:datalabusa:ecc2ec7a-42fc-4ba5-8b24-2f103ff3737e"
-  },
-  {
-   "closed_at": 1797491661,
-   "company": "erg",
-   "hours_open": 2041.2,
-   "title": "Civil Design Engineer",
-   "uid": "lever:erg:3a0eecd3-420c-4312-a55b-3c905d4c27ac"
-  },
-  {
-   "closed_at": 1797499190,
-   "company": "EMONSTER SOLUTIONS LTD.",
-   "hours_open": 25.8,
-   "title": "software developer",
-   "uid": "jobbank:junior programmer:50934642"
-  },
-  {
-   "closed_at": 1797499190,
-   "company": "LearnNorth Inc",
-   "hours_open": 152.7,
-   "title": "Web developer",
-   "uid": "jobbank:developpeur junior:50898834"
-  },
-  {
-   "closed_at": 1797499190,
-   "company": "ProServeIT Corporation",
-   "hours_open": 335.4,
-   "title": "information systems analyst - computer systems",
-   "uid": "jobbank:information systems analyst:50852696"
-  },
-  {
-   "closed_at": 1797499190,
-   "company": "City of Calgary",
-   "hours_open": 335.4,
-   "title": "applications analyst - computer systems",
-   "uid": "jobbank:systems analyst:50855477"
-  },
-  {
    "closed_at": 1797499190,
    "company": "Amazon",
    "hours_open": 204.5,
@@ -5599,8 +5536,71 @@
    "hours_open": 1984.9,
    "title": "Software Engineer 1",
    "uid": "simplify:listings:6162982e-4ddb-4316-b2dc-5ab2cb383340"
+  },
+  {
+   "closed_at": 1797962677,
+   "company": "Solutions Chronos",
+   "hours_open": 2.0,
+   "title": "User experience (UX) developer",
+   "uid": "jobbank:junior programmer:50976267"
+  },
+  {
+   "closed_at": 1797962677,
+   "company": "Fop experts conseils inc.",
+   "hours_open": 2.0,
+   "title": "network security analyst",
+   "uid": "jobbank:network analyst:50976365"
+  },
+  {
+   "closed_at": 1797962677,
+   "company": "Tastylive",
+   "hours_open": 18.8,
+   "title": "Junior Software Engineer",
+   "uid": "simplify:listings:00f745db-8d23-438c-9a96-300500538297"
+  },
+  {
+   "closed_at": 1797962677,
+   "company": "Fop experts conseils inc.",
+   "hours_open": 2.0,
+   "title": "information technology (IT) security analyst",
+   "uid": "jobbank:information security analyst:50976364"
+  },
+  {
+   "closed_at": 1797962677,
+   "company": "Calgary Winter Club",
+   "hours_open": 188.3,
+   "title": "communications specialist",
+   "uid": "jobbank:specialiste infrastructure:50923841"
+  },
+  {
+   "closed_at": 1797962677,
+   "company": "Media Graph Depot Inc.",
+   "hours_open": 355.5,
+   "title": "Web application developer",
+   "uid": "jobbank:developpeur junior:50878789"
+  },
+  {
+   "closed_at": 1797962677,
+   "company": "Amazon",
+   "hours_open": 164.1,
+   "title": "Software Development Engineer, S3 Repair",
+   "uid": "amazon:amazon:10629008"
+  },
+  {
+   "closed_at": 1797962677,
+   "company": "neurohire.ai",
+   "hours_open": 18.5,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50955888"
+  },
+  {
+   "closed_at": 1797962677,
+   "company": "accenturefederalservices",
+   "hours_open": 164.1,
+   "title": "Information System Security Engineer (ISSE) ",
+   "uid": "greenhouse:accenturefederalservices:4735683006"
   }
  ],
- "count": 811,
- "updated_at": 1797955567
+ "count": 809,
+ "updated_at": 1797962679
 }
