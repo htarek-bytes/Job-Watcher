@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797532627,
-   "company": "Amazon",
-   "hours_open": 44.7,
-   "title": "Software Developer - Live Events, Live Events Engineering Team",
-   "uid": "amazon:amazon:10623379"
-  },
-  {
-   "closed_at": 1797532627,
    "company": "kairospower",
    "hours_open": 1393.7,
    "title": "PITA Pre-Commissioning Engineer",
@@ -5599,8 +5592,15 @@
    "hours_open": 2329.6,
    "title": "information systems analyst - computer systems",
    "uid": "jobbank:systems analyst:50302902"
+  },
+  {
+   "closed_at": 1797981420,
+   "company": "WORLDWIDE WE GROW LTD.",
+   "hours_open": 1663.8,
+   "title": "computer systems analyst",
+   "uid": "jobbank:systems analyst:50495348"
   }
  ],
- "count": 804,
- "updated_at": 1797981085
+ "count": 801,
+ "updated_at": 1797981421
 }
