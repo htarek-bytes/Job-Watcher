@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797475989,
-   "company": "backbone",
-   "hours_open": 2503.0,
-   "title": "Founding Engineer, Forward Deployed",
-   "uid": "ashby:backbone:6900ff42-1dde-4fa5-9695-a7ecad7402eb"
-  },
-  {
-   "closed_at": 1797475989,
-   "company": "backbone",
-   "hours_open": 2503.0,
-   "title": "Founding Engineer, Backend & Infra",
-   "uid": "ashby:backbone:ba8c05b9-5553-4b47-bf89-ff841ba0d163"
-  },
-  {
-   "closed_at": 1797475989,
    "company": "RTX",
    "hours_open": 2.5,
    "title": "Software Engineer 1",
@@ -5599,8 +5585,22 @@
    "hours_open": 1396.0,
    "title": "New Grad Engineer I - Summer 2027",
    "uid": "workday:hntb.wd5/hntb_university_careers:New-Grad-Engineer-I---Summer-2027_R-31387"
+  },
+  {
+   "closed_at": 1797912519,
+   "company": "Source Code",
+   "hours_open": 4.8,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50973767"
+  },
+  {
+   "closed_at": 1797912519,
+   "company": "Global Fleet Management Inc.",
+   "hours_open": 1554.3,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:information systems analyst:50302902"
   }
  ],
- "count": 808,
- "updated_at": 1797911994
+ "count": 802,
+ "updated_at": 1797912520
 }
