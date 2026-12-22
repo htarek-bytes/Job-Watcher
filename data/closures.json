@@ -1,34 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797475989,
-   "company": "RTX",
-   "hours_open": 2.5,
-   "title": "Software Engineer 1",
-   "uid": "simplify:listings:2047add8-0850-4f6e-bb86-db34ceba6343"
-  },
-  {
-   "closed_at": 1797477940,
-   "company": "INFOYA",
-   "hours_open": 0.5,
-   "title": "software developer",
-   "uid": "jobbank:entry level software developer:50935564"
-  },
-  {
-   "closed_at": 1797477940,
-   "company": "Mercor",
-   "hours_open": 53.7,
-   "title": "server administrator",
-   "uid": "jobbank:infrastructure analyst:50918013"
-  },
-  {
-   "closed_at": 1797477940,
-   "company": "Nike",
-   "hours_open": 290.1,
-   "title": "Software Engineer 1 - CP&I",
-   "uid": "simplify:listings:f29ad5c1-7ba3-4ef5-8641-9a8f9376305a"
-  },
-  {
    "closed_at": 1797488269,
    "company": "McCain Foods",
    "hours_open": 180.2,
@@ -5599,8 +5571,36 @@
    "hours_open": 1554.3,
    "title": "information systems analyst - computer systems",
    "uid": "jobbank:information systems analyst:50302902"
+  },
+  {
+   "closed_at": 1797912813,
+   "company": "nidec",
+   "hours_open": 129.9,
+   "title": "Test Engineer Co-Op",
+   "uid": "workday:nidec.wd1/nidec:Test-Engineer-Co-Op_R0018589"
+  },
+  {
+   "closed_at": 1797912813,
+   "company": "andurilindustries",
+   "hours_open": 1910.8,
+   "title": "Systems Test Engineer, IBCS-M",
+   "uid": "greenhouse:andurilindustries:5255079007"
+  },
+  {
+   "closed_at": 1797912813,
+   "company": "neurohire.ai",
+   "hours_open": 4.9,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
+  },
+  {
+   "closed_at": 1797912813,
+   "company": "WORLDWIDE WE GROW LTD.",
+   "hours_open": 1644.8,
+   "title": "computer systems analyst",
+   "uid": "jobbank:systems analyst:50495348"
   }
  ],
- "count": 802,
- "updated_at": 1797912520
+ "count": 804,
+ "updated_at": 1797912813
 }
