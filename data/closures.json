@@ -3,27 +3,6 @@
   {
    "closed_at": 1797488269,
    "company": "spacex",
-   "hours_open": 1477.3,
-   "title": "Wifi & RF Compliance Test Engineer (Starlink)",
-   "uid": "greenhouse:spacex:8892607002"
-  },
-  {
-   "closed_at": 1797488269,
-   "company": "spacex",
-   "hours_open": 1161.1,
-   "title": "IT Network Administrator",
-   "uid": "greenhouse:spacex:8924408002"
-  },
-  {
-   "closed_at": 1797488269,
-   "company": "spacex",
-   "hours_open": 2509.3,
-   "title": "Full Stack Engineer, Flight Software",
-   "uid": "greenhouse:spacex:8769729002"
-  },
-  {
-   "closed_at": 1797488269,
-   "company": "spacex",
    "hours_open": 2509.3,
    "title": "Security Software Engineer (Starlink)",
    "uid": "greenhouse:spacex:8719865002"
@@ -5599,8 +5578,29 @@
    "hours_open": 2025.6,
    "title": "Software Engineer I",
    "uid": "workday:wattswater.wd5/external:Software-Engineer-I_10017656"
+  },
+  {
+   "closed_at": 1797939169,
+   "company": "Astra North Infoteck Inc.",
+   "hours_open": 9.7,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:control systems analyst:50929472"
+  },
+  {
+   "closed_at": 1797939169,
+   "company": "aerovect",
+   "hours_open": 769.1,
+   "title": "Embedded Linux Software Engineer",
+   "uid": "ashby:aerovect:49403b08-400b-43e7-91f8-709c965bda54"
+  },
+  {
+   "closed_at": 1797939169,
+   "company": "neurohire.ai",
+   "hours_open": 12.2,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
   }
  ],
- "count": 802,
- "updated_at": 1797938404
+ "count": 803,
+ "updated_at": 1797939169
 }
