@@ -1,34 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797525602,
-   "company": "Amazon",
-   "hours_open": 160.1,
-   "title": "Software Development Engineer, L7 DDoS (Shield Advanced)",
-   "uid": "amazon:amazon:10622545"
-  },
-  {
-   "closed_at": 1797525602,
-   "company": "andurilindustries",
-   "hours_open": 1169.6,
-   "title": "Software Engineer, ERP Applications & Development",
-   "uid": "greenhouse:andurilindustries:5279793007"
-  },
-  {
-   "closed_at": 1797525602,
-   "company": "accenturefederalservices",
-   "hours_open": 1487.7,
-   "title": "Cleared DevOps Engineer",
-   "uid": "greenhouse:accenturefederalservices:4722644006"
-  },
-  {
-   "closed_at": 1797532627,
-   "company": "Amazon",
-   "hours_open": 44.7,
-   "title": "Software Development Engineer, AI/ML",
-   "uid": "amazon:amazon:10630095"
-  },
-  {
    "closed_at": 1797532627,
    "company": "Amazon",
    "hours_open": 44.7,
@@ -5599,8 +5571,36 @@
    "hours_open": 267.1,
    "title": "SDE, Constellation Operations, Amazon Leo",
    "uid": "amazon:amazon:10627195"
+  },
+  {
+   "closed_at": 1797981084,
+   "company": "eqbank",
+   "hours_open": 1805.3,
+   "title": "Intern - Software Engineer, Winter 2027",
+   "uid": "lever:eqbank:c924506b-22ad-4906-aea5-61d9b79163f3"
+  },
+  {
+   "closed_at": 1797981084,
+   "company": "rainfocus",
+   "hours_open": 1340.8,
+   "title": "Solution Consultant (Remote)",
+   "uid": "lever:rainfocus:c7253f14-be11-4c95-880d-2f6908b1749e"
+  },
+  {
+   "closed_at": 1797981084,
+   "company": "Honeywell Aerospace",
+   "hours_open": 780.7,
+   "title": "Hardware Engineer 1",
+   "uid": "simplify:listings:d1ff3811-40e9-4c27-bea2-4157e6878b14"
+  },
+  {
+   "closed_at": 1797981084,
+   "company": "Global Fleet Management Inc.",
+   "hours_open": 2329.6,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:systems analyst:50302902"
   }
  ],
- "count": 814,
- "updated_at": 1797980299
+ "count": 804,
+ "updated_at": 1797981085
 }
