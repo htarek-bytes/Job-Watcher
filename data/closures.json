@@ -1,83 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797489236,
-   "company": "agile-defense",
-   "hours_open": 633.5,
-   "title": "Web Developer - Intermediate (Maven)",
-   "uid": "lever:agile-defense:959c51fa-4c5f-486d-8765-c28257b43b76"
-  },
-  {
-   "closed_at": 1797489236,
-   "company": "zone5technologies",
-   "hours_open": 633.5,
-   "title": "Developmental Test Engineer",
-   "uid": "greenhouse:zone5technologies:5481034008"
-  },
-  {
-   "closed_at": 1797489236,
-   "company": "voyagertechnologiesinc",
-   "hours_open": 1134.8,
-   "title": "Propulsion Test Engineer",
-   "uid": "greenhouse:voyagertechnologiesinc:4452421009"
-  },
-  {
-   "closed_at": 1797489236,
-   "company": "agile-defense",
-   "hours_open": 1711.2,
-   "title": "Systems Administrator - Unified Capabilities",
-   "uid": "lever:agile-defense:29729ddf-b112-4cd5-99ba-d5064284cded"
-  },
-  {
-   "closed_at": 1797489236,
-   "company": "agile-defense",
-   "hours_open": 1711.2,
-   "title": "Systems Administrator - Virtualization (Intermediate)",
-   "uid": "lever:agile-defense:36267593-a3d4-402d-8851-3e6dee32c1e9"
-  },
-  {
-   "closed_at": 1797489236,
-   "company": "twosixtechnologies",
-   "hours_open": 2497.6,
-   "title": "Systems Engineer",
-   "uid": "greenhouse:twosixtechnologies:6179594004"
-  },
-  {
-   "closed_at": 1797489236,
-   "company": "stokespacetechnologies",
-   "hours_open": 56.3,
-   "title": "Mechanical Design Engineer - Heavy GSE Mechanisms",
-   "uid": "greenhouse:stokespacetechnologies:6150704004"
-  },
-  {
-   "closed_at": 1797489236,
-   "company": "stokespacetechnologies",
-   "hours_open": 56.3,
-   "title": "IT Operations Engineer",
-   "uid": "greenhouse:stokespacetechnologies:6101933004"
-  },
-  {
-   "closed_at": 1797489236,
-   "company": "twosixtechnologies",
-   "hours_open": 2497.6,
-   "title": "DevOps Engineer",
-   "uid": "greenhouse:twosixtechnologies:5775367004"
-  },
-  {
-   "closed_at": 1797489236,
-   "company": "trueanomalyinc",
-   "hours_open": 2522.2,
-   "title": "Software Engineer I, Full Stack (New Grad)",
-   "uid": "greenhouse:trueanomalyinc:5092069007"
-  },
-  {
-   "closed_at": 1797491661,
-   "company": "Mercor",
-   "hours_open": 57.5,
-   "title": "server administrator",
-   "uid": "jobbank:infrastructure analyst:50918013"
-  },
-  {
    "closed_at": 1797491661,
    "company": "Tsuut'ina Nation",
    "hours_open": 312.2,
@@ -5599,8 +5522,85 @@
    "hours_open": 131.3,
    "title": "Software Engineer ",
    "uid": "ashby:meow:09ed72a6-32f0-4215-bd13-c23ac18c87e1"
+  },
+  {
+   "closed_at": 1797955565,
+   "company": "EMCI TV",
+   "hours_open": 23.1,
+   "title": "Web developer",
+   "uid": "jobbank:junior programmer:50970825"
+  },
+  {
+   "closed_at": 1797955565,
+   "company": "Royal Bank of Canada",
+   "hours_open": 16.8,
+   "title": "Machine Learning Software Engineer New Grad",
+   "uid": "simplify:listings:bb608cf4-eb86-4168-8c92-f6089b9f9ea6"
+  },
+  {
+   "closed_at": 1797955565,
+   "company": "MageMontreal",
+   "hours_open": 126.8,
+   "title": "cloud developer",
+   "uid": "jobbank:developpeur junior:50941576"
+  },
+  {
+   "closed_at": 1797955565,
+   "company": "Republic Services",
+   "hours_open": 135.0,
+   "title": "Full Stack Engineer 1",
+   "uid": "simplify:listings:6d0c5ff2-e1ad-4ea1-b1b4-2cdcc9a4a75d"
+  },
+  {
+   "closed_at": 1797955565,
+   "company": "betatechnologiesinc",
+   "hours_open": 765.3,
+   "title": "Aerodynamics Engineer, Flight Sciences",
+   "uid": "greenhouse:betatechnologiesinc:4429901009"
+  },
+  {
+   "closed_at": 1797955565,
+   "company": "betatechnologiesinc",
+   "hours_open": 765.3,
+   "title": "Mechanical Design Engineer, Production Tooling",
+   "uid": "greenhouse:betatechnologiesinc:4211341009"
+  },
+  {
+   "closed_at": 1797955565,
+   "company": "reddit",
+   "hours_open": 1600.3,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
+  },
+  {
+   "closed_at": 1797955565,
+   "company": "neurohire.ai",
+   "hours_open": 16.8,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
+  },
+  {
+   "closed_at": 1797955565,
+   "company": "Ciena",
+   "hours_open": 1312.5,
+   "title": "Routing/IP Software Engineer New Grad",
+   "uid": "simplify:listings:e6907f43-71de-428c-8324-c647aedfa475"
+  },
+  {
+   "closed_at": 1797955565,
+   "company": "Ferrovial",
+   "hours_open": 770.8,
+   "title": "Traffic & Revenue Junior Engineer Trainee",
+   "uid": "simplify:listings:f374347b-d673-45e7-a373-d37ffa4acf3d"
+  },
+  {
+   "closed_at": 1797955565,
+   "company": "RTX",
+   "hours_open": 1984.9,
+   "title": "Software Engineer 1",
+   "uid": "simplify:listings:6162982e-4ddb-4316-b2dc-5ab2cb383340"
   }
  ],
- "count": 805,
- "updated_at": 1797940221
+ "count": 811,
+ "updated_at": 1797955567
 }
