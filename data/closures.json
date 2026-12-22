@@ -1,41 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797488269,
-   "company": "spacex",
-   "hours_open": 2509.3,
-   "title": "Software Engineer, Applied AI (Starlink) ",
-   "uid": "greenhouse:spacex:8637712002"
-  },
-  {
-   "closed_at": 1797488269,
-   "company": "spacex",
-   "hours_open": 2509.3,
-   "title": "Hardware Test Engineer (Starlink)",
-   "uid": "greenhouse:spacex:8565090002"
-  },
-  {
-   "closed_at": 1797489236,
-   "company": "zscaler",
-   "hours_open": 130.7,
-   "title": "Commercial Sales Engineer - SMB",
-   "uid": "greenhouse:zscaler:5320740007"
-  },
-  {
-   "closed_at": 1797489236,
-   "company": "vast",
-   "hours_open": 1282.8,
-   "title": "Haven Certification Engineer",
-   "uid": "greenhouse:vast:4719831006"
-  },
-  {
-   "closed_at": 1797489236,
-   "company": "taxreliefadvocates",
-   "hours_open": 1331.3,
-   "title": "Data Engineer (AI Infrastructure)",
-   "uid": "greenhouse:taxreliefadvocates:5446094008"
-  },
-  {
    "closed_at": 1797489236,
    "company": "agile-defense",
    "hours_open": 633.5,
@@ -5599,8 +5564,43 @@
    "hours_open": 2647.2,
    "title": "Software Engineer - 2027 New Grads",
    "uid": "ashby:ellipsislabs:256c2ec2-01c8-4ff6-9ad0-b926fe40472d"
+  },
+  {
+   "closed_at": 1797940220,
+   "company": "january",
+   "hours_open": 131.5,
+   "title": "Software Engineer",
+   "uid": "ashby:january:b59cf668-da08-40ae-818c-99cbc810d13f"
+  },
+  {
+   "closed_at": 1797940220,
+   "company": "maxinsights",
+   "hours_open": 57.6,
+   "title": "Machine Learning Engineer Intern - Video Foundation Models & Agentic AI",
+   "uid": "ashby:maxinsights:5c921b00-e1eb-47d1-8a1b-ca50e5ac926d"
+  },
+  {
+   "closed_at": 1797940220,
+   "company": "madhive",
+   "hours_open": 1350.3,
+   "title": "Software Engineer, Financial Systems",
+   "uid": "ashby:madhive:b95e6485-c017-49a0-a966-61f68404279c"
+  },
+  {
+   "closed_at": 1797940220,
+   "company": "neurohire.ai",
+   "hours_open": 12.3,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50955888"
+  },
+  {
+   "closed_at": 1797940220,
+   "company": "meow",
+   "hours_open": 131.3,
+   "title": "Software Engineer ",
+   "uid": "ashby:meow:09ed72a6-32f0-4215-bd13-c23ac18c87e1"
   }
  ],
  "count": 805,
- "updated_at": 1797939449
+ "updated_at": 1797940221
 }
