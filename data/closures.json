@@ -1,97 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797467600,
-   "company": "ontic",
-   "hours_open": 2503.6,
-   "title": "Analytics Engineer ",
-   "uid": "ashby:ontic:27d32707-54e2-47be-be62-376df6d2b0f3"
-  },
-  {
-   "closed_at": 1797467600,
-   "company": "notion",
-   "hours_open": 1890.3,
-   "title": "Security Engineer, Detection and Response",
-   "uid": "ashby:notion:06e1d3a8-2706-4ed9-9fe6-8b69607de18e"
-  },
-  {
-   "closed_at": 1797467600,
-   "company": "realmalliance",
-   "hours_open": 2515.9,
-   "title": "Software Engineer - Intern",
-   "uid": "ashby:realmalliance:a8a2f78e-1c28-4b52-a77a-c2b2ad9b7a8a"
-  },
-  {
-   "closed_at": 1797467600,
-   "company": "realmalliance",
-   "hours_open": 2528.6,
-   "title": "Software Engineer - New Grad",
-   "uid": "ashby:realmalliance:56d8b433-31ad-43a2-997e-b8538f5f2c9f"
-  },
-  {
-   "closed_at": 1797467600,
-   "company": "archer56",
-   "hours_open": 2375.0,
-   "title": "Powertrain Manufacturing Test Engineer",
-   "uid": "greenhouse:archer56:7577550003"
-  },
-  {
-   "closed_at": 1797467600,
-   "company": "Workada",
-   "hours_open": 111.8,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50904762"
-  },
-  {
-   "closed_at": 1797467600,
-   "company": "meow",
-   "hours_open": 2150.5,
-   "title": "Software Engineer ",
-   "uid": "ashby:meow:0db09b6a-9ee7-4787-997c-5aace86322d1"
-  },
-  {
-   "closed_at": 1797469659,
-   "company": "voleon",
-   "hours_open": 2504.2,
-   "title": "Software Engineer, Data Infrastructure",
-   "uid": "ashby:voleon:7349c67c-ddff-48a3-8731-07c158ae331d"
-  },
-  {
-   "closed_at": 1797469659,
-   "company": "shield",
-   "hours_open": 532.0,
-   "title": "2027 Summer Intern - Software Engineering - 5815",
-   "uid": "ashby:shield:f96617c2-a120-4b3b-844d-790fcda42503"
-  },
-  {
-   "closed_at": 1797469659,
-   "company": "triumph-arcade",
-   "hours_open": 490.7,
-   "title": "Infrastructure Engineer",
-   "uid": "ashby:triumph-arcade:1f08553b-3e9b-4c31-afa0-960edf7e5d4c"
-  },
-  {
-   "closed_at": 1797469659,
-   "company": "Wallrus Creative Technologies",
-   "hours_open": 17.6,
-   "title": "computer game developer",
-   "uid": "jobbank:junior programmer:50925217"
-  },
-  {
-   "closed_at": 1797469659,
-   "company": "Amazon",
-   "hours_open": 51.4,
-   "title": "Software Development Engineer, Ads AI Core Infra",
-   "uid": "amazon:amazon:10627529"
-  },
-  {
-   "closed_at": 1797469659,
-   "company": "Amazon",
-   "hours_open": 144.5,
-   "title": "Software Development Engineer, L7 DDoS (Shield Advanced)",
-   "uid": "amazon:amazon:10622545"
-  },
-  {
    "closed_at": 1797469659,
    "company": "watershed",
    "hours_open": 1481.7,
@@ -5599,8 +5508,99 @@
    "hours_open": 76.7,
    "title": "Software Engineering Intern",
    "uid": "workday:copart.wd12/copart:Software-Engineering-Intern_JR109689"
+  },
+  {
+   "closed_at": 1797904376,
+   "company": "PolicyAdvisor Brokerage Inc.",
+   "hours_open": 9.0,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50968887"
+  },
+  {
+   "closed_at": 1797904376,
+   "company": "Snideys Sales & Service",
+   "hours_open": 126.2,
+   "title": "technician, telecommunications",
+   "uid": "jobbank:telecommunications analyst:50937183"
+  },
+  {
+   "closed_at": 1797904376,
+   "company": "Sure Grip Hand Controls",
+   "hours_open": 153.8,
+   "title": "computer numerical control (CNC) programmer",
+   "uid": "jobbank:control systems analyst:50921106"
+  },
+  {
+   "closed_at": 1797904376,
+   "company": "Analyst Technical Solutions",
+   "hours_open": 74.0,
+   "title": "server administrator",
+   "uid": "jobbank:linux administrator:50917840"
+  },
+  {
+   "closed_at": 1797904376,
+   "company": "Borrowell",
+   "hours_open": 222.9,
+   "title": "server administrator",
+   "uid": "jobbank:linux administrator:50915209"
+  },
+  {
+   "closed_at": 1797904376,
+   "company": "corvus-robotics",
+   "hours_open": 757.0,
+   "title": "Quality & Integration Engineer",
+   "uid": "ashby:corvus-robotics:a23176d1-2553-4c03-bf0d-897a40dd54d5"
+  },
+  {
+   "closed_at": 1797904376,
+   "company": "bridger",
+   "hours_open": 2652.9,
+   "title": "Early Career Product Engineer",
+   "uid": "ashby:bridger:5a4a77e4-31a0-40c6-8e3d-9b5c6205943f"
+  },
+  {
+   "closed_at": 1797904376,
+   "company": "neurohire.ai",
+   "hours_open": 2.3,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50955888"
+  },
+  {
+   "closed_at": 1797904376,
+   "company": "fmr",
+   "hours_open": 1119.1,
+   "title": "Systems Analyst Intern",
+   "uid": "workday:fmr.wd1/targeted:Systems-Analyst-Intern_2137961"
+  },
+  {
+   "closed_at": 1797904376,
+   "company": "flir",
+   "hours_open": 2637.3,
+   "title": "NHRC Software Engineering Internship (Summer 2027)",
+   "uid": "workday:flir.wd1/flircareers:NHRC-Software-Engineering-Internship--Summer-2027-_REQ36193"
+  },
+  {
+   "closed_at": 1797904376,
+   "company": "flir",
+   "hours_open": 2637.3,
+   "title": "EADSIM Software Engineering Intern (Summer 2027)",
+   "uid": "workday:flir.wd1/flircareers:EADSIM-Software-Engineering-Intern--Summer-2027-_REQ36667"
+  },
+  {
+   "closed_at": 1797904376,
+   "company": "dmainc",
+   "hours_open": 1418.5,
+   "title": "Workday Solutions Engineer",
+   "uid": "workday:dmainc.wd5/dma:Workday-Solutions-Engineer_REQ743"
+  },
+  {
+   "closed_at": 1797904376,
+   "company": "Exelixis",
+   "hours_open": 1274.8,
+   "title": "Associate Engineer - AI and Agentics",
+   "uid": "simplify:listings:07094ae9-493c-4bbc-a623-42555d77865c"
   }
  ],
- "count": 804,
- "updated_at": 1797896374
+ "count": 813,
+ "updated_at": 1797904377
 }

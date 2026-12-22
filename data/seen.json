@@ -1,5 +1,5 @@
 {
- "count": 14583,
+ "count": 14589,
  "uids": {
   "amazon:amazon:10512552": 1788454653,
   "amazon:amazon:10512990": 1788454653,
@@ -2024,6 +2024,7 @@
   "ashby:solink:1e493e4c-0bf4-4535-875c-9c928dd88971": 1788887337,
   "ashby:solink:8493613d-ea47-4182-ac0b-f5f24d11f49e": 1790971088,
   "ashby:solink:c973029a-83fa-449e-b4a9-0a1514165430": 1791220236,
+  "ashby:solink:ceafcc44-ebe2-4299-96b2-0a0196ca56ee": 1797904376,
   "ashby:speechmatics:bc473935-1123-4065-a5e3-68601916bd00": 1795829567,
   "ashby:spruceid:3d182b7f-482e-45b2-8668-f04f0b5fda8e": 1791470986,
   "ashby:spruceid:491c3062-8aae-425f-bcc7-9451ff180997": 1791470986,
@@ -6960,6 +6961,7 @@
   "jobbank:control systems analyst:50891221": 1797522953,
   "jobbank:control systems analyst:50918102": 1797229312,
   "jobbank:control systems analyst:50921106": 1797350708,
+  "jobbank:control systems analyst:50929472": 1797904376,
   "jobbank:control systems analyst:50929931": 1797350708,
   "jobbank:control systems analyst:50933208": 1797406933,
   "jobbank:control systems analyst:50959842": 1797625898,
@@ -7649,6 +7651,8 @@
   "jobbank:linux administrator:50917840": 1797637892,
   "jobbank:linux administrator:50932901": 1797450104,
   "jobbank:linux administrator:50969308": 1797873140,
+  "jobbank:linux administrator:50973188": 1797904376,
+  "jobbank:linux administrator:50974021": 1797904376,
   "jobbank:network administrator:49542881": 1788887337,
   "jobbank:network administrator:49613158": 1788887337,
   "jobbank:network administrator:49654254": 1788887337,
@@ -12880,9 +12884,11 @@
   "workday:entegris.wd1/entegriscareers:Materials-Solutions-Engineering-Intern---Summer-2027_REQ-15856": 1795646861,
   "workday:entegris.wd1/entegriscareers:Materials-Solutions-Engineering-Intern---Summer-2027_REQ-15860": 1795368237,
   "workday:entegris.wd1/entegriscareers:Mechanical-Test-Engineer-Co-Op_REQ-14477-1": 1789089172,
+  "workday:entegris.wd1/entegriscareers:Product-Development-Engineering-Intern_REQ-15875": 1797904376,
   "workday:entegris.wd1/entegriscareers:Quality-Engineer-Co-Op_REQ-14434": 1788979927,
   "workday:entegris.wd1/entegriscareers:Reliability-Engineer-Co-Op_REQ-14399": 1789089172,
   "workday:entegris.wd1/entegriscareers:Solutions-Engineering-Co-Op_REQ-14431": 1789070853,
+  "workday:entegris.wd1/entegriscareers:Solutions-Engineering-Intern_REQ-15884": 1797904376,
   "workday:entrust.wd1/entrustcareers:Intern--Software-Development---Hybrid-in-Ottawa_R004360": 1790174707,
   "workday:entrust.wd1/entrustcareers:Software-Engineer-Co-op_R004416": 1791363327,
   "workday:entrust.wd1/entrustcareers:Software-Engineering-Co-op_R004425": 1792216167,
@@ -14585,5 +14591,5 @@
   "workday:zoll.wd5/ZOLLMedicalCorp:Software-Engineering-Intern_R20923": 1795544022,
   "workday:zoom.wd5/zoom:Solutions-Engineer---Federal_R19541": 1789106107
  },
- "updated_at": 1797896374
+ "updated_at": 1797904377
 }
