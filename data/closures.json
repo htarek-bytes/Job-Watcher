@@ -1,34 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797499190,
-   "company": "Amazon",
-   "hours_open": 204.5,
-   "title": "Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services",
-   "uid": "amazon:amazon:10623792"
-  },
-  {
-   "closed_at": 1797499190,
-   "company": "Amazon",
-   "hours_open": 179.5,
-   "title": "Software Engineer, DynamoDB Performance",
-   "uid": "amazon:amazon:10625030"
-  },
-  {
-   "closed_at": 1797499190,
-   "company": "zoox",
-   "hours_open": 1499.3,
-   "title": "Systems Integration Engineer",
-   "uid": "lever:zoox:ac297a1f-2bd3-42bc-9f4f-7fdeb0273e06"
-  },
-  {
-   "closed_at": 1797499190,
-   "company": "Workada",
-   "hours_open": 104.6,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50914943"
-  },
-  {
    "closed_at": 1797502649,
    "company": "AbbVie",
    "hours_open": 45.4,
@@ -5599,8 +5571,36 @@
    "hours_open": 164.1,
    "title": "Information System Security Engineer (ISSE) ",
    "uid": "greenhouse:accenturefederalservices:4735683006"
+  },
+  {
+   "closed_at": 1797963257,
+   "company": "Intuit",
+   "hours_open": 281.6,
+   "title": "Full-Stack Software Developer 1",
+   "uid": "simplify:listings:5bdb1d10-b4ca-450c-a362-ad120b83ef27"
+  },
+  {
+   "closed_at": 1797963257,
+   "company": "mercury",
+   "hours_open": 1427.7,
+   "title": "Software Engineer - AI Experiences",
+   "uid": "greenhouse:mercury:6233238004"
+  },
+  {
+   "closed_at": 1797963257,
+   "company": "minutebox",
+   "hours_open": 711.1,
+   "title": "Solutions Consultant",
+   "uid": "bamboohr:minutebox:41"
+  },
+  {
+   "closed_at": 1797963257,
+   "company": "neurohire.ai",
+   "hours_open": 18.9,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
   }
  ],
- "count": 809,
- "updated_at": 1797962679
+ "count": 804,
+ "updated_at": 1797963257
 }
