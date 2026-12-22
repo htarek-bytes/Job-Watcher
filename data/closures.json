@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797488269,
-   "company": "McCain Foods",
-   "hours_open": 180.2,
-   "title": "software developer",
-   "uid": "jobbank:developpeur junior:50890422"
-  },
-  {
-   "closed_at": 1797488269,
    "company": "Lakeland Roman Catholic Separate School Division",
    "hours_open": 180.2,
    "title": "computer systems analyst",
@@ -5599,8 +5592,15 @@
    "hours_open": 1644.8,
    "title": "computer systems analyst",
    "uid": "jobbank:systems analyst:50495348"
+  },
+  {
+   "closed_at": 1797913082,
+   "company": "roche",
+   "hours_open": 29.5,
+   "title": "2027 Summer Intern - Systems Development / Systems Engineer",
+   "uid": "workday:roche.wd3/roche-ext:XMLNAME-2027-Summer-Intern---Systems-Development---Systems-Engineer_202611-130726-1"
   }
  ],
- "count": 804,
- "updated_at": 1797912813
+ "count": 801,
+ "updated_at": 1797913082
 }
