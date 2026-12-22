@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797488269,
-   "company": "rocketlab",
-   "hours_open": 349.9,
-   "title": "HITL Engineer I",
-   "uid": "greenhouse:rocketlab:8219680003"
-  },
-  {
-   "closed_at": 1797488269,
-   "company": "spacex",
-   "hours_open": 1436.7,
-   "title": "Application Software Engineer, Flight Software",
-   "uid": "greenhouse:spacex:8899128002"
-  },
-  {
-   "closed_at": 1797488269,
    "company": "spacex",
    "hours_open": 1477.3,
    "title": "Wifi & RF Compliance Test Engineer (Starlink)",
@@ -5599,8 +5585,22 @@
    "hours_open": 2001.9,
    "title": "information systems analyst - computer systems",
    "uid": "jobbank:systems analyst:50392352"
+  },
+  {
+   "closed_at": 1797938403,
+   "company": "coinbase",
+   "hours_open": 426.3,
+   "title": "Software Engineer",
+   "uid": "greenhouse:coinbase:8443733"
+  },
+  {
+   "closed_at": 1797938403,
+   "company": "wattswater",
+   "hours_open": 2025.6,
+   "title": "Software Engineer I",
+   "uid": "workday:wattswater.wd5/external:Software-Engineer-I_10017656"
   }
  ],
- "count": 805,
- "updated_at": 1797928022
+ "count": 802,
+ "updated_at": 1797938404
 }
