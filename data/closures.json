@@ -2,90 +2,6 @@
  "closed": [
   {
    "closed_at": 1797602462,
-   "company": "McDonald's",
-   "hours_open": 37.6,
-   "title": "Software Engineer 1",
-   "uid": "simplify:listings:8fef5219-fbc2-4356-9873-1dbf7abe7b3b"
-  },
-  {
-   "closed_at": 1797602462,
-   "company": "Anton Paar",
-   "hours_open": 27.7,
-   "title": "Technical Sales Consultant Analytical Chemistry",
-   "uid": "smartrecruiters:AntonPaar1:744000167224819"
-  },
-  {
-   "closed_at": 1797602462,
-   "company": "Machina Cognita Technologies",
-   "hours_open": 15.5,
-   "title": "Junior Software Engineer",
-   "uid": "simplify:listings:9565d2f5-9254-47c9-a8f3-2cd649d64097"
-  },
-  {
-   "closed_at": 1797602462,
-   "company": "Dexcom",
-   "hours_open": 324.7,
-   "title": "Software Development Engineer 1",
-   "uid": "simplify:listings:b563ac98-24c2-4f6d-b815-032c2d78ba6e"
-  },
-  {
-   "closed_at": 1797602462,
-   "company": "Anton Paar",
-   "hours_open": 518.3,
-   "title": "Technical Sales and Service  Representative (m/f/x)",
-   "uid": "smartrecruiters:AntonPaar1:744000163879947"
-  },
-  {
-   "closed_at": 1797602462,
-   "company": "poka",
-   "hours_open": 1077.4,
-   "title": "GTM Engineer",
-   "uid": "greenhouse:poka:6242198004"
-  },
-  {
-   "closed_at": 1797602462,
-   "company": "altentechnologyusa",
-   "hours_open": 1269.1,
-   "title": "Design Release Engineer - Power Liftgate / Tailgate",
-   "uid": "greenhouse:altentechnologyusa:5272959007"
-  },
-  {
-   "closed_at": 1797602462,
-   "company": "doordashusa",
-   "hours_open": 2227.7,
-   "title": "Software Engineer, Full Stack - Developer Insights",
-   "uid": "greenhouse:doordashusa:8207877"
-  },
-  {
-   "closed_at": 1797602462,
-   "company": "altentechnologyusa",
-   "hours_open": 1269.1,
-   "title": "Design Release Engineer",
-   "uid": "greenhouse:altentechnologyusa:5272944007"
-  },
-  {
-   "closed_at": 1797602462,
-   "company": "Oracle",
-   "hours_open": 675.6,
-   "title": "Software Engineer New Grad Intern",
-   "uid": "simplify:listings:f8eb5b90-15f9-403c-a3df-35919821fb66"
-  },
-  {
-   "closed_at": 1797602462,
-   "company": "Micron Technology",
-   "hours_open": 1527.4,
-   "title": "Computer Engineer New Grad - Central Engineering",
-   "uid": "simplify:listings:25e41706-146c-4f0f-957d-7f2cd557405e"
-  },
-  {
-   "closed_at": 1797602462,
-   "company": "Applied Intuition",
-   "hours_open": 2577.7,
-   "title": "Hardware Integration Engineer New Grad",
-   "uid": "simplify:listings:d1b109a6-58b7-44a3-8f0d-f218c896370a"
-  },
-  {
-   "closed_at": 1797602462,
    "company": "Composio",
    "hours_open": 2577.7,
    "title": "Fullstack Engineer New Grad - Product Team",
@@ -5599,8 +5515,92 @@
    "hours_open": 800.8,
    "title": "Engineer I, Software - Perception - New Grad - 6135",
    "uid": "ashby:shield:e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7"
+  },
+  {
+   "closed_at": 1798063894,
+   "company": "triumph-arcade",
+   "hours_open": 140.3,
+   "title": "Software Engineer (Operations Technology & Automation)",
+   "uid": "ashby:triumph-arcade:e31c8de8-aecc-49a6-b4e2-3e28b5e5c0b2"
+  },
+  {
+   "closed_at": 1798063894,
+   "company": "triumph-arcade",
+   "hours_open": 140.3,
+   "title": "Data Engineer",
+   "uid": "ashby:triumph-arcade:ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88"
+  },
+  {
+   "closed_at": 1798063894,
+   "company": "triumph-arcade",
+   "hours_open": 165.1,
+   "title": "Infrastructure Engineer",
+   "uid": "ashby:triumph-arcade:d3868a9c-ddc2-420b-8a2d-d1ec02d60cf5"
+  },
+  {
+   "closed_at": 1798063894,
+   "company": "PCL Construction",
+   "hours_open": 159.9,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50940838"
+  },
+  {
+   "closed_at": 1798063894,
+   "company": "marvell",
+   "hours_open": 121.7,
+   "title": "Technical Sales Intern - Account Management",
+   "uid": "workday:marvell.wd1/MarvellCareers:Technical-Sales-Intern---Account-Management_2604615"
+  },
+  {
+   "closed_at": 1798063894,
+   "company": "marvell",
+   "hours_open": 1509.9,
+   "title": "Intern, Application Engineer",
+   "uid": "workday:marvell.wd1/MarvellCareers:Intern--Application-Engineer_2604625"
+  },
+  {
+   "closed_at": 1798063894,
+   "company": "lighting",
+   "hours_open": 1214.2,
+   "title": "Development Engineer Mechanics Intern",
+   "uid": "workday:lighting.wd3/jobs-and-careers:Development-Engineer-Mechanics-Intern_365830"
+  },
+  {
+   "closed_at": 1798063894,
+   "company": "marvell",
+   "hours_open": 1708.0,
+   "title": "Machine Learning Engineer Intern, BS/MS - Summer 2027",
+   "uid": "workday:marvell.wd1/MarvellCareers2:Machine-Learning-Engineer-Intern--BS-MS---Summer-2027_2604989"
+  },
+  {
+   "closed_at": 1798063894,
+   "company": "lighting",
+   "hours_open": 631.2,
+   "title": "Procurement engineer intern",
+   "uid": "workday:lighting.wd3/jobs-and-careers:Procurement-engineer-intern_366718-1"
+  },
+  {
+   "closed_at": 1798063894,
+   "company": "tutor-intelligence",
+   "hours_open": 63.1,
+   "title": "Field Reliability Engineer",
+   "uid": "ashby:tutor-intelligence:92d99aea-d0ce-4c81-ad90-cfb006b8998f"
+  },
+  {
+   "closed_at": 1798063894,
+   "company": "marvell",
+   "hours_open": 779.3,
+   "title": "AI Infrastructure Engineer Intern, MS - Summer 2027",
+   "uid": "workday:marvell.wd1/MarvellCareers2:AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829"
+  },
+  {
+   "closed_at": 1798063894,
+   "company": "marvell",
+   "hours_open": 1679.6,
+   "title": "Hardware Engineer Intern, BS - Summer 2027",
+   "uid": "workday:marvell.wd1/MarvellCareers2:Hardware-Engineer-Intern--BS---Summer-2027_2604975"
   }
  ],
- "count": 806,
- "updated_at": 1798063526
+ "count": 812,
+ "updated_at": 1798063894
 }
