@@ -2,34 +2,6 @@
  "closed": [
   {
    "closed_at": 1797558106,
-   "company": "harvey",
-   "hours_open": 660.7,
-   "title": "Associate Legal Engineer",
-   "uid": "ashby:harvey:ac406ea9-bd7f-4a50-9341-8370ceca3949"
-  },
-  {
-   "closed_at": 1797558106,
-   "company": "Amentum",
-   "hours_open": 1687.8,
-   "title": "Software Engineer 1",
-   "uid": "simplify:listings:4939e8a4-f378-418b-bf25-abaebfdf3b33"
-  },
-  {
-   "closed_at": 1797558106,
-   "company": "Applied Intuition",
-   "hours_open": 2565.4,
-   "title": "Software Engineer New Grad - December 2026",
-   "uid": "simplify:listings:ee50e885-5709-43c5-adf1-bd280a6e8786"
-  },
-  {
-   "closed_at": 1797558106,
-   "company": "Garmin",
-   "hours_open": 559.5,
-   "title": "Embedded Software Engineer 1",
-   "uid": "simplify:listings:243d9414-8ab4-4ca2-b1d1-79505d3f970c"
-  },
-  {
-   "closed_at": 1797558106,
    "company": "Capgemini",
    "hours_open": 351.7,
    "title": "Junior Data & AI Engineer",
@@ -5599,8 +5571,36 @@
    "hours_open": 798.8,
    "title": "Systems Administrator ",
    "uid": "greenhouse:machindustries:4516093009"
+  },
+  {
+   "closed_at": 1798046990,
+   "company": "strongtie",
+   "hours_open": 241.5,
+   "title": "Associate Equipment Software Engineer (Early Career / New Graduate)",
+   "uid": "workday:strongtie.wd1/External:Equipment-Software-Engineer_R8127"
+  },
+  {
+   "closed_at": 1798046990,
+   "company": "neurohire.ai",
+   "hours_open": 42.0,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50955888"
+  },
+  {
+   "closed_at": 1798046990,
+   "company": "Global Fleet Management Inc.",
+   "hours_open": 2347.9,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:systems analyst:50302902"
+  },
+  {
+   "closed_at": 1798046990,
+   "company": "Specialized",
+   "hours_open": 758.9,
+   "title": "Early Career Data Engineer",
+   "uid": "simplify:listings:54a2e01d-6edb-4b24-a780-7cb263d5acaf"
   }
  ],
- "count": 811,
- "updated_at": 1798046307
+ "count": 804,
+ "updated_at": 1798046990
 }
