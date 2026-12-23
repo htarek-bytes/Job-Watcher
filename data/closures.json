@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1797540483,
-   "company": "micron",
-   "hours_open": 27.5,
-   "title": "New College Grad- IT Field Service Engineer",
-   "uid": "workday:micron.wd1/External:New-College-Grad--IT-Field-Service-Engineer_JR119723"
-  },
-  {
-   "closed_at": 1797540483,
-   "company": "affirm",
-   "hours_open": 1822.4,
-   "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
-   "uid": "greenhouse:affirm:8008645003"
-  },
-  {
-   "closed_at": 1797540483,
-   "company": "reddit",
-   "hours_open": 1485.0,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131932"
-  },
-  {
-   "closed_at": 1797540483,
    "company": "Workada",
    "hours_open": 86.4,
    "title": "information technology (IT) analyst",
@@ -5599,8 +5578,29 @@
    "hours_open": 27.9,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50973583"
+  },
+  {
+   "closed_at": 1797995966,
+   "company": "Informed",
+   "hours_open": 173.4,
+   "title": "Geospatial Software Engineer",
+   "uid": "workable:informed-solutions:055AB51BEB"
+  },
+  {
+   "closed_at": 1797995966,
+   "company": "Intetics",
+   "hours_open": 768.7,
+   "title": "1208 Technical Coordinator / Solution Engineer",
+   "uid": "workable:intetics-2:D009665AC2"
+  },
+  {
+   "closed_at": 1797995966,
+   "company": "Liberty Mutual Canada",
+   "hours_open": 1678.6,
+   "title": "Software Developer (Node.js & Python)",
+   "uid": "workable:liberty-mutual-canada:ADD610E6D0"
   }
  ],
- "count": 807,
- "updated_at": 1797995622
+ "count": 803,
+ "updated_at": 1797995966
 }
