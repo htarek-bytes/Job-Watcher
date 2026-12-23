@@ -1,55 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797539212,
-   "company": "EXL",
-   "hours_open": 2560.1,
-   "title": "Junior Software Developer",
-   "uid": "simplify:listings:f9825cd4-5a5a-4643-a150-970091875b43"
-  },
-  {
-   "closed_at": 1797539212,
-   "company": "astranis",
-   "hours_open": 2014.7,
-   "title": "Thermal Associate Engineer (Winter 2027)",
-   "uid": "greenhouse:astranis:4704829006"
-  },
-  {
-   "closed_at": 1797539212,
-   "company": "astranis",
-   "hours_open": 2014.7,
-   "title": "Thermal Associate Engineer (Summer 2027)",
-   "uid": "greenhouse:astranis:4704831006"
-  },
-  {
-   "closed_at": 1797539212,
-   "company": "andurilindustries",
-   "hours_open": 2521.8,
-   "title": "System Engineer, ModSim, Joint Simulation Environment (JSE)",
-   "uid": "greenhouse:andurilindustries:5216720007"
-  },
-  {
-   "closed_at": 1797539212,
-   "company": "Amazon",
-   "hours_open": 325.4,
-   "title": "Software Development Engineer, Region Reliability",
-   "uid": "amazon:amazon:10620608"
-  },
-  {
-   "closed_at": 1797540483,
-   "company": "micron",
-   "hours_open": 2067.9,
-   "title": "New College Grad - Engineer, Node Development PE",
-   "uid": "workday:micron.wd1/External:New-College-Grad---Engineer--Node-Development-PE_JR112177"
-  },
-  {
-   "closed_at": 1797540483,
-   "company": "Amazon",
-   "hours_open": 66.4,
-   "title": "Software Development Engineer, Amazon Quick Suite",
-   "uid": "amazon:amazon:10627376"
-  },
-  {
    "closed_at": 1797540483,
    "company": "micron",
    "hours_open": 27.5,
@@ -5599,8 +5550,57 @@
    "hours_open": 1666.2,
    "title": "computer systems analyst",
    "uid": "jobbank:systems analyst:50495348"
+  },
+  {
+   "closed_at": 1797995620,
+   "company": "AlphaX",
+   "hours_open": 133.5,
+   "title": "Electrical Project Engineer",
+   "uid": "workable:alphax:5E94E7DFC4"
+  },
+  {
+   "closed_at": 1797995620,
+   "company": "AlphaX",
+   "hours_open": 133.5,
+   "title": "Project Engineer",
+   "uid": "workable:alphax:3708446700"
+  },
+  {
+   "closed_at": 1797995620,
+   "company": "AlphaX",
+   "hours_open": 133.5,
+   "title": "Project Engineer - Electrical",
+   "uid": "workable:alphax:FEAF90FE3D"
+  },
+  {
+   "closed_at": 1797995620,
+   "company": "Sika AG",
+   "hours_open": 179.1,
+   "title": "Doradca Techniczno‑Handlowy - Dystrybucja (K/M), Sales Engineer– Distribution Channel (F/M)",
+   "uid": "smartrecruiters:SikaAG:744000166888182"
+  },
+  {
+   "closed_at": 1797995620,
+   "company": "newsbreak",
+   "hours_open": 2669.2,
+   "title": "Software Engineer, ML Infra (Junior & New Grad)",
+   "uid": "greenhouse:newsbreak:4615879006"
+  },
+  {
+   "closed_at": 1797995620,
+   "company": "newsbreak",
+   "hours_open": 2648.6,
+   "title": "Software Engineer, ML Infra",
+   "uid": "greenhouse:newsbreak:4409616006"
+  },
+  {
+   "closed_at": 1797995620,
+   "company": "neurohire.ai",
+   "hours_open": 27.9,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
   }
  ],
- "count": 811,
- "updated_at": 1797990060
+ "count": 807,
+ "updated_at": 1797995622
 }
