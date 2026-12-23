@@ -2,83 +2,6 @@
  "closed": [
   {
    "closed_at": 1797539212,
-   "company": "INNTECH FUTURE",
-   "hours_open": 1.2,
-   "title": "business systems analyst",
-   "uid": "jobbank:infrastructure analyst:50878268"
-  },
-  {
-   "closed_at": 1797539212,
-   "company": "Amazon",
-   "hours_open": 11.1,
-   "title": "Software Engineer, DynamoDB Performance",
-   "uid": "amazon:amazon:10626282"
-  },
-  {
-   "closed_at": 1797539212,
-   "company": "alarmcom",
-   "hours_open": 2441.4,
-   "title": "Sales Engineer - Northeast",
-   "uid": "greenhouse:alarmcom:8646370002"
-  },
-  {
-   "closed_at": 1797539212,
-   "company": "openeye",
-   "hours_open": 647.6,
-   "title": "Sales Engineer - Northeast",
-   "uid": "greenhouse:openeye:8646207002"
-  },
-  {
-   "closed_at": 1797539212,
-   "company": "alarmcom",
-   "hours_open": 2441.4,
-   "title": "Sales Engineer",
-   "uid": "greenhouse:alarmcom:8609316002"
-  },
-  {
-   "closed_at": 1797539212,
-   "company": "openeye",
-   "hours_open": 136.8,
-   "title": "Sales Engineer",
-   "uid": "greenhouse:openeye:8602825002"
-  },
-  {
-   "closed_at": 1797539212,
-   "company": "Workada",
-   "hours_open": 131.7,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50904762"
-  },
-  {
-   "closed_at": 1797539212,
-   "company": "hntb",
-   "hours_open": 565.9,
-   "title": "Returning New Grad Software Engineer I (For Current/Previous HNTB Interns ONLY)",
-   "uid": "workday:hntb.wd5/hntb_university_careers:Returning-New-Grad-Software-Engineer-I--For-Current-Previous-HNTB-Interns-ONLY-_R-32175"
-  },
-  {
-   "closed_at": 1797539212,
-   "company": "hntb",
-   "hours_open": 1315.7,
-   "title": "Structures Intern Engineer - Summer 2027",
-   "uid": "workday:hntb.wd5/hntb_university_careers:Structures-Intern-Engineer---Summer-2027_R-31589-1"
-  },
-  {
-   "closed_at": 1797539212,
-   "company": "hntb",
-   "hours_open": 108.5,
-   "title": "Returning New Grad Engineer I (For current/previous HNTB interns ONLY)",
-   "uid": "workday:hntb.wd5/hntb_university_careers:Returning-New-Grad-Engineer-I--For-current-previous-HNTB-interns-ONLY-_R-31448"
-  },
-  {
-   "closed_at": 1797539212,
-   "company": "hntb",
-   "hours_open": 1292.4,
-   "title": "New Grad Engineer I",
-   "uid": "workday:hntb.wd5/hntb_university_careers:New-Grad-Engineer-I_R-31894"
-  },
-  {
-   "closed_at": 1797539212,
    "company": "EXL",
    "hours_open": 2560.1,
    "title": "Junior Software Developer",
@@ -5599,8 +5522,85 @@
    "hours_open": 2113.0,
    "title": "Pre-Sales Systems Engineer - Financial Services",
    "uid": "smartrecruiters:AristaNetworks:744000151926099"
+  },
+  {
+   "closed_at": 1797990059,
+   "company": "d2l",
+   "hours_open": 1324.3,
+   "title": "Solutions Consultant - Education",
+   "uid": "greenhouse:d2l:8289215"
+  },
+  {
+   "closed_at": 1797990059,
+   "company": "Intuitive",
+   "hours_open": 107.7,
+   "title": "Software Engineering Intern",
+   "uid": "smartrecruiters:Intuitive:744000167742699"
+  },
+  {
+   "closed_at": 1797990059,
+   "company": "Netcompany",
+   "hours_open": 107.5,
+   "title": "Application Support Agent Junior (Permanent Position)",
+   "uid": "smartrecruiters:Netcompany1:744000167689804"
+  },
+  {
+   "closed_at": 1797990059,
+   "company": "Netcompany",
+   "hours_open": 107.5,
+   "title": "Application Support Agent Junior (Temporary Position)",
+   "uid": "smartrecruiters:Netcompany1:744000167675962"
+  },
+  {
+   "closed_at": 1797990059,
+   "company": "NielsenIQ",
+   "hours_open": 132.2,
+   "title": "Pre Sales Enablement Specialist",
+   "uid": "smartrecruiters:NielsenIQ:744000167478339"
+  },
+  {
+   "closed_at": 1797990059,
+   "company": "Intuitive",
+   "hours_open": 132.2,
+   "title": "Manufacturing Software Engineering Intern",
+   "uid": "smartrecruiters:Intuitive:744000167342199"
+  },
+  {
+   "closed_at": 1797990059,
+   "company": "Netcompany",
+   "hours_open": 177.9,
+   "title": "Junior/Mid Security Engineer",
+   "uid": "smartrecruiters:Netcompany1:744000165928985"
+  },
+  {
+   "closed_at": 1797990059,
+   "company": "Canada's Drug Agency",
+   "hours_open": 4.2,
+   "title": "Web developer",
+   "uid": "jobbank:programmeur junior:50884421"
+  },
+  {
+   "closed_at": 1797990059,
+   "company": "apptronik",
+   "hours_open": 1181.0,
+   "title": "Software Engineer - Humanoid Sim-to-Real",
+   "uid": "greenhouse:apptronik:6240627004"
+  },
+  {
+   "closed_at": 1797990059,
+   "company": "doordashusa",
+   "hours_open": 2647.0,
+   "title": "Enterprise Security Engineer",
+   "uid": "greenhouse:doordashusa:7983583"
+  },
+  {
+   "closed_at": 1797990059,
+   "company": "WORLDWIDE WE GROW LTD.",
+   "hours_open": 1666.2,
+   "title": "computer systems analyst",
+   "uid": "jobbank:systems analyst:50495348"
   }
  ],
- "count": 813,
- "updated_at": 1797982282
+ "count": 811,
+ "updated_at": 1797990060
 }
