@@ -1,209 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797558933,
-   "company": "radiant-industries",
-   "hours_open": 2175.9,
-   "title": "Loads & Dynamics Engineer",
-   "uid": "ashby:radiant-industries:2df25d2f-595d-4860-9cff-bb10b37ebae8"
-  },
-  {
-   "closed_at": 1797558933,
-   "company": "Workada",
-   "hours_open": 137.2,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50904762"
-  },
-  {
-   "closed_at": 1797562382,
-   "company": "CLEAR",
-   "hours_open": 8.3,
-   "title": "Data Engineer 1",
-   "uid": "simplify:listings:e0d0e400-6440-40b4-b3b1-4965dc952828"
-  },
-  {
-   "closed_at": 1797562382,
-   "company": "whoop",
-   "hours_open": 628.9,
-   "title": "Quality Systems Specialist I, Digital Health",
-   "uid": "ashby:whoop:3bc46821-29f8-41cf-8e05-b1726533ba0e"
-  },
-  {
-   "closed_at": 1797562382,
-   "company": "purestorage",
-   "hours_open": 309.5,
-   "title": "Designated Services Engineer (Shift: Friday - Monday, 7:00 PM - 8:00 AM Mountain Time)",
-   "uid": "greenhouse:purestorage:8237874"
-  },
-  {
-   "closed_at": 1797565673,
-   "company": "City of Vancouver",
-   "hours_open": 2.1,
-   "title": "business systems analyst",
-   "uid": "jobbank:infrastructure analyst:50943778"
-  },
-  {
-   "closed_at": 1797565673,
-   "company": "EllisDon",
-   "hours_open": 258.8,
-   "title": "network administrator",
-   "uid": "jobbank:network administrator:50874780"
-  },
-  {
-   "closed_at": 1797565673,
-   "company": "City of Calgary",
-   "hours_open": 353.8,
-   "title": "applications analyst - computer systems",
-   "uid": "jobbank:systems analyst:50855477"
-  },
-  {
-   "closed_at": 1797565673,
-   "company": "Medline",
-   "hours_open": 154.7,
-   "title": "Associate Engineer Gross Margin Improvement",
-   "uid": "simplify:listings:5bf725cd-3194-4b95-b38d-bdce71a7cf23"
-  },
-  {
-   "closed_at": 1797578139,
-   "company": "Comwell Systems Group Inc.",
-   "hours_open": 12.0,
-   "title": "computer systems analyst",
-   "uid": "jobbank:analyste de systemes:50944621"
-  },
-  {
-   "closed_at": 1797578139,
-   "company": "hyannisportresearch",
-   "hours_open": 313.9,
-   "title": "FPGA Design & Verification Engineer I",
-   "uid": "greenhouse:hyannisportresearch:7860829003"
-  },
-  {
-   "closed_at": 1797578139,
-   "company": "PetSafe Brands",
-   "hours_open": 30.9,
-   "title": "Data Engineer 1",
-   "uid": "simplify:listings:f002ea2d-2c48-4b7a-8fa1-9147db103b4a"
-  },
-  {
-   "closed_at": 1797578139,
-   "company": "EMONSTER SOLUTIONS LTD.",
-   "hours_open": 49.0,
-   "title": "software developer",
-   "uid": "jobbank:developpeur junior:50934642"
-  },
-  {
-   "closed_at": 1797578139,
-   "company": "Wallrus Creative Technologies",
-   "hours_open": 81.0,
-   "title": "computer game developer",
-   "uid": "jobbank:developpeur junior:50925217"
-  },
-  {
-   "closed_at": 1797578139,
-   "company": "Analyst Technical Solutions",
-   "hours_open": 96.9,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:control systems analyst:50918102"
-  },
-  {
-   "closed_at": 1797578139,
-   "company": "neurohire.ai",
-   "hours_open": 164.8,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50900600"
-  },
-  {
-   "closed_at": 1797578139,
-   "company": "ICI Innovations Incorporated",
-   "hours_open": 248.7,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50878688"
-  },
-  {
-   "closed_at": 1797578139,
-   "company": "Garmin",
-   "hours_open": 357.3,
-   "title": "Software Engineer 1",
-   "uid": "simplify:listings:4b9ce312-87c5-4615-9796-38a0fbde85e3"
-  },
-  {
-   "closed_at": 1797578139,
-   "company": "Ville de Québec",
-   "hours_open": 668.8,
-   "title": "programmer analyst",
-   "uid": "jobbank:junior programmer:50758427"
-  },
-  {
-   "closed_at": 1797578139,
-   "company": "Mardel 3PL Inc.",
-   "hours_open": 465.6,
-   "title": "systems analyst",
-   "uid": "jobbank:control systems analyst:50669734"
-  },
-  {
-   "closed_at": 1797578139,
-   "company": "Canadian Canning Inc.",
-   "hours_open": 465.6,
-   "title": "systems analyst",
-   "uid": "jobbank:control systems analyst:50550876"
-  },
-  {
-   "closed_at": 1797578139,
-   "company": "APT Consulting Limited",
-   "hours_open": 469.5,
-   "title": "information systems analyst - computer systems",
-   "uid": "jobbank:information systems analyst:50295353"
-  },
-  {
-   "closed_at": 1797578139,
-   "company": "Scale AI",
-   "hours_open": 2048.0,
-   "title": "Software Engineer New Grad - Public Sector",
-   "uid": "simplify:listings:1f43ae17-edcd-41d2-ae22-578b9224a6e9"
-  },
-  {
-   "closed_at": 1797578139,
-   "company": "Applied Intuition",
-   "hours_open": 2570.9,
-   "title": "Embedded Software Engineer New Grad",
-   "uid": "simplify:listings:880f2a36-5a43-4a08-ba33-5d4e5a77f266"
-  },
-  {
-   "closed_at": 1797578139,
-   "company": "Amazon",
-   "hours_open": 76.9,
-   "title": "Software Development Engineer, ACE RTX",
-   "uid": "amazon:amazon:10628282"
-  },
-  {
-   "closed_at": 1797578473,
-   "company": "INFOYA",
-   "hours_open": 28.5,
-   "title": "software developer",
-   "uid": "jobbank:entry level software developer:50935564"
-  },
-  {
-   "closed_at": 1797578473,
-   "company": "vestwell",
-   "hours_open": 513.4,
-   "title": "Associate, Software Engineer",
-   "uid": "greenhouse:vestwell:8209363003"
-  },
-  {
-   "closed_at": 1797578473,
-   "company": "Match Point Solutions",
-   "hours_open": 194.6,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50892444"
-  },
-  {
-   "closed_at": 1797578473,
-   "company": "trovebrands",
-   "hours_open": 1551.9,
-   "title": "New Product Engineer",
-   "uid": "greenhouse:trovebrands:4425378009"
-  },
-  {
    "closed_at": 1797578473,
    "company": "4CAD",
    "hours_open": 469.6,
@@ -5599,8 +5396,211 @@
    "hours_open": 42.5,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50973583"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "Consumer Direct Care Network",
+   "hours_open": 3.6,
+   "title": "IT Data Engineer 1",
+   "uid": "simplify:listings:fea0962a-f41a-4ce0-96bb-cba68396ff4b"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "Cast & Crew",
+   "hours_open": 23.5,
+   "title": "Junior Software Engineer",
+   "uid": "simplify:listings:4491cdd3-5cf1-4d83-91f3-1203313519a3"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "lyft",
+   "hours_open": 802.5,
+   "title": "Data Engineer",
+   "uid": "greenhouse:lyft:8931413002"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "feathery",
+   "hours_open": 2684.9,
+   "title": "Full Stack Engineer, Early Career",
+   "uid": "ashby:feathery:0814d62d-2742-454a-b8f4-7e302fdf5a24"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "fiserv",
+   "hours_open": 96.4,
+   "title": "Software Development Engineering - Advisor I",
+   "uid": "workday:fiserv.wd5/ext:Software-Development-Engineering---Advisor-I_R-10403885"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "aero",
+   "hours_open": 74.2,
+   "title": "2027 Sensor Modeling and Simulation Engineer Grad Intern",
+   "uid": "workday:aero.wd5/external:XMLNAME-2027-Sensor-Modeling-and-Simulation-Engineer-Grad-Intern_R017482"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "boeing",
+   "hours_open": 74.0,
+   "title": "Associate Software Engineer",
+   "uid": "workday:boeing.wd1/EXTERNAL_CAREERS:Associate-Software-Engineer_JR2026526323-1"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "carmax",
+   "hours_open": 74.0,
+   "title": "Software Engineering Intern - HR Platform",
+   "uid": "workday:carmax.wd1/External:Software-Engineering-Intern---HR-Platform_JR-191462"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "carmax",
+   "hours_open": 74.0,
+   "title": "Software Engineering & AI Intern",
+   "uid": "workday:carmax.wd1/External:Software-Engineering---AI-Intern_JR-191447"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "carmax",
+   "hours_open": 74.0,
+   "title": "Software Engineering Intern - Pay Platform",
+   "uid": "workday:carmax.wd1/External:Software-Engineering-Intern---Pay-Platform_JR-191446"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "lilasciences",
+   "hours_open": 653.9,
+   "title": "Co-Op, IT/OT Security Analyst",
+   "uid": "greenhouse:lilasciences:4477308009"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "betatechnologiesinc",
+   "hours_open": 794.1,
+   "title": "Data Platform Engineer, Digital Operations",
+   "uid": "greenhouse:betatechnologiesinc:4410036009"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "hellbenderinc",
+   "hours_open": 2005.2,
+   "title": "Embedded Linux Engineer",
+   "uid": "greenhouse:hellbenderinc:5224820008"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "Workada",
+   "hours_open": 260.2,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50914943"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "Global Fleet Management Inc.",
+   "hours_open": 1595.1,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:information systems analyst:50302902"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "hcsc",
+   "hours_open": 1305.2,
+   "title": "Early Careers - Cybersecurity Operations Intern",
+   "uid": "workday:hcsc.wd1/HCSC_External:Early-Careers---Cybersecurity-Operations-Intern_R0059508"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "cdk",
+   "hours_open": 2585.9,
+   "title": "Payments Solutions Engineer",
+   "uid": "workday:cdk.wd1/CDK:Payments-Sales-Engineer_JR9247-1"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "cboe",
+   "hours_open": 1782.2,
+   "title": "Linux Engineer Intern",
+   "uid": "workday:cboe.wd1/External_Career_CBOE:Linux-Engineer-Intern_R-4661"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "cboe",
+   "hours_open": 1678.7,
+   "title": "Data Pipeline Engineer Intern",
+   "uid": "workday:cboe.wd1/External_Career_CBOE:Data-Pipeline-Engineer-Intern_R-4738"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "avav",
+   "hours_open": 2680.3,
+   "title": "Summer 2027 Software Engineering Intern",
+   "uid": "workday:avav.wd1/avav:Summer-2027-Software-Engineering-Intern_8611"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "analogdevices",
+   "hours_open": 1354.0,
+   "title": "Field Applications Engineer (Graduate Rotational Program)",
+   "uid": "workday:analogdevices.wd1/External:Field-Applications-Engineer--Graduate-Rotational-Program-_R267392"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "aero",
+   "hours_open": 1219.1,
+   "title": "2027 Software Engineering Grad Intern",
+   "uid": "workday:aero.wd5/external:XMLNAME-2027-Software-Engineering-Grad-Intern_R017101"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "aero",
+   "hours_open": 1510.1,
+   "title": "2027 Embedded Software Engineering Grad Intern",
+   "uid": "workday:aero.wd5/external:XMLNAME-2027-Embedded-Software-Engineering-Grad-Intern_R016950"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "aero",
+   "hours_open": 785.9,
+   "title": "2027 Software Systems Engineer and Acquisition Grad Intern",
+   "uid": "workday:aero.wd5/external:XMLNAME-2027-Software-Systems-Engineer-and-Acquisition-Grad-Intern_R017175"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "Shield AI",
+   "hours_open": 718.2,
+   "title": "Engineer 1 New Grad - Software - Perception",
+   "uid": "simplify:listings:ef376430-19cd-41b4-baa8-322fc5fcf45a"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "Simpson Strong-Tie",
+   "hours_open": 537.8,
+   "title": "Associate Equipment Software Engineer New Grad",
+   "uid": "simplify:listings:9e84f761-6292-42d7-8f8b-3b951eca76b9"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "avav",
+   "hours_open": 2479.1,
+   "title": "Software Engineering Intern",
+   "uid": "workday:avav.wd1/avav:Software-Engineering-Intern_8613"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "graymatter-robotics",
+   "hours_open": 2349.1,
+   "title": "IT Systems Engineer",
+   "uid": "ashby:graymatter-robotics:02452707-28f3-4fb3-a61d-b9c8c371b1c6"
+  },
+  {
+   "closed_at": 1798059290,
+   "company": "air",
+   "hours_open": 448.1,
+   "title": "Implementation Engineer",
+   "uid": "greenhouse:air:4056465009"
   }
  ],
- "count": 806,
- "updated_at": 1798048109
+ "count": 829,
+ "updated_at": 1798059290
 }
