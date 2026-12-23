@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797548024,
-   "company": "City of Castlegar",
-   "hours_open": 3.6,
-   "title": "geographic information systems (GIS) technician",
-   "uid": "jobbank:specialiste infrastructure:50904651"
-  },
-  {
-   "closed_at": 1797548024,
    "company": "trinzic",
    "hours_open": 311.6,
    "title": "Junior Software Engineer",
@@ -5599,8 +5592,15 @@
    "hours_open": 1675.2,
    "title": "computer systems analyst",
    "uid": "jobbank:systems analyst:50495348"
+  },
+  {
+   "closed_at": 1798023447,
+   "company": "asana",
+   "hours_open": 1386.0,
+   "title": "Sales Engineer",
+   "uid": "greenhouse:asana:8282422"
   }
  ],
  "count": 801,
- "updated_at": 1798022443
+ "updated_at": 1798023447
 }
