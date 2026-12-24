@@ -1,20 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797633740,
-   "company": "Métis Nation British Columbia",
-   "hours_open": 321.9,
-   "title": "systems security analyst",
-   "uid": "jobbank:infrastructure analyst:50853134"
-  },
-  {
-   "closed_at": 1797634327,
-   "company": "City of Delta",
-   "hours_open": 0.2,
-   "title": "business systems analyst",
-   "uid": "jobbank:infrastructure analyst:50960317"
-  },
-  {
    "closed_at": 1797634327,
    "company": "Eveley International",
    "hours_open": 2.3,
@@ -5599,8 +5585,22 @@
    "hours_open": 2709.6,
    "title": "New Grad 2027 - Data Engineer",
    "uid": "workday:lplfinancial.wd1/university:New-Grad---2027---Data-Engineering_R-052493-1"
+  },
+  {
+   "closed_at": 1798148806,
+   "company": "lumentum",
+   "hours_open": 802.9,
+   "title": "Internship - SW Developer Support - Program Management Office",
+   "uid": "workday:lumentum.wd5/LITE:Internship---SW-Developer-Support---Program-Management-Office_20261729"
+  },
+  {
+   "closed_at": 1798148806,
+   "company": "morningstar",
+   "hours_open": 1326.0,
+   "title": "Morningstar Development Program (MDP): Associate Software Engineer (Central Tech AI)",
+   "uid": "workday:morningstar.wd5/Morningstar:Associate-Software-Engineer--Central-Tech-AI-_REQ-059108"
   }
  ],
- "count": 804,
- "updated_at": 1798148445
+ "count": 802,
+ "updated_at": 1798148807
 }
