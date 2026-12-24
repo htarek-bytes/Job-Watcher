@@ -2,34 +2,6 @@
  "closed": [
   {
    "closed_at": 1797632995,
-   "company": "INFOYA",
-   "hours_open": 43.6,
-   "title": "software developer",
-   "uid": "jobbank:entry level software developer:50935564"
-  },
-  {
-   "closed_at": 1797632995,
-   "company": "EMONSTER SOLUTIONS LTD.",
-   "hours_open": 63.0,
-   "title": "software developer",
-   "uid": "jobbank:junior programmer:50934642"
-  },
-  {
-   "closed_at": 1797632995,
-   "company": "Astra North Infoteck Inc.",
-   "hours_open": 85.9,
-   "title": "software developer",
-   "uid": "jobbank:entry level software developer:50928727"
-  },
-  {
-   "closed_at": 1797632995,
-   "company": "360insights",
-   "hours_open": 1391.7,
-   "title": "Platform Data Engineer",
-   "uid": "rippling:360insights:d438293b-0e49-43c8-809b-0f35da708d07"
-  },
-  {
-   "closed_at": 1797632995,
    "company": "Infleqtion",
    "hours_open": 72.5,
    "title": "Summer 2027 Software Engineering Intern",
@@ -5599,8 +5571,36 @@
    "hours_open": 167.2,
    "title": "Forward Deployed Engineer",
    "uid": "workable:raydar:AD42574466"
+  },
+  {
+   "closed_at": 1798129722,
+   "company": "neurohire.ai",
+   "hours_open": 64.9,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50955888"
+  },
+  {
+   "closed_at": 1798129722,
+   "company": "Miratech",
+   "hours_open": 822.0,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:systems analyst:50753412"
+  },
+  {
+   "closed_at": 1798129722,
+   "company": "accenturefederalservices",
+   "hours_open": 2687.5,
+   "title": "SAP ABAP Developer ",
+   "uid": "greenhouse:accenturefederalservices:4705343006"
+  },
+  {
+   "closed_at": 1798129722,
+   "company": "accenturefederalservices",
+   "hours_open": 2687.5,
+   "title": "SAP BASIS Administrator / AWS Engineer",
+   "uid": "greenhouse:accenturefederalservices:4652138006"
   }
  ],
- "count": 814,
- "updated_at": 1798124739
+ "count": 804,
+ "updated_at": 1798129722
 }
