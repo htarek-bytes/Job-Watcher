@@ -1,41 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797620350,
-   "company": "Wallrus Creative Technologies",
-   "hours_open": 59.5,
-   "title": "computer game developer",
-   "uid": "jobbank:junior programmer:50925217"
-  },
-  {
-   "closed_at": 1797620350,
-   "company": "reddit",
-   "hours_open": 1507.2,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131932"
-  },
-  {
-   "closed_at": 1797620350,
-   "company": "bertramcapitalmanagement",
-   "hours_open": 680.5,
-   "title": "Cybersecurity Analyst",
-   "uid": "greenhouse:bertramcapitalmanagement:7884954002"
-  },
-  {
-   "closed_at": 1797620350,
-   "company": "copart",
-   "hours_open": 657.8,
-   "title": "Software Engineering Intern",
-   "uid": "workday:copart.wd12/copart:Software-Engineering-Intern_JR112593"
-  },
-  {
-   "closed_at": 1797621289,
-   "company": "SDI Presence",
-   "hours_open": 42.9,
-   "title": "Junior Data Engineer",
-   "uid": "simplify:listings:9f703ad6-b751-4ff2-be04-d920f0df3fa2"
-  },
-  {
    "closed_at": 1797621289,
    "company": "miovision",
    "hours_open": 1920.9,
@@ -5599,8 +5564,43 @@
    "hours_open": 144.8,
    "title": "Software Development Engineer, Leo Telemetry Platform",
    "uid": "amazon:amazon:10632743"
+  },
+  {
+   "closed_at": 1798080088,
+   "company": "City of Vancouver",
+   "hours_open": 145.0,
+   "title": "business systems analyst",
+   "uid": "jobbank:infrastructure analyst:50943778"
+  },
+  {
+   "closed_at": 1798080088,
+   "company": "Calgary Winter Club",
+   "hours_open": 221.0,
+   "title": "communications specialist",
+   "uid": "jobbank:specialiste infrastructure:50923841"
+  },
+  {
+   "closed_at": 1798080088,
+   "company": "Amazon",
+   "hours_open": 190.7,
+   "title": "Software Development Engineer, Tax and Account Compliance Tech, Tax and Account Compliance Tech",
+   "uid": "amazon:amazon:10630499"
+  },
+  {
+   "closed_at": 1798080088,
+   "company": "Amazon",
+   "hours_open": 221.0,
+   "title": "Software Development Engineer, Quick",
+   "uid": "amazon:amazon:10628810"
+  },
+  {
+   "closed_at": 1798080088,
+   "company": "Amazon",
+   "hours_open": 177.4,
+   "title": "Software Development Engineer, Leo Autopilot",
+   "uid": "amazon:amazon:10630913"
   }
  ],
- "count": 807,
- "updated_at": 1798079273
+ "count": 805,
+ "updated_at": 1798080088
 }
