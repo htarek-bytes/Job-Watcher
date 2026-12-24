@@ -3,20 +3,6 @@
   {
    "closed_at": 1797632995,
    "company": "Amazon",
-   "hours_open": 216.7,
-   "title": "Software Development Engineer, Amazon MSK",
-   "uid": "amazon:amazon:10624803"
-  },
-  {
-   "closed_at": 1797632995,
-   "company": "Amazon",
-   "hours_open": 53.2,
-   "title": "Software Development Engineer, Kiro",
-   "uid": "amazon:amazon:10630465"
-  },
-  {
-   "closed_at": 1797632995,
-   "company": "Amazon",
    "hours_open": 96.8,
    "title": "Software Development Engineer, CloudTrail ",
    "uid": "amazon:amazon:10628771"
@@ -5599,8 +5585,22 @@
    "hours_open": 65.5,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50973583"
+  },
+  {
+   "closed_at": 1798131131,
+   "company": "PCL Construction",
+   "hours_open": 178.6,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50940838"
+  },
+  {
+   "closed_at": 1798131131,
+   "company": "equiniti",
+   "hours_open": 141.6,
+   "title": "Junior Software Engineer",
+   "uid": "workday:equiniti.wd3/Opportunities:Senior-Software-Engineer_R16824-1"
   }
  ],
- "count": 808,
- "updated_at": 1798130741
+ "count": 802,
+ "updated_at": 1798131132
 }
