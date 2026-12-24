@@ -1,104 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797608686,
-   "company": "Hewlett Packard Enterprise",
-   "hours_open": 109.9,
-   "title": "Electrical Hardware Engineer 1",
-   "uid": "simplify:listings:c887fe24-f039-4130-a985-4407a374a926"
-  },
-  {
-   "closed_at": 1797608686,
-   "company": "lightmatter",
-   "hours_open": 677.3,
-   "title": "Photonics Engineer Intern - Summer 2027",
-   "uid": "greenhouse:lightmatter:5479605008"
-  },
-  {
-   "closed_at": 1797608686,
-   "company": "Raydar",
-   "hours_open": 1121.0,
-   "title": "Solutions Engineer",
-   "uid": "workable:raydar:59A713DCAA"
-  },
-  {
-   "closed_at": 1797610367,
-   "company": "Weekday AI",
-   "hours_open": 24.3,
-   "title": "Pre Sales Engineer",
-   "uid": "workable:weekday-1:9611CE9299"
-  },
-  {
-   "closed_at": 1797610367,
-   "company": "Garmin",
-   "hours_open": 663.8,
-   "title": "Software Engineer 1",
-   "uid": "simplify:listings:0f148b88-dec2-44e9-8f58-c1bcb66881f3"
-  },
-  {
-   "closed_at": 1797619586,
-   "company": "mirego",
-   "hours_open": 98.3,
-   "title": "Développeur(euse) logiciel Back-End/DevOps",
-   "uid": "lever:mirego:8cbe740c-fda4-40ce-95ad-eea6cfb64dd6"
-  },
-  {
-   "closed_at": 1797619586,
-   "company": "City of Castlegar",
-   "hours_open": 23.5,
-   "title": "geographic information systems (GIS) technician",
-   "uid": "jobbank:specialiste infrastructure:50904651"
-  },
-  {
-   "closed_at": 1797619586,
-   "company": "Amazon",
-   "hours_open": 186.2,
-   "title": "Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)",
-   "uid": "amazon:amazon:10626522"
-  },
-  {
-   "closed_at": 1797619586,
-   "company": "Amazon",
-   "hours_open": 206.0,
-   "title": "Software Development Engineer, AWS Context",
-   "uid": "amazon:amazon:10625105"
-  },
-  {
-   "closed_at": 1797619586,
-   "company": "deepgram",
-   "hours_open": 2545.8,
-   "title": "Forward-Deployed Engineer (FDE), Strategic Accounts",
-   "uid": "ashby:deepgram:4bfadd29-fa58-4e06-bbf0-7b5dbc41a621"
-  },
-  {
-   "closed_at": 1797619586,
-   "company": "quantiq",
-   "hours_open": 1194.7,
-   "title": "Software Developer Internship (Summer 2027)",
-   "uid": "greenhouse:quantiq:4287936009"
-  },
-  {
-   "closed_at": 1797619586,
-   "company": "reddit",
-   "hours_open": 1535.8,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131934"
-  },
-  {
-   "closed_at": 1797619586,
-   "company": "4CAD",
-   "hours_open": 1180.7,
-   "title": "analyst, information systems - computer systems",
-   "uid": "jobbank:systems analyst:50615310"
-  },
-  {
-   "closed_at": 1797619586,
-   "company": "F J Construction specialties ltd",
-   "hours_open": 1916.3,
-   "title": "information systems analyst - computer systems",
-   "uid": "jobbank:systems analyst:50392352"
-  },
-  {
    "closed_at": 1797619586,
    "company": "DPMSYSTEMS IT CONSULTING SERVICES",
    "hours_open": 2197.8,
@@ -5599,8 +5501,106 @@
    "hours_open": 2018.6,
    "title": "Design Validation Product Engineer New Grad - Engineering - HIG HBM PSE Design Validation",
    "uid": "simplify:listings:9f8d956a-d347-446a-8bce-af7f346d0960"
+  },
+  {
+   "closed_at": 1798079133,
+   "company": "Mastercard",
+   "hours_open": 123.9,
+   "title": "Software Engineer 1",
+   "uid": "simplify:listings:311a9a70-671d-44bf-9890-9e6d4b163d4c"
+  },
+  {
+   "closed_at": 1798079133,
+   "company": "relaypro",
+   "hours_open": 2239.7,
+   "title": "Solutions Engineer Intern (Summer 2027 Opportunity)",
+   "uid": "greenhouse:relaypro:8214334"
+  },
+  {
+   "closed_at": 1798079133,
+   "company": "taxreliefadvocates",
+   "hours_open": 2673.5,
+   "title": "AI Full-Stack Developer",
+   "uid": "greenhouse:taxreliefadvocates:5265400008"
+  },
+  {
+   "closed_at": 1798079133,
+   "company": "relaypro",
+   "hours_open": 2692.4,
+   "title": "Associate Software Engineer, Embedded Development",
+   "uid": "greenhouse:relaypro:7968124"
+  },
+  {
+   "closed_at": 1798079133,
+   "company": "trace3",
+   "hours_open": 797.4,
+   "title": "Managed Services Engineer (On-site)",
+   "uid": "greenhouse:trace3:8359658"
+  },
+  {
+   "closed_at": 1798079133,
+   "company": "spacex",
+   "hours_open": 115.3,
+   "title": "Supplier Development Engineer, Materials and Special Processes (Satellites)",
+   "uid": "greenhouse:spacex:8986169002"
+  },
+  {
+   "closed_at": 1798079133,
+   "company": "spacex",
+   "hours_open": 1637.5,
+   "title": "Mechanical Integration & Test Engineer, User Products (Starshield)",
+   "uid": "greenhouse:spacex:8884556002"
+  },
+  {
+   "closed_at": 1798079133,
+   "company": "rocketlab",
+   "hours_open": 1827.7,
+   "title": "Junior Radio Frequency Engineer - Test",
+   "uid": "greenhouse:rocketlab:8013612003"
+  },
+  {
+   "closed_at": 1798079133,
+   "company": "spacex",
+   "hours_open": 2218.9,
+   "title": "Supplier Development Engineer (Materials Engineering)",
+   "uid": "greenhouse:spacex:8831236002"
+  },
+  {
+   "closed_at": 1798079133,
+   "company": "rocketlab",
+   "hours_open": 297.2,
+   "title": "Security Analyst Intern Spring 2027",
+   "uid": "greenhouse:rocketlab:7986954003"
+  },
+  {
+   "closed_at": 1798079133,
+   "company": "spacex",
+   "hours_open": 2673.5,
+   "title": "Supplier Development Engineer, PCB (Starlink)",
+   "uid": "greenhouse:spacex:8731214002"
+  },
+  {
+   "closed_at": 1798079133,
+   "company": "stokespacetechnologies",
+   "hours_open": 220.2,
+   "title": "Stage Test Engineer",
+   "uid": "greenhouse:stokespacetechnologies:6146369004"
+  },
+  {
+   "closed_at": 1798079133,
+   "company": "spacex",
+   "hours_open": 2670.5,
+   "title": "Security Software Engineer (Starlink)",
+   "uid": "greenhouse:spacex:8719860002"
+  },
+  {
+   "closed_at": 1798079133,
+   "company": "spacex",
+   "hours_open": 2673.5,
+   "title": "Supplier Development Engineer (Mechanical Engineering)",
+   "uid": "greenhouse:spacex:8710126002"
   }
  ],
- "count": 805,
- "updated_at": 1798074905
+ "count": 814,
+ "updated_at": 1798079133
 }
