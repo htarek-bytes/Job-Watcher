@@ -1,5 +1,5 @@
 {
- "count": 14811,
+ "count": 14817,
  "uids": {
   "amazon:amazon:10512552": 1788454653,
   "amazon:amazon:10512990": 1788454653,
@@ -13838,14 +13838,17 @@
   "workday:micron.wd1/External:Associate-Engineer--IT-Eng-System-Mgr_JR112672": 1791364158,
   "workday:micron.wd1/External:DRAM-Device---Cell-Technology-Engineer_JR102424": 1788393936,
   "workday:micron.wd1/External:Embedded-Software-Engineering-Intern_JR115959": 1793290209,
+  "workday:micron.wd1/External:Engineer--Advanced-Packaging-Development---Design-Enablement---Layout_JR119541-1": 1798148444,
   "workday:micron.wd1/External:Engineer--Shift-Equipment_JR89034": 1790041362,
   "workday:micron.wd1/External:Equipment-Engineer--RDA---Metrology-_JR109850": 1790872708,
+  "workday:micron.wd1/External:Equipment-Engineer_JR119830": 1798148444,
   "workday:micron.wd1/External:FAB-Engineer_JR116576": 1793897321,
   "workday:micron.wd1/External:FAB-Equipment-Engineer_JR108614": 1797441318,
   "workday:micron.wd1/External:Intern----AI-Engineer-Platform_JR115934": 1793130055,
   "workday:micron.wd1/External:Intern---AI-Agentic-Systems-Engineer_JR110474": 1788470575,
   "workday:micron.wd1/External:Intern---AMHS-Equipment-Engineer-ID1_JR115126": 1792628251,
   "workday:micron.wd1/External:Intern---DRAM-Design-Engineer_JR108468": 1793897321,
+  "workday:micron.wd1/External:Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333": 1798148444,
   "workday:micron.wd1/External:Intern---Firmware-Engineer_JR111584": 1789511757,
   "workday:micron.wd1/External:Intern---ID1-Equipment-Engineer_JR113286": 1790177509,
   "workday:micron.wd1/External:Intern---IT-Software-Engineer_JR111582": 1789424861,
@@ -13865,6 +13868,7 @@
   "workday:micron.wd1/External:Intern-TSE-KEG-Engineer_JR119358": 1797540483,
   "workday:micron.wd1/External:Legacy-DRAM-Product-Yield-Enhancement-Engineer_JR110017": 1788393936,
   "workday:micron.wd1/External:Module-Hardware-Engineer_JR113177": 1790643496,
+  "workday:micron.wd1/External:NAND-Custom-Test-Circuit-Design-Engineer_JR117243": 1798148444,
   "workday:micron.wd1/External:New-College-Grad---AI-Infrastructure---HBM-Architecture-Engineer_JR109578": 1789682887,
   "workday:micron.wd1/External:New-College-Grad---AI-Innovation-Research-Engineer_JR108594": 1795258416,
   "workday:micron.wd1/External:New-College-Grad---CAD-Engineer_JR114754": 1791587462,
@@ -13905,6 +13909,7 @@
   "workday:micron.wd1/External:New-College-Grad---Software-Engineer_JR109692": 1795258416,
   "workday:micron.wd1/External:New-College-Grad---Supply-Chain-Engineer_JR119442": 1797540483,
   "workday:micron.wd1/External:New-College-Grad---Thermals-IC-Packaging-Engineer_JR120088": 1797540483,
+  "workday:micron.wd1/External:New-College-Grad---Thin-Films-Fab-Equipment-Engineer_JR121629": 1798148444,
   "workday:micron.wd1/External:New-College-Grad---Yield-Enhancement-Electrical-Failure-Analysis-Engineer_JR109479": 1788455648,
   "workday:micron.wd1/External:New-College-Grad--Dry-Etch-Equipment-Engineer_JR116865": 1793695440,
   "workday:micron.wd1/External:New-College-Grad--Engineer--Edge-Systems-Architecture_JR116433": 1793695440,
@@ -13957,6 +13962,7 @@
   "workday:ms.wd5/External:Associate--Software-Engineer_JR036749": 1788409442,
   "workday:ms.wd5/External:Associate--Software-Engineer_JR040855": 1790643496,
   "workday:ms.wd5/External:Associate--Software-Engineer_JR042832": 1790931337,
+  "workday:ms.wd5/External:Senior-Azure---On-Prem-Production-Support--Hybrid-----Responsable-principal-e--support-de-production-Azure-et-on-premise--rglements---hybride-_PT-JR047467": 1798148444,
   "workday:msd.wd5/searchjobs:XMLNAME-2026-Future-Talent-Program---Associate-Specialist--Process-Engineer---Global-Engineering-Solutions-Co-op--Summer-Fall-2026-Start-_R392762": 1790177509,
   "workday:mtb.wd5/Campus:Technology-Intern---Software-Engineering--Enterprise-API-Services-Development-Team-_R90812": 1792699473,
   "workday:multicare.wd1/multicare:Operating-Engineer-I_JR85151-1": 1793061911,
@@ -14812,5 +14818,6 @@
   "workday:zoll.wd5/ZOLLMedicalCorp:Office-365-Engineer-Collaboration-and-Automation_R19369": 1788750148,
   "workday:zoll.wd5/ZOLLMedicalCorp:Software-Engineering-Intern_R20923": 1795544022,
   "workday:zoom.wd5/zoom:Solutions-Engineer---Federal_R19541": 1789106107
- }
+ },
+ "updated_at": 1798148444
 }
