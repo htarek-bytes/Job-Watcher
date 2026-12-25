@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797634327,
-   "company": "New Brunswick Medical Society",
-   "hours_open": 528.9,
-   "title": "systems specialist - computer systems",
-   "uid": "jobbank:analyste de systemes:50807707"
-  },
-  {
-   "closed_at": 1797634327,
-   "company": "4CAD",
-   "hours_open": 485.1,
-   "title": "analyst, information systems - computer systems",
-   "uid": "jobbank:information systems analyst:50615310"
-  },
-  {
-   "closed_at": 1797634327,
    "company": "Global Fleet Management Inc.",
    "hours_open": 1477.1,
    "title": "information systems analyst - computer systems",
@@ -5599,8 +5585,22 @@
    "hours_open": 337.0,
    "title": "Forward Deployed Software Engineer (Early Career)",
    "uid": "ashby:agentdynamics:b96f5d3b-7c7d-4715-b2c5-bddc32e9f346"
+  },
+  {
+   "closed_at": 1798163553,
+   "company": "MetroStar",
+   "hours_open": 384.1,
+   "title": "Associate Software Engineer",
+   "uid": "simplify:listings:16d15172-a33e-465c-8d23-095d0910da42"
+  },
+  {
+   "closed_at": 1798163553,
+   "company": "neurohire.ai",
+   "hours_open": 74.3,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50955888"
   }
  ],
- "count": 803,
- "updated_at": 1798162395
+ "count": 802,
+ "updated_at": 1798163553
 }
