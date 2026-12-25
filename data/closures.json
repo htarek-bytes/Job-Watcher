@@ -3,20 +3,6 @@
   {
    "closed_at": 1797663929,
    "company": "spacex",
-   "hours_open": 2555.2,
-   "title": "Security Software Engineer (Starlink)",
-   "uid": "greenhouse:spacex:8719860002"
-  },
-  {
-   "closed_at": 1797663929,
-   "company": "spacex",
-   "hours_open": 2558.1,
-   "title": "IT Operations Engineer",
-   "uid": "greenhouse:spacex:8684618002"
-  },
-  {
-   "closed_at": 1797663929,
-   "company": "spacex",
    "hours_open": 2558.1,
    "title": "EDA Engineer (RFIC Engineering)",
    "uid": "greenhouse:spacex:8632982002"
@@ -5599,8 +5585,22 @@
    "hours_open": 538.3,
    "title": "telecommunications equipment technician",
    "uid": "jobbank:telecommunications analyst:50850664"
+  },
+  {
+   "closed_at": 1798231730,
+   "company": "Upstaff",
+   "hours_open": 37.3,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50978651"
+  },
+  {
+   "closed_at": 1798231730,
+   "company": "City of Vancouver",
+   "hours_open": 187.1,
+   "title": "business systems analyst",
+   "uid": "jobbank:infrastructure analyst:50943778"
   }
  ],
- "count": 804,
- "updated_at": 1798229886
+ "count": 802,
+ "updated_at": 1798231731
 }
