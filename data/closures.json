@@ -1,20 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797663743,
-   "company": "Global Fleet Management Inc.",
-   "hours_open": 1485.2,
-   "title": "information systems analyst - computer systems",
-   "uid": "jobbank:information systems analyst:50302902"
-  },
-  {
-   "closed_at": 1797663929,
-   "company": "trovebrands",
-   "hours_open": 1575.6,
-   "title": "Packaging Engineer",
-   "uid": "greenhouse:trovebrands:4398050009"
-  },
-  {
    "closed_at": 1797663929,
    "company": "reddit",
    "hours_open": 1519.3,
@@ -5599,8 +5585,22 @@
    "hours_open": 7.9,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50970309"
+  },
+  {
+   "closed_at": 1798215282,
+   "company": "City of Vancouver",
+   "hours_open": 182.5,
+   "title": "business systems analyst",
+   "uid": "jobbank:infrastructure analyst:50943778"
+  },
+  {
+   "closed_at": 1798215282,
+   "company": "Source Code",
+   "hours_open": 88.9,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973985"
   }
  ],
  "count": 802,
- "updated_at": 1798214052
+ "updated_at": 1798215283
 }
