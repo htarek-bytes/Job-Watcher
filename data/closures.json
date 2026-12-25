@@ -1,41 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797634327,
-   "company": "Global Fleet Management Inc.",
-   "hours_open": 1477.1,
-   "title": "information systems analyst - computer systems",
-   "uid": "jobbank:information systems analyst:50302902"
-  },
-  {
-   "closed_at": 1797637440,
-   "company": "1x",
-   "hours_open": 49.0,
-   "title": "Test Engineer ",
-   "uid": "ashby:1x:fe350cca-d648-4c64-a054-be804bcd1729"
-  },
-  {
-   "closed_at": 1797637440,
-   "company": "magnetforensics",
-   "hours_open": 164.0,
-   "title": "Security Engineer, Data Loss Prevention (DLP)",
-   "uid": "lever:magnetforensics:0c1a207d-0705-4278-bd29-f669c407bcac"
-  },
-  {
-   "closed_at": 1797637440,
-   "company": "Analyst Technical Solutions",
-   "hours_open": 129.8,
-   "title": "server administrator",
-   "uid": "jobbank:infrastructure analyst:50917840"
-  },
-  {
-   "closed_at": 1797637440,
-   "company": "Mercor",
-   "hours_open": 98.0,
-   "title": "server administrator",
-   "uid": "jobbank:infrastructure analyst:50918013"
-  },
-  {
    "closed_at": 1797637440,
    "company": "axon",
    "hours_open": 1228.1,
@@ -5599,8 +5564,43 @@
    "hours_open": 74.3,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50955888"
+  },
+  {
+   "closed_at": 1798163884,
+   "company": "hinge-health",
+   "hours_open": 261.2,
+   "title": "Software Engineer, Full Stack - Growth",
+   "uid": "ashby:hinge-health:7564ec75-617b-4065-8da6-72210460a6ef"
+  },
+  {
+   "closed_at": 1798163884,
+   "company": "generate",
+   "hours_open": 1371.2,
+   "title": "Software Engineer, Data",
+   "uid": "ashby:generate:91d20c40-c3e8-46f2-bea8-a42b565e31c8"
+  },
+  {
+   "closed_at": 1798163884,
+   "company": "neurohire.ai",
+   "hours_open": 74.7,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
+  },
+  {
+   "closed_at": 1798163884,
+   "company": "exelixis",
+   "hours_open": 2718.4,
+   "title": "AI and Agentic Engineer I",
+   "uid": "workday:exelixis.wd1/exel:AI-and-Agentic-Engineer-I_JR7022-1"
+  },
+  {
+   "closed_at": 1798163884,
+   "company": "exelixis",
+   "hours_open": 1334.3,
+   "title": "Associate Engineer- AI and Agentics",
+   "uid": "workday:exelixis.wd1/exel:Associate-Engineer--AI-and-Agentics_JR7183"
   }
  ],
- "count": 802,
- "updated_at": 1798163553
+ "count": 805,
+ "updated_at": 1798163884
 }
