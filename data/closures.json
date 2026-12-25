@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797663743,
-   "company": "reddit",
-   "hours_open": 1548.1,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131934"
-  },
-  {
-   "closed_at": 1797663743,
-   "company": "4CAD",
-   "hours_open": 493.3,
-   "title": "analyst, information systems - computer systems",
-   "uid": "jobbank:information systems analyst:50615310"
-  },
-  {
-   "closed_at": 1797663743,
    "company": "Global Fleet Management Inc.",
    "hours_open": 1485.2,
    "title": "information systems analyst - computer systems",
@@ -5599,8 +5585,22 @@
    "hours_open": 88.3,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50973583"
+  },
+  {
+   "closed_at": 1798214052,
+   "company": "SereneAid",
+   "hours_open": 32.4,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50978593"
+  },
+  {
+   "closed_at": 1798214052,
+   "company": "neurohire.ai",
+   "hours_open": 7.9,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50970309"
   }
  ],
- "count": 803,
- "updated_at": 1798213158
+ "count": 802,
+ "updated_at": 1798214052
 }
