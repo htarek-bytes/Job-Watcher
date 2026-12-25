@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1797634327,
-   "company": "INFOYA",
-   "hours_open": 44.0,
-   "title": "software developer",
-   "uid": "jobbank:entry level software developer:50935564"
-  },
-  {
-   "closed_at": 1797634327,
-   "company": "Match Point Solutions",
-   "hours_open": 210.1,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50892444"
-  },
-  {
-   "closed_at": 1797634327,
-   "company": "Astra North Infoteck Inc.",
-   "hours_open": 86.3,
-   "title": "software developer",
-   "uid": "jobbank:entry level software developer:50928727"
-  },
-  {
-   "closed_at": 1797634327,
    "company": "New Brunswick Medical Society",
    "hours_open": 528.9,
    "title": "systems specialist - computer systems",
@@ -5599,8 +5578,29 @@
    "hours_open": 1318.5,
    "title": "Physical Design Engineer New Grad - ASIC Products Division (APD)",
    "uid": "simplify:listings:ae6baad0-3a12-4b53-b36b-6945784eaa54"
+  },
+  {
+   "closed_at": 1798162395,
+   "company": "manulife",
+   "hours_open": 353.4,
+   "title": "AI Solutions Engineer",
+   "uid": "workday:manulife.wd3/MFCJH_Jobs:AI-Solutions-Engineer_JR26111645"
+  },
+  {
+   "closed_at": 1798162395,
+   "company": "nordsonhcm",
+   "hours_open": 1866.1,
+   "title": "Intern (Software Engineering)",
+   "uid": "workday:nordsonhcm.wd501/nordsoncareers:Intern--Software-Engineering-_REQ53006"
+  },
+  {
+   "closed_at": 1798162395,
+   "company": "agentdynamics",
+   "hours_open": 337.0,
+   "title": "Forward Deployed Software Engineer (Early Career)",
+   "uid": "ashby:agentdynamics:b96f5d3b-7c7d-4715-b2c5-bddc32e9f346"
   }
  ],
- "count": 800,
- "updated_at": 1798162216
+ "count": 803,
+ "updated_at": 1798162395
 }
