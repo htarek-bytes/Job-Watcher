@@ -1,27 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797663410,
-   "company": "accenture",
-   "hours_open": 2574.9,
-   "title": "Software Engineering New Associate (Fresh Diploma Graduate Program)",
-   "uid": "workday:accenture.wd103/AccentureCareers:Software-Engineering-New-Associate--Fresh-Diploma-Graduate-Program-_R00144534"
-  },
-  {
-   "closed_at": 1797663743,
-   "company": "Match Point Solutions",
-   "hours_open": 218.3,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50892444"
-  },
-  {
-   "closed_at": 1797663743,
-   "company": "Deal Music Academy",
-   "hours_open": 266.4,
-   "title": "cloud administrator",
-   "uid": "jobbank:cloud administrator:50879775"
-  },
-  {
    "closed_at": 1797663743,
    "company": "reddit",
    "hours_open": 1548.1,
@@ -5599,8 +5578,29 @@
    "hours_open": 7.5,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50970309"
+  },
+  {
+   "closed_at": 1798213158,
+   "company": "Upstaff",
+   "hours_open": 32.1,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50978651"
+  },
+  {
+   "closed_at": 1798213158,
+   "company": "pointclickcare",
+   "hours_open": 397.9,
+   "title": "Int Database Reliability Engineer (DBRE)",
+   "uid": "lever:pointclickcare:44f485fb-6d6f-44ed-a034-bb823a5caf1e"
+  },
+  {
+   "closed_at": 1798213158,
+   "company": "neurohire.ai",
+   "hours_open": 88.3,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
   }
  ],
- "count": 802,
- "updated_at": 1798212681
+ "count": 803,
+ "updated_at": 1798213158
 }
