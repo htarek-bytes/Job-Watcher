@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797669646,
-   "company": "Hare Motors Ltd.",
-   "hours_open": 528.4,
-   "title": "network administrator",
-   "uid": "jobbank:network administrator:50811986"
-  },
-  {
-   "closed_at": 1797669646,
-   "company": "360insights",
-   "hours_open": 694.2,
-   "title": "Test Engineer",
-   "uid": "rippling:360insights:dc54708e-88b9-491d-9976-21c23871d8b5"
-  },
-  {
-   "closed_at": 1797669646,
    "company": "eqbank",
    "hours_open": 1535.0,
    "title": "AI Solutions Engineer, Technology Workplace Services",
@@ -5599,8 +5585,22 @@
    "hours_open": 1743.9,
    "title": "Power Electronics Test Engineer (EE26097)",
    "uid": "workable:tmeic-corporation-americas:72010D9F81"
+  },
+  {
+   "closed_at": 1798233768,
+   "company": "neurohire.ai",
+   "hours_open": 13.4,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50970309"
+  },
+  {
+   "closed_at": 1798233768,
+   "company": "alliance",
+   "hours_open": 1892.2,
+   "title": "Systems Engineer Intern - Summer 2027 - Canton, MS",
+   "uid": "workday:alliance.wd3/nissanjobs:Systems-Engineer-Intern---Summer-2027---Canton--MS_R00214882"
   }
  ],
  "count": 802,
- "updated_at": 1798232718
+ "updated_at": 1798233769
 }
