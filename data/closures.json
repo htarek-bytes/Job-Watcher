@@ -1,20 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797663929,
-   "company": "spacex",
-   "hours_open": 2558.1,
-   "title": "EDA Engineer (RFIC Engineering)",
-   "uid": "greenhouse:spacex:8632982002"
-  },
-  {
-   "closed_at": 1797669646,
-   "company": "zscaler",
-   "hours_open": 655.3,
-   "title": "Software Development Engineer",
-   "uid": "greenhouse:zscaler:5283494007"
-  },
-  {
    "closed_at": 1797669646,
    "company": "Study 2020 Consulting INC",
    "hours_open": 345.9,
@@ -5599,8 +5585,22 @@
    "hours_open": 187.1,
    "title": "business systems analyst",
    "uid": "jobbank:infrastructure analyst:50943778"
+  },
+  {
+   "closed_at": 1798231994,
+   "company": "Intetics",
+   "hours_open": 174.4,
+   "title": "1269 | Site Reliability Engineer / Linux Systems Engineer",
+   "uid": "workable:intetics-2:6A216AF29C"
+  },
+  {
+   "closed_at": 1798231994,
+   "company": "neurohire.ai",
+   "hours_open": 12.9,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50970309"
   }
  ],
  "count": 802,
- "updated_at": 1798231731
+ "updated_at": 1798231994
 }
