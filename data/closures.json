@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797669646,
-   "company": "Study 2020 Consulting INC",
-   "hours_open": 345.9,
-   "title": "network system administrator",
-   "uid": "jobbank:systems administrator:50865981"
-  },
-  {
-   "closed_at": 1797669646,
-   "company": "ADVANCED PRECAST INC.",
-   "hours_open": 513.9,
-   "title": "network administrator",
-   "uid": "jobbank:network administrator:50817719"
-  },
-  {
-   "closed_at": 1797669646,
    "company": "Hare Motors Ltd.",
    "hours_open": 528.4,
    "title": "network administrator",
@@ -5599,8 +5585,22 @@
    "hours_open": 12.9,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50970309"
+  },
+  {
+   "closed_at": 1798232718,
+   "company": "neurohire.ai",
+   "hours_open": 93.8,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
+  },
+  {
+   "closed_at": 1798232718,
+   "company": "TMEIC Corporation Americas",
+   "hours_open": 1743.9,
+   "title": "Power Electronics Test Engineer (EE26097)",
+   "uid": "workable:tmeic-corporation-americas:72010D9F81"
   }
  ],
  "count": 802,
- "updated_at": 1798231994
+ "updated_at": 1798232718
 }
