@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797712206,
-   "company": "transperfect",
-   "hours_open": 2451.4,
-   "title": "Junior QA Engineer",
-   "uid": "workday:transperfect.wd5/transperfect:Junior-QA-Engineer_R2025-244109"
-  },
-  {
-   "closed_at": 1797712206,
    "company": "synnex",
    "hours_open": 2592.9,
    "title": "Power Design Engineer (New College Grad)",
@@ -5599,8 +5592,15 @@
    "hours_open": 1386.4,
    "title": "Electrical Hardware Engineer I",
    "uid": "greenhouse:voyagertechnologiesinc:4455215009"
+  },
+  {
+   "closed_at": 1798323295,
+   "company": "Source Code",
+   "hours_open": 8.7,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:50994307"
   }
  ],
- "count": 800,
- "updated_at": 1798311878
+ "count": 801,
+ "updated_at": 1798323295
 }
