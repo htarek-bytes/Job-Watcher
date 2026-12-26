@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1797701609,
-   "company": "newsbreak",
-   "hours_open": 255.8,
-   "title": "Data Infra Engineer, New Grad",
-   "uid": "greenhouse:newsbreak:4735080006"
-  },
-  {
-   "closed_at": 1797701609,
-   "company": "homedepot",
-   "hours_open": 2564.2,
-   "title": "2027 Summer Internship - Software Engineering",
-   "uid": "workday:homedepot.wd5/careerdepot:XMLNAME-2027-Summer-Internship---Software-Engineering_Req191937"
-  },
-  {
-   "closed_at": 1797701609,
-   "company": "ilitch",
-   "hours_open": 74.3,
-   "title": "Applied AI Engineer I",
-   "uid": "workday:ilitch.wd5/lc:Applied-AI-Engineer-I_R9639"
-  },
-  {
-   "closed_at": 1797701609,
    "company": "iff",
    "hours_open": 74.3,
    "title": "Intern Engineer",
@@ -5599,8 +5578,29 @@
    "hours_open": 22.8,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50970309"
+  },
+  {
+   "closed_at": 1798269283,
+   "company": "SereneAid",
+   "hours_open": 47.7,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50978593"
+  },
+  {
+   "closed_at": 1798269283,
+   "company": "The Crump Group",
+   "hours_open": 519.1,
+   "title": "Internet systems administrator",
+   "uid": "jobbank:systems administrator:50864932"
+  },
+  {
+   "closed_at": 1798269283,
+   "company": "neurohire.ai",
+   "hours_open": 103.9,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
   }
  ],
- "count": 802,
- "updated_at": 1798267697
+ "count": 803,
+ "updated_at": 1798269283
 }
