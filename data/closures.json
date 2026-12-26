@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797706180,
-   "company": "pimacounty",
-   "hours_open": 531.3,
-   "title": "Land Mobile Radio System Analyst I",
-   "uid": "workday:pimacounty.wd5/pimacareers:Land-Mobile-Radio-System-Analyst-I_JR104892-1"
-  },
-  {
-   "closed_at": 1797706180,
-   "company": "sec",
-   "hours_open": 607.8,
-   "title": "Software Development Engineer - Intern",
-   "uid": "workday:sec.wd3/Samsung_Careers:Software-Development-Engineer---Intern_R122018"
-  },
-  {
-   "closed_at": 1797706180,
    "company": "sec",
    "hours_open": 607.8,
    "title": "Data Engineer Intern",
@@ -5599,8 +5585,22 @@
    "hours_open": 54.3,
    "title": "information technology (IT) analyst",
    "uid": "jobbank:systems analyst:50978651"
+  },
+  {
+   "closed_at": 1798294569,
+   "company": "SereneAid",
+   "hours_open": 54.7,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50978593"
+  },
+  {
+   "closed_at": 1798294569,
+   "company": "neurohire.ai",
+   "hours_open": 30.3,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50970309"
   }
  ],
- "count": 801,
- "updated_at": 1798292979
+ "count": 802,
+ "updated_at": 1798294570
 }
