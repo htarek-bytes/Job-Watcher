@@ -1,20 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797691476,
-   "company": "reddit",
-   "hours_open": 1555.8,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131934"
-  },
-  {
-   "closed_at": 1797691476,
-   "company": "BestEx Research",
-   "hours_open": 1092.5,
-   "title": "Quant Data Engineer-",
-   "uid": "workable:bestex-research:A67145866A"
-  },
-  {
    "closed_at": 1797701609,
    "company": "newsbreak",
    "hours_open": 255.8,
@@ -5599,8 +5585,22 @@
    "hours_open": 434.1,
    "title": "Associate Software Engineer",
    "uid": "workday:slrconsulting.wd103/SLRCareers:Associate-Software-Engineer_JR101968"
+  },
+  {
+   "closed_at": 1798267696,
+   "company": "Upstaff",
+   "hours_open": 47.3,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50978651"
+  },
+  {
+   "closed_at": 1798267696,
+   "company": "neurohire.ai",
+   "hours_open": 22.8,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50970309"
   }
  ],
- "count": 803,
- "updated_at": 1798267230
+ "count": 802,
+ "updated_at": 1798267697
 }
