@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797669802,
-   "company": "Innomation Technologies Inc.",
-   "hours_open": 521.7,
-   "title": "electrical controls engineer",
-   "uid": "jobbank:scada:50813070"
-  },
-  {
-   "closed_at": 1797669802,
-   "company": "New Brunswick Medical Society",
-   "hours_open": 538.7,
-   "title": "systems specialist - computer systems",
-   "uid": "jobbank:analyste de systemes:50807707"
-  },
-  {
-   "closed_at": 1797669802,
    "company": "stripe",
    "hours_open": 1431.8,
    "title": "Full Stack Engineer, Link",
@@ -5599,8 +5585,22 @@
    "hours_open": 1369.1,
    "title": "Electrical Hardware Engineer 1",
    "uid": "simplify:listings:992a8339-899b-4a97-9bf6-089f0776c4f9"
+  },
+  {
+   "closed_at": 1798245670,
+   "company": "SereneAid",
+   "hours_open": 41.2,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50978593"
+  },
+  {
+   "closed_at": 1798245670,
+   "company": "dentsuaegis",
+   "hours_open": 799.3,
+   "title": "Junior Salesforce Developer",
+   "uid": "workday:dentsuaegis.wd3/DAN_GLOBAL:Junior-Salesforce-Developer_R1136654"
   }
  ],
- "count": 808,
- "updated_at": 1798244380
+ "count": 802,
+ "updated_at": 1798245670
 }
