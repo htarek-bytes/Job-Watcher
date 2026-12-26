@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797712206,
-   "company": "synnex",
-   "hours_open": 2592.9,
-   "title": "Test Engineer I",
-   "uid": "workday:synnex.wd5/hyvecareers:Test-Engineer-I_R51397"
-  },
-  {
-   "closed_at": 1797712206,
-   "company": "thrivent",
-   "hours_open": 1580.4,
-   "title": "IT Application Engineer Intern, Investments - Summer 2027",
-   "uid": "workday:thrivent.wd5/external:IT-Application-Engineer-Intern--Investments---Summer-2027_REQ-48511-2"
-  },
-  {
-   "closed_at": 1797712206,
    "company": "transperfect",
    "hours_open": 2451.4,
    "title": "Junior QA Engineer",
@@ -5599,8 +5585,22 @@
    "hours_open": 115.1,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50973583"
+  },
+  {
+   "closed_at": 1798309816,
+   "company": "neurohire.ai",
+   "hours_open": 34.5,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50970309"
+  },
+  {
+   "closed_at": 1798309816,
+   "company": "voyagertechnologiesinc",
+   "hours_open": 1386.4,
+   "title": "Electrical Hardware Engineer I",
+   "uid": "greenhouse:voyagertechnologiesinc:4455215009"
   }
  ],
  "count": 802,
- "updated_at": 1798309625
+ "updated_at": 1798309816
 }
