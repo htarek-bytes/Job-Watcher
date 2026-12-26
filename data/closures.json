@@ -1,27 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797685203,
-   "company": "zoox",
-   "hours_open": 1743.6,
-   "title": "System Test Engineer",
-   "uid": "lever:zoox:f10acec0-4887-4e3b-b6dc-2fd351ae2ca5"
-  },
-  {
-   "closed_at": 1797685203,
-   "company": "Global Fleet Management Inc.",
-   "hours_open": 2247.4,
-   "title": "information systems analyst - computer systems",
-   "uid": "jobbank:systems analyst:50302902"
-  },
-  {
-   "closed_at": 1797685203,
-   "company": "The Boeing Company",
-   "hours_open": 1370.7,
-   "title": "Associate Software Engineer",
-   "uid": "simplify:listings:2254ac53-779c-4e35-af27-c955600704ba"
-  },
-  {
    "closed_at": 1797685879,
    "company": "Analyst Technical Solutions",
    "hours_open": 143.2,
@@ -5599,8 +5578,29 @@
    "hours_open": 1606.7,
    "title": "Microsoft Copilot Studio & Power Platform Solution Engineer",
    "uid": "workday:guidehouse.wd1/external:Microsoft-Copilot-Studio---Power-Platform-Solution-Engineer_45141"
+  },
+  {
+   "closed_at": 1798247225,
+   "company": "SereneAid",
+   "hours_open": 41.6,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50978593"
+  },
+  {
+   "closed_at": 1798247225,
+   "company": "City of Vancouver",
+   "hours_open": 191.4,
+   "title": "business systems analyst",
+   "uid": "jobbank:infrastructure analyst:50943778"
+  },
+  {
+   "closed_at": 1798247225,
+   "company": "neurohire.ai",
+   "hours_open": 17.1,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50970309"
   }
  ],
- "count": 804,
- "updated_at": 1798246019
+ "count": 803,
+ "updated_at": 1798247225
 }
