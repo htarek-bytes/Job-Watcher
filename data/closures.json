@@ -1,20 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797701609,
-   "company": "Fuku",
-   "hours_open": 686.9,
-   "title": "Project Engineer/C&S Engineer/Architectural Coordinator",
-   "uid": "workable:fuku:009F14FE17"
-  },
-  {
-   "closed_at": 1797701609,
-   "company": "Raydar",
-   "hours_open": 1169.6,
-   "title": "Frontend Software Engineer",
-   "uid": "workable:raydar:F604A9FFC7"
-  },
-  {
    "closed_at": 1797706180,
    "company": "raymondjames",
    "hours_open": 675.2,
@@ -5599,8 +5585,22 @@
    "hours_open": 249.6,
    "title": "Software Development Engineer, Amazon Leo e-commerce",
    "uid": "amazon:amazon:10630497"
+  },
+  {
+   "closed_at": 1798292652,
+   "company": "lambda",
+   "hours_open": 180.0,
+   "title": "Software Engineer – Identity & Access Management",
+   "uid": "ashby:lambda:9f67b0c1-e5ff-4478-943a-f9d640bd0e1a"
+  },
+  {
+   "closed_at": 1798292652,
+   "company": "neurohire.ai",
+   "hours_open": 110.4,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
   }
  ],
- "count": 811,
- "updated_at": 1798292065
+ "count": 802,
+ "updated_at": 1798292652
 }
