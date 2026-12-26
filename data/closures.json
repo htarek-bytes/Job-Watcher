@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797706180,
-   "company": "sec",
-   "hours_open": 607.8,
-   "title": "Data Engineer Intern",
-   "uid": "workday:sec.wd3/Samsung_Careers:Data-Engineer-Intern_R122374"
-  },
-  {
-   "closed_at": 1797706180,
-   "company": "roche",
-   "hours_open": 72.4,
-   "title": "Internship in Software Engineering (in Basel for 9-12 months)",
-   "uid": "workday:roche.wd3/roche-ext:Software-Engineering-Intern---12-Months_202612-131429"
-  },
-  {
-   "closed_at": 1797706180,
    "company": "reddit",
    "hours_open": 1559.9,
    "title": "Machine Learning Engineer",
@@ -5599,8 +5585,22 @@
    "hours_open": 30.3,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50970309"
+  },
+  {
+   "closed_at": 1798295382,
+   "company": "Upstaff",
+   "hours_open": 55.0,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50978651"
+  },
+  {
+   "closed_at": 1798295382,
+   "company": "neurohire.ai",
+   "hours_open": 111.2,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
   }
  ],
  "count": 802,
- "updated_at": 1798294570
+ "updated_at": 1798295382
 }
