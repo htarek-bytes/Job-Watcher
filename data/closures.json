@@ -1,27 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797691153,
-   "company": "reddit",
-   "hours_open": 1526.9,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131932"
-  },
-  {
-   "closed_at": 1797691153,
-   "company": "Keenfinity",
-   "hours_open": 684.7,
-   "title": "Software Engineering Intern",
-   "uid": "smartrecruiters:Keenfinity:744000152241469"
-  },
-  {
-   "closed_at": 1797691476,
-   "company": "BestEx Research",
-   "hours_open": 504.7,
-   "title": "Quant Developer -Python & C++",
-   "uid": "workable:bestex-research:002D4F0B56"
-  },
-  {
    "closed_at": 1797691476,
    "company": "reddit",
    "hours_open": 1555.8,
@@ -5599,8 +5578,29 @@
    "hours_open": 2762.0,
    "title": "DFT Engineer – New College Grad",
    "uid": "simplify:listings:69fae8a8-fe9d-4a65-ac46-321fd29f3a4a"
+  },
+  {
+   "closed_at": 1798267230,
+   "company": "slrconsulting",
+   "hours_open": 151.2,
+   "title": "Bridge Engineer- Entry Level",
+   "uid": "workday:slrconsulting.wd103/SLRCareers:Bridge-Engineer--Entry-Level_JR102972"
+  },
+  {
+   "closed_at": 1798267230,
+   "company": "neurohire.ai",
+   "hours_open": 103.4,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
+  },
+  {
+   "closed_at": 1798267230,
+   "company": "slrconsulting",
+   "hours_open": 434.1,
+   "title": "Associate Software Engineer",
+   "uid": "workday:slrconsulting.wd103/SLRCareers:Associate-Software-Engineer_JR101968"
   }
  ],
- "count": 804,
- "updated_at": 1798266069
+ "count": 803,
+ "updated_at": 1798267230
 }
