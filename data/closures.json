@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797701609,
-   "company": "iff",
-   "hours_open": 74.3,
-   "title": "Intern Engineer",
-   "uid": "workday:iff.wd5/IFF_Careers:Intern-Engineer_R22904"
-  },
-  {
-   "closed_at": 1797701609,
    "company": "hp",
    "hours_open": 74.3,
    "title": "Presales Technical Consultant",
@@ -5599,8 +5592,15 @@
    "hours_open": 103.9,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50973583"
+  },
+  {
+   "closed_at": 1798271201,
+   "company": "neurohire.ai",
+   "hours_open": 23.8,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50970309"
   }
  ],
- "count": 803,
- "updated_at": 1798269283
+ "count": 801,
+ "updated_at": 1798271201
 }
