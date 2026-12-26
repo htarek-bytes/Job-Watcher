@@ -1,83 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797706180,
-   "company": "reddit",
-   "hours_open": 1559.9,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131934"
-  },
-  {
-   "closed_at": 1797706180,
-   "company": "sec",
-   "hours_open": 2591.2,
-   "title": "2027 New Grad: Samsung Emerging Engineer Development Program",
-   "uid": "workday:sec.wd3/Samsung_Careers:XMLNAME-2027-New-Grad--SEED--Program_R119156-1"
-  },
-  {
-   "closed_at": 1797706180,
-   "company": "pimacounty",
-   "hours_open": 675.2,
-   "title": "ITSD - Software Engineer I",
-   "uid": "workday:pimacounty.wd5/pimacareers:ITSD---Software-Engineer-I_JR104876"
-  },
-  {
-   "closed_at": 1797706567,
-   "company": "reddit",
-   "hours_open": 1531.2,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131932"
-  },
-  {
-   "closed_at": 1797706567,
-   "company": "cdk",
-   "hours_open": 650.5,
-   "title": "Associate Software Engineer",
-   "uid": "workday:cdk.wd1/CDK:Associate-Software-Engineer_JR9345-1"
-  },
-  {
-   "closed_at": 1797706567,
-   "company": "cat",
-   "hours_open": 2594.0,
-   "title": "2027 Entry Level Gas Turbine Product Engineer (GTPE)",
-   "uid": "workday:cat.wd5/solarturbines:XMLNAME-2027-Entry-Level-Gas-Turbine-Product-Engineer--GTPE-_R0000382291"
-  },
-  {
-   "closed_at": 1797706567,
-   "company": "copart",
-   "hours_open": 23.9,
-   "title": "Software Engineering Intern",
-   "uid": "workday:copart.wd12/copart:Software-Engineering-Intern_JR109689"
-  },
-  {
-   "closed_at": 1797712206,
-   "company": "thomsonreuters",
-   "hours_open": 72.8,
-   "title": "Pre-Sales Legal Engineer - GLLF",
-   "uid": "workday:thomsonreuters.wd5/External_Career_Site:Pre-Sales-Legal-Engineer---GLLF_JREQ206583"
-  },
-  {
-   "closed_at": 1797712206,
-   "company": "Astra North Infoteck Inc.",
-   "hours_open": 107.9,
-   "title": "software developer",
-   "uid": "jobbank:entry level software developer:50928727"
-  },
-  {
-   "closed_at": 1797712206,
-   "company": "strongtie",
-   "hours_open": 148.5,
-   "title": "Associate Equipment Software Engineer (Early Career / New Graduate)",
-   "uid": "workday:strongtie.wd1/External:Equipment-Software-Engineer_R8127"
-  },
-  {
-   "closed_at": 1797712206,
-   "company": "thrivent",
-   "hours_open": 568.0,
-   "title": "Associate Engineer - QA, Thrivent Asset Management",
-   "uid": "workday:thrivent.wd5/external:Associate-Engineer---QA--Thrivent-Asset-Management_REQ-48353"
-  },
-  {
    "closed_at": 1797712206,
    "company": "finastra",
    "hours_open": 49.3,
@@ -5599,8 +5522,85 @@
    "hours_open": 111.2,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50973583"
+  },
+  {
+   "closed_at": 1798309333,
+   "company": "thomsonreuters",
+   "hours_open": 72.9,
+   "title": "Research Engineer Intern",
+   "uid": "workday:thomsonreuters.wd5/External_Career_Site:Research-Engineer-Intern_JREQ207059"
+  },
+  {
+   "closed_at": 1798309333,
+   "company": "niagarawater",
+   "hours_open": 240.0,
+   "title": "Systems Development Engineer I",
+   "uid": "workday:niagarawater.wd5/niagara:Systems-Development-Engineer-I_R57494"
+  },
+  {
+   "closed_at": 1798309333,
+   "company": "northwesternmutual",
+   "hours_open": 240.0,
+   "title": "Associate Software Engineer",
+   "uid": "workday:northwesternmutual.wd5/corporate-careers:Associate-Software-Engineer_JR-46340"
+  },
+  {
+   "closed_at": 1798309333,
+   "company": "uhaul",
+   "hours_open": 72.7,
+   "title": "Software Development Spring Internship",
+   "uid": "workday:uhaul.wd1/UhaulJobs:Software-Development-Spring-Internship_R261023"
+  },
+  {
+   "closed_at": 1798309333,
+   "company": "semtech",
+   "hours_open": 696.1,
+   "title": "Test Engineer Internship (University Placement Year 2027)",
+   "uid": "workday:semtech.wd1/SemtechCareers:Test-Engineer-Internship--University-Placement-Year-2027-_REQ3737"
+  },
+  {
+   "closed_at": 1798309333,
+   "company": "neurohire.ai",
+   "hours_open": 34.4,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50970309"
+  },
+  {
+   "closed_at": 1798309333,
+   "company": "silabs",
+   "hours_open": 2571.7,
+   "title": "RFIC Design Engineer I",
+   "uid": "workday:silabs.wd1/SiliconlabsCareers:RFIC-Design-Engineer-I_20918-1"
+  },
+  {
+   "closed_at": 1798309333,
+   "company": "rb",
+   "hours_open": 2062.5,
+   "title": "Summer 2027 Intern-Computer Science and Software Engineering",
+   "uid": "workday:rb.wd5/FRS:Summer-2027-Intern-Computer-Science-and-Software-Engineering_R-0000033637"
+  },
+  {
+   "closed_at": 1798309333,
+   "company": "ptc",
+   "hours_open": 1457.6,
+   "title": "Onshape Software Engineer Intern (Summer 2027)",
+   "uid": "workday:ptc.wd1/ptc:Software-Engineer-Intern--Summer-2027-_JR112943"
+  },
+  {
+   "closed_at": 1798309333,
+   "company": "priceline",
+   "hours_open": 1224.3,
+   "title": "Associate Software Engineer",
+   "uid": "workday:priceline.wd1/Priceline:Associate-Software-Engineer_R5911"
+  },
+  {
+   "closed_at": 1798309333,
+   "company": "reliaquest",
+   "hours_open": 2758.7,
+   "title": "Associate Software Engineer",
+   "uid": "workday:reliaquest.wd5/ReliaQuest_Careers:Associate-Software-Engineer_R15047"
   }
  ],
- "count": 802,
- "updated_at": 1798295382
+ "count": 811,
+ "updated_at": 1798309335
 }
