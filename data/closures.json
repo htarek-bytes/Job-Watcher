@@ -1,27 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797685879,
-   "company": "Analyst Technical Solutions",
-   "hours_open": 143.2,
-   "title": "server administrator",
-   "uid": "jobbank:infrastructure analyst:50917840"
-  },
-  {
-   "closed_at": 1797685879,
-   "company": "Mercor",
-   "hours_open": 111.5,
-   "title": "server administrator",
-   "uid": "jobbank:infrastructure analyst:50918013"
-  },
-  {
-   "closed_at": 1797685879,
-   "company": "reddit",
-   "hours_open": 1525.4,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131932"
-  },
-  {
    "closed_at": 1797691153,
    "company": "Analyst Technical Solutions",
    "hours_open": 144.7,
@@ -5599,8 +5578,29 @@
    "hours_open": 17.1,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50970309"
+  },
+  {
+   "closed_at": 1798248562,
+   "company": "Upstaff",
+   "hours_open": 42.0,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50978651"
+  },
+  {
+   "closed_at": 1798248562,
+   "company": "neurohire.ai",
+   "hours_open": 98.2,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
+  },
+  {
+   "closed_at": 1798248562,
+   "company": "michelinhr",
+   "hours_open": 1704.8,
+   "title": "Automation Engineer Internship",
+   "uid": "workday:michelinhr.wd3/Michelin:Automation-Engineer-Internship_R-2026038912"
   }
  ],
  "count": 803,
- "updated_at": 1798247225
+ "updated_at": 1798248562
 }
