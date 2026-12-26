@@ -1,34 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797669802,
-   "company": "stripe",
-   "hours_open": 1431.8,
-   "title": "Full Stack Engineer, Link",
-   "uid": "greenhouse:stripe:6447175"
-  },
-  {
-   "closed_at": 1797669802,
-   "company": "reddit",
-   "hours_open": 1549.8,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131934"
-  },
-  {
-   "closed_at": 1797685203,
-   "company": "INFOYA",
-   "hours_open": 58.1,
-   "title": "software developer",
-   "uid": "jobbank:entry level software developer:50935564"
-  },
-  {
-   "closed_at": 1797685203,
-   "company": "EUROPEAN DYNAMICS",
-   "hours_open": 116.6,
-   "title": "Junior Java Web Developer with German",
-   "uid": "simplify:listings:d22dbb51-a4fc-4ec2-95bc-c4b4194cda64"
-  },
-  {
    "closed_at": 1797685203,
    "company": "zoox",
    "hours_open": 1743.6,
@@ -5599,8 +5571,36 @@
    "hours_open": 799.3,
    "title": "Junior Salesforce Developer",
    "uid": "workday:dentsuaegis.wd3/DAN_GLOBAL:Junior-Salesforce-Developer_R1136654"
+  },
+  {
+   "closed_at": 1798246018,
+   "company": "Upstaff",
+   "hours_open": 41.3,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50978651"
+  },
+  {
+   "closed_at": 1798246018,
+   "company": "Sure Grip Hand Controls",
+   "hours_open": 248.7,
+   "title": "computer numerical control (CNC) programmer",
+   "uid": "jobbank:control systems analyst:50921106"
+  },
+  {
+   "closed_at": 1798246018,
+   "company": "guidehouse",
+   "hours_open": 62.3,
+   "title": "Junior Cloud DevOps Engineer",
+   "uid": "workday:guidehouse.wd1/external:Junior-Cloud-DevOps-Engineer_47286"
+  },
+  {
+   "closed_at": 1798246018,
+   "company": "guidehouse",
+   "hours_open": 1606.7,
+   "title": "Microsoft Copilot Studio & Power Platform Solution Engineer",
+   "uid": "workday:guidehouse.wd1/external:Microsoft-Copilot-Studio---Power-Platform-Solution-Engineer_45141"
   }
  ],
- "count": 802,
- "updated_at": 1798245670
+ "count": 804,
+ "updated_at": 1798246019
 }
