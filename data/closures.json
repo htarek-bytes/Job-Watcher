@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797806970,
-   "company": "northwesternmutual",
-   "hours_open": 100.5,
-   "title": "Associate Software Engineer",
-   "uid": "workday:northwesternmutual.wd5/corporate-careers:Associate-Software-Engineer_JR-46340"
-  },
-  {
-   "closed_at": 1797806970,
    "company": "salesforce",
    "hours_open": 2597.9,
    "title": "Business Development Associate, Early Career",
@@ -5599,8 +5592,15 @@
    "hours_open": 143.8,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50973583"
+  },
+  {
+   "closed_at": 1798413505,
+   "company": "neurohire.ai",
+   "hours_open": 63.3,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50970309"
   }
  ],
- "count": 802,
- "updated_at": 1798412735
+ "count": 801,
+ "updated_at": 1798413505
 }
