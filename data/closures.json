@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797806970,
-   "company": "silabs",
-   "hours_open": 2432.2,
-   "title": "RFIC Design Engineer I",
-   "uid": "workday:silabs.wd1/SiliconlabsCareers:RFIC-Design-Engineer-I_20918-1"
-  },
-  {
-   "closed_at": 1797806970,
    "company": "relx",
    "hours_open": 72.3,
    "title": "Pre-Sales Consultant - Emerging Tech & AI",
@@ -5599,8 +5592,15 @@
    "hours_open": 144.4,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50973583"
+  },
+  {
+   "closed_at": 1798415807,
+   "company": "neurohire.ai",
+   "hours_open": 64.0,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50970309"
   }
  ],
  "count": 801,
- "updated_at": 1798414987
+ "updated_at": 1798415807
 }
