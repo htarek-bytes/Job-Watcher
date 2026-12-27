@@ -1,5 +1,5 @@
 {
- "count": 14927,
+ "count": 14935,
  "uids": {
   "amazon:amazon:10512552": 1788454653,
   "amazon:amazon:10512990": 1788454653,
@@ -7766,6 +7766,7 @@
   "jobbank:junior software developer:50987008": 1798131131,
   "jobbank:junior software developer:50990861": 1798210082,
   "jobbank:junior software developer:50990989": 1798210082,
+  "jobbank:junior software developer:50997847": 1798382976,
   "jobbank:linux administrator:49626621": 1789082121,
   "jobbank:linux administrator:50163764": 1788887337,
   "jobbank:linux administrator:50205276": 1788887337,
@@ -8163,6 +8164,7 @@
   "jobbank:systems analyst:50982369": 1798059290,
   "jobbank:systems analyst:50982688": 1798059290,
   "jobbank:systems analyst:50990885": 1798210082,
+  "jobbank:systems analyst:50997879": 1798382976,
   "jobbank:telecommunications analyst:49780105": 1791390300,
   "jobbank:telecommunications analyst:49818659": 1791390300,
   "jobbank:telecommunications analyst:49947219": 1791390300,
@@ -9576,6 +9578,7 @@
   "simplify:listings:5077be7d-bf97-4e0b-8fad-8674bf28d206": 1789237713,
   "simplify:listings:508b2abd-c90b-447f-8804-f3826e073ed2": 1798159744,
   "simplify:listings:50d9a250-7c25-4fe5-861d-0c8ad7f9299a": 1788322770,
+  "simplify:listings:50de9d82-3adc-4b62-a776-8edf256d186d": 1798382976,
   "simplify:listings:50e60fbf-697c-49e1-88be-1f24e17fa22d": 1788322770,
   "simplify:listings:50e97511-4f52-43a6-985d-3fc9ce92d6bb": 1788322770,
   "simplify:listings:511c6559-6d0c-44d5-8df3-b381fc174aa9": 1795838983,
@@ -10100,6 +10103,7 @@
   "simplify:listings:96705002-95d7-4a17-8292-87bbaea60a95": 1792546712,
   "simplify:listings:96c65a15-841f-4ff3-85f5-ac9291e3bb35": 1791388468,
   "simplify:listings:96e1951b-5f22-4c47-8da1-269eee7486fa": 1791241882,
+  "simplify:listings:96e4f19b-57ef-4034-bd52-1a226f2996bd": 1798382976,
   "simplify:listings:96f4312a-37af-4609-8d5e-e3fd90643296": 1791943539,
   "simplify:listings:977152bd-cbee-49b7-a443-15f847629765": 1796839643,
   "simplify:listings:978ae261-9fe1-407c-a650-d771ba39ab6d": 1791989029,
@@ -10255,6 +10259,7 @@
   "simplify:listings:aaf52812-d0ae-44a7-988a-4919b6c8e74c": 1788322770,
   "simplify:listings:ab0226db-2b35-4814-8ffe-a19c08c043b6": 1791388468,
   "simplify:listings:ab0a47b6-2df0-4f41-9831-30a37a7e44e2": 1793171999,
+  "simplify:listings:ab0ff825-4776-4c80-804f-5dc624143d56": 1798382976,
   "simplify:listings:ab40637c-dd97-4ddd-9559-8ce7366a044c": 1798229885,
   "simplify:listings:ab4c9ca3-73cb-48b3-a095-093c436e265e": 1790809838,
   "simplify:listings:ab71d070-1a5b-40d5-a65e-a1b8fbf30f38": 1792103822,
@@ -10852,6 +10857,7 @@
   "simplify:listings:fbd34f50-e7a5-4f63-91e8-478e4cb83a0c": 1795829567,
   "simplify:listings:fc06ed0b-a996-451e-9d6c-887960b7e1c7": 1796198357,
   "simplify:listings:fc0ea2ce-b818-47a7-af19-eeb426077d5a": 1796291846,
+  "simplify:listings:fc11b1ba-e30d-40df-98fc-5e93802147b0": 1798382976,
   "simplify:listings:fc220677-a2f4-4242-869b-bc904b43547f": 1793890620,
   "simplify:listings:fc43888b-0c84-4fb0-9212-dd4d290c2c83": 1797895112,
   "simplify:listings:fc4e65f3-51dc-4ed5-bbd3-4d0d40a18ce5": 1790781019,
@@ -14772,12 +14778,14 @@
   "workday:travelers.wd5/External:Software-Engineer-I_R-51276-1": 1788394042,
   "workday:trendmicro.wd3/External:Applied-AI-Junior-Web-Developer---Ottawa--ON_R0009513": 1788394042,
   "workday:trimble.wd1/TrimbleCareers:AI-Software-Developer-Engineer-in-Test-Intern_R58210": 1795818416,
+  "workday:trimble.wd1/TrimbleCareers:Hardware-Software-Test-Engineer-Intern_R58763": 1798382976,
   "workday:trimble.wd1/TrimbleCareers:Software-Engineer-Intern_R58171": 1795280226,
   "workday:trimble.wd1/TrimbleCareers:Software-Engineering-Intern_R56614": 1788410216,
   "workday:trimble.wd1/TrimbleCareers:Software-Engineering-Intern_R57676": 1788880168,
   "workday:trimble.wd1/TrimbleCareers:Software-Engineering-Intern_R57963": 1792806314,
   "workday:trimble.wd1/TrimbleCareers:Software-Engineering-Intern_R58120": 1796552044,
   "workday:trimble.wd1/TrimbleCareers:Software-Engineering-Intern_R58214": 1796119993,
+  "workday:trimble.wd1/TrimbleCareers:Software-Testing-Engineer-Intern_R58077": 1798382976,
   "workday:trimedx.wd1/TMX:Imaging-Engineer-I_R14770": 1788425964,
   "workday:trimedx.wd1/TMX:Imaging-Engineer-I_R14772": 1788460756,
   "workday:trimedx.wd1/TMX:Imaging-Engineer-I_R14875": 1788394042,
@@ -14929,5 +14937,5 @@
   "workday:zoll.wd5/ZOLLMedicalCorp:Software-Engineering-Intern_R20923": 1795544022,
   "workday:zoom.wd5/zoom:Solutions-Engineer---Federal_R19541": 1789106107
  },
- "updated_at": 1798360946
+ "updated_at": 1798382976
 }
