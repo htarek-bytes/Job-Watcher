@@ -1,69 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797755309,
-   "company": "Eau Claire Partners Inc.",
-   "hours_open": 36.3,
-   "title": "full stack developer",
-   "uid": "jobbank:developpeur junior:50958173"
-  },
-  {
-   "closed_at": 1797755309,
-   "company": "zscaler",
-   "hours_open": 204.6,
-   "title": "Sales Engineer",
-   "uid": "greenhouse:zscaler:5204227007"
-  },
-  {
-   "closed_at": 1797762499,
-   "company": "Eau Claire Partners Inc.",
-   "hours_open": 2.0,
-   "title": "full stack developer",
-   "uid": "jobbank:programmeur junior:50958173"
-  },
-  {
-   "closed_at": 1797762499,
-   "company": "Global Fleet Management Inc.",
-   "hours_open": 39.7,
-   "title": "information systems analyst - computer systems",
-   "uid": "jobbank:analyste de systemes:50302902"
-  },
-  {
-   "closed_at": 1797765349,
-   "company": "Partnertising",
-   "hours_open": 165.4,
-   "title": "software developer",
-   "uid": "jobbank:developpeur junior:50858806"
-  },
-  {
-   "closed_at": 1797776434,
-   "company": "Astra North Infoteck Inc.",
-   "hours_open": 125.8,
-   "title": "software developer",
-   "uid": "jobbank:entry level software developer:50928727"
-  },
-  {
-   "closed_at": 1797778026,
-   "company": "reddit",
-   "hours_open": 1579.8,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131934"
-  },
-  {
-   "closed_at": 1797781593,
-   "company": "tenstorrent",
-   "hours_open": 619.1,
-   "title": "CAD Infra Engineer",
-   "uid": "greenhouse:tenstorrent:5307322007"
-  },
-  {
-   "closed_at": 1797781593,
-   "company": "reddit",
-   "hours_open": 1552.0,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131932"
-  },
-  {
    "closed_at": 1797783290,
    "company": "accenture",
    "hours_open": 72.3,
@@ -5599,8 +5536,71 @@
    "hours_open": 2766.5,
    "title": "SoC Design Verification Engineer (2026 New College Graduate)",
    "uid": "workday:globalfoundries.wd1/External:SoC-Design-Verification-Engineer--2026-New-College-Graduate-_JR-2601515"
+  },
+  {
+   "closed_at": 1798357903,
+   "company": "Trooh",
+   "hours_open": 82.9,
+   "title": "computer systems analyst",
+   "uid": "jobbank:systems analyst:50982688"
+  },
+  {
+   "closed_at": 1798357903,
+   "company": "Niagara Casinos",
+   "hours_open": 128.6,
+   "title": "network infrastructure engineer",
+   "uid": "jobbank:specialiste infrastructure:50973117"
+  },
+  {
+   "closed_at": 1798357903,
+   "company": "PCL Construction",
+   "hours_open": 241.6,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50940838"
+  },
+  {
+   "closed_at": 1798357903,
+   "company": "Clearwater Seafoods",
+   "hours_open": 709.6,
+   "title": "informatics security analyst",
+   "uid": "jobbank:infrastructure analyst:50814869"
+  },
+  {
+   "closed_at": 1798357903,
+   "company": "SRS TECHNOLOGIES INC",
+   "hours_open": 2768.8,
+   "title": "systems programmer",
+   "uid": "jobbank:junior programmer:50178388"
+  },
+  {
+   "closed_at": 1798357903,
+   "company": "leonardocompany",
+   "hours_open": 203.3,
+   "title": "Industrial Placement Software Engineer",
+   "uid": "workday:leonardocompany.wd3/LeonardoCareerSite:Industrial-Placement-Software-Engineer_R0034283"
+  },
+  {
+   "closed_at": 1798357903,
+   "company": "lplfinancial",
+   "hours_open": 2630.7,
+   "title": "Intern 2027 - Cybersecurity Analyst",
+   "uid": "workday:lplfinancial.wd1/university:Summer-Intern-2027--Cybersecurity_R-052919"
+  },
+  {
+   "closed_at": 1798357903,
+   "company": "lplfinancial",
+   "hours_open": 2754.3,
+   "title": "Intern 2027- Platform Engineer",
+   "uid": "workday:lplfinancial.wd1/university:Summer-Intern-2027--Platform-Engineer_R-052920-1"
+  },
+  {
+   "closed_at": 1798357903,
+   "company": "lplfinancial",
+   "hours_open": 2754.3,
+   "title": "Intern 2027- Software Engineer",
+   "uid": "workday:lplfinancial.wd1/university:Summer-Intern-2027--Software-Engineer_R-052921"
   }
  ],
- "count": 800,
- "updated_at": 1798357482
+ "count": 809,
+ "updated_at": 1798357903
 }
