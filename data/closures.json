@@ -1,20 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797717532,
-   "company": "ncratleos",
-   "hours_open": 678.4,
-   "title": "Software Engineering Internship",
-   "uid": "workday:ncratleos.wd1/ext_non_usalteos:Software-Engineering-Internship_R1154942"
-  },
-  {
-   "closed_at": 1797717532,
-   "company": "ncratleos",
-   "hours_open": 47.5,
-   "title": "Customer Engineer",
-   "uid": "workday:ncratleos.wd1/ext_non_usalteos:Customer-Engineer_R1154832"
-  },
-  {
    "closed_at": 1797723120,
    "company": "salesforce",
    "hours_open": 2279.2,
@@ -5599,8 +5585,22 @@
    "hours_open": 150.8,
    "title": "Associate Software Engineer",
    "uid": "workday:boeing.wd1/EXTERNAL_CAREERS:Associate-Software-Engineer_JR2026526323-1"
+  },
+  {
+   "closed_at": 1798336617,
+   "company": "Niagara Casinos",
+   "hours_open": 122.6,
+   "title": "network infrastructure engineer",
+   "uid": "jobbank:specialiste infrastructure:50973117"
+  },
+  {
+   "closed_at": 1798336617,
+   "company": "neurohire.ai",
+   "hours_open": 122.6,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
   }
  ],
- "count": 803,
- "updated_at": 1798335837
+ "count": 802,
+ "updated_at": 1798336618
 }
