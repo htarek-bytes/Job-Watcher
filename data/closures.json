@@ -3,13 +3,6 @@
   {
    "closed_at": 1797795539,
    "company": "globalfoundries",
-   "hours_open": 2255.3,
-   "title": "Quantum 3DHI Engineer (2027 New College Graduate)",
-   "uid": "workday:globalfoundries.wd1/External:Quantum-NCG-3DHI-Engineer_JR-2605426"
-  },
-  {
-   "closed_at": 1797795539,
-   "company": "globalfoundries",
    "hours_open": 1436.0,
    "title": "Manufacturing Quality Engineer (2027 New College Graduate)",
    "uid": "workday:globalfoundries.wd1/External:Manufacturing-Quality-Engineer--2027-New-College-Graduate-_JR-2604794"
@@ -5599,8 +5592,15 @@
    "hours_open": 1600.8,
    "title": "2027 Embedded Software Engineering Grad Intern",
    "uid": "workday:aero.wd5/external:XMLNAME-2027-Embedded-Software-Engineering-Grad-Intern_R016950"
+  },
+  {
+   "closed_at": 1798386222,
+   "company": "neurohire.ai",
+   "hours_open": 136.4,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
   }
  ],
- "count": 810,
- "updated_at": 1798385840
+ "count": 801,
+ "updated_at": 1798386222
 }
