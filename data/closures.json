@@ -1,27 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797716758,
-   "company": "hntb",
-   "hours_open": 157.8,
-   "title": "New Grad Engineer I - Summer 2027",
-   "uid": "workday:hntb.wd5/hntb_university_careers:New-Grad-Engineer-I---Summer-2027_R-32453"
-  },
-  {
-   "closed_at": 1797717532,
-   "company": "ncratleos",
-   "hours_open": 47.5,
-   "title": "Junior Software Engineer - Belgrade, Serbia",
-   "uid": "workday:ncratleos.wd1/ext_non_usalteos:PS-SW-Engineer-I_R1153942"
-  },
-  {
-   "closed_at": 1797717532,
-   "company": "reddit",
-   "hours_open": 1563.0,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131934"
-  },
-  {
    "closed_at": 1797717532,
    "company": "ncratleos",
    "hours_open": 678.4,
@@ -5599,8 +5578,29 @@
    "hours_open": 1586.9,
    "title": "Grid Solutions Engineer",
    "uid": "workday:ameren.wd1/External:Grid-Solutions-Engineer_034410"
+  },
+  {
+   "closed_at": 1798335837,
+   "company": "cisco",
+   "hours_open": 25.4,
+   "title": "Associate Solutions Engineer (Full Time) – United States",
+   "uid": "workday:cisco.wd5/cisco_careers:Associate-Solutions-Engineer--Full-Time----United-States_2035502"
+  },
+  {
+   "closed_at": 1798335837,
+   "company": "neurohire.ai",
+   "hours_open": 41.8,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50970309"
+  },
+  {
+   "closed_at": 1798335837,
+   "company": "boeing",
+   "hours_open": 150.8,
+   "title": "Associate Software Engineer",
+   "uid": "workday:boeing.wd1/EXTERNAL_CAREERS:Associate-Software-Engineer_JR2026526323-1"
   }
  ],
- "count": 802,
- "updated_at": 1798335735
+ "count": 803,
+ "updated_at": 1798335837
 }
