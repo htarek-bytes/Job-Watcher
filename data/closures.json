@@ -1,76 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797793076,
-   "company": "Sure Grip Hand Controls",
-   "hours_open": 122.9,
-   "title": "computer numerical control (CNC) programmer",
-   "uid": "jobbank:control systems analyst:50921106"
-  },
-  {
-   "closed_at": 1797793076,
-   "company": "centricsoftware",
-   "hours_open": 1767.0,
-   "title": "PostgreSQL Database Administrator (Production DBA)",
-   "uid": "workday:centricsoftware.wd501/Centric:PostgreSQL-Database-Administrator--Production-DBA-_JR192"
-  },
-  {
-   "closed_at": 1797793076,
-   "company": "compassion",
-   "hours_open": 673.6,
-   "title": "2027 Summer Internship - Data and Software Engineering",
-   "uid": "workday:compassion.wd5/compassioncareers:XMLNAME-2027-Summer-Internship---Data-and-Software-Engineering_R8840"
-  },
-  {
-   "closed_at": 1797795539,
-   "company": "globalhr",
-   "hours_open": 72.4,
-   "title": "Software Engineering Intern (Summer 2027)",
-   "uid": "workday:globalhr.wd5/rec_rtx_ext_gateway:Software-Engineering-Intern--Summer-2027-_01888146-1"
-  },
-  {
-   "closed_at": 1797795539,
-   "company": "globalfoundries",
-   "hours_open": 2058.7,
-   "title": "Design Application Engineer (2027 New College Grad)",
-   "uid": "workday:globalfoundries.wd1/External:Design-Application-Engineer--2027-New-College-Grad-_JR-2604190"
-  },
-  {
-   "closed_at": 1797795539,
-   "company": "globalfoundries",
-   "hours_open": 72.4,
-   "title": "Systems Engineer (2027 New College Graduate)",
-   "uid": "workday:globalfoundries.wd1/External:Systems-Engineer--2027-New-College-Graduate-_JR-2604084"
-  },
-  {
-   "closed_at": 1797795539,
-   "company": "globalfoundries",
-   "hours_open": 2616.1,
-   "title": "Yield and Characterization Engineer (2027 New College Graduate)",
-   "uid": "workday:globalfoundries.wd1/External:Electrical-Test-Engineer--Wafer-Test--2027-New-College-Graduate-_JR-2604747"
-  },
-  {
-   "closed_at": 1797795539,
-   "company": "globalfoundries",
-   "hours_open": 674.2,
-   "title": "Tapeout Operations Engineer (2027 New College Graduate)",
-   "uid": "workday:globalfoundries.wd1/External:Tapeout-Operations-Engineer--2027-New-College-Graduate-_JR-2604930"
-  },
-  {
-   "closed_at": 1797795539,
-   "company": "globalfoundries",
-   "hours_open": 1388.2,
-   "title": "New Product Development Test Engineer (2027 New College Graduate)",
-   "uid": "workday:globalfoundries.wd1/External:Sr-Engineer-Design_JR-2604139"
-  },
-  {
-   "closed_at": 1797795539,
-   "company": "globalfoundries",
-   "hours_open": 2616.1,
-   "title": "Associate Engineer (AE) Process Engineering  – New College Graduate (Diploma Graduate)",
-   "uid": "workday:globalfoundries.wd1/External:Associate-Engineer---Engineer---Penang_JR-2501592"
-  },
-  {
    "closed_at": 1797795539,
    "company": "globalfoundries",
    "hours_open": 2255.3,
@@ -5599,8 +5529,78 @@
    "hours_open": 55.0,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50970309"
+  },
+  {
+   "closed_at": 1798385840,
+   "company": "Cela",
+   "hours_open": 371.9,
+   "title": "full stack Web developer",
+   "uid": "jobbank:developpeur junior:50899618"
+  },
+  {
+   "closed_at": 1798385840,
+   "company": "aero",
+   "hours_open": 164.9,
+   "title": "2027 Sensor Modeling and Simulation Engineer Grad Intern",
+   "uid": "workday:aero.wd5/external:XMLNAME-2027-Sensor-Modeling-and-Simulation-Engineer-Grad-Intern_R017482"
+  },
+  {
+   "closed_at": 1798385840,
+   "company": "adobe",
+   "hours_open": 352.2,
+   "title": "2027 University Graduate - Research Scientist/Engineer",
+   "uid": "workday:adobe.wd5/external_experienced:XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582"
+  },
+  {
+   "closed_at": 1798385840,
+   "company": "abbott",
+   "hours_open": 690.7,
+   "title": "Software Quality Engineer I",
+   "uid": "workday:abbott.wd5/abbottcareers:Software-Quality-Engineer-I_31165508-1"
+  },
+  {
+   "closed_at": 1798385840,
+   "company": "aero",
+   "hours_open": 1309.8,
+   "title": "2027 Software Engineering Grad Intern",
+   "uid": "workday:aero.wd5/external:XMLNAME-2027-Software-Engineering-Grad-Intern_R017101"
+  },
+  {
+   "closed_at": 1798385840,
+   "company": "adobe",
+   "hours_open": 2248.1,
+   "title": "2027 University Graduate - Software Engineer",
+   "uid": "workday:adobe.wd5/external_experienced:XMLNAME-2027-University-Graduate---Software-Engineer_R172083"
+  },
+  {
+   "closed_at": 1798385840,
+   "company": "adobe",
+   "hours_open": 485.7,
+   "title": "2027 University Graduate - Machine Learning Engineer",
+   "uid": "workday:adobe.wd5/external_experienced:XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575"
+  },
+  {
+   "closed_at": 1798385840,
+   "company": "adobe",
+   "hours_open": 2764.0,
+   "title": "2027 Intern - Machine Learning Engineer",
+   "uid": "workday:adobe.wd5/external_experienced:XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519"
+  },
+  {
+   "closed_at": 1798385840,
+   "company": "adobe",
+   "hours_open": 2758.7,
+   "title": "2027 Intern - Software Engineer",
+   "uid": "workday:adobe.wd5/external_experienced:XMLNAME-2027-Intern---Software-Engineer_R171666"
+  },
+  {
+   "closed_at": 1798385840,
+   "company": "aero",
+   "hours_open": 1600.8,
+   "title": "2027 Embedded Software Engineering Grad Intern",
+   "uid": "workday:aero.wd5/external:XMLNAME-2027-Embedded-Software-Engineering-Grad-Intern_R016950"
   }
  ],
- "count": 801,
- "updated_at": 1798383518
+ "count": 810,
+ "updated_at": 1798385840
 }
