@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797793076,
-   "company": "Adaptive Canada Technologies Inc",
-   "hours_open": 122.9,
-   "title": "electrical controls engineer",
-   "uid": "jobbank:control systems analyst:50929931"
-  },
-  {
-   "closed_at": 1797793076,
    "company": "Sure Grip Hand Controls",
    "hours_open": 122.9,
    "title": "computer numerical control (CNC) programmer",
@@ -5599,8 +5592,15 @@
    "hours_open": 42.5,
    "title": "Software Engineer – Early Career - Space",
    "uid": "simplify:listings:ab40637c-dd97-4ddd-9559-8ce7366a044c"
+  },
+  {
+   "closed_at": 1798383518,
+   "company": "neurohire.ai",
+   "hours_open": 55.0,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50970309"
   }
  ],
- "count": 800,
- "updated_at": 1798383261
+ "count": 801,
+ "updated_at": 1798383518
 }
