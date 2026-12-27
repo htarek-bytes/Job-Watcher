@@ -1,20 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797804835,
-   "company": "reddit",
-   "hours_open": 1587.3,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131934"
-  },
-  {
-   "closed_at": 1797806970,
-   "company": "oshkoshcorporation",
-   "hours_open": 72.3,
-   "title": "Electronics Engineer - Entry Level",
-   "uid": "workday:oshkoshcorporation.wd5/Oshkosh:Electronics-Engineer---Entry-Level_R52726-1"
-  },
-  {
    "closed_at": 1797806970,
    "company": "northwesternmutual",
    "hours_open": 100.5,
@@ -5599,8 +5585,22 @@
    "hours_open": 876.0,
    "title": "Graduate Associate (Software Engineer)",
    "uid": "workday:lseg.wd3/Graduate_Careers:Graduate-Associate--Software-Engineer-_R0125223"
+  },
+  {
+   "closed_at": 1798412735,
+   "company": "Niagara Casinos",
+   "hours_open": 143.8,
+   "title": "network infrastructure engineer",
+   "uid": "jobbank:specialiste infrastructure:50973117"
+  },
+  {
+   "closed_at": 1798412735,
+   "company": "neurohire.ai",
+   "hours_open": 143.8,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
   }
  ],
- "count": 810,
- "updated_at": 1798412097
+ "count": 802,
+ "updated_at": 1798412735
 }
