@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1797806970,
-   "company": "salesforce",
-   "hours_open": 2597.9,
-   "title": "Business Development Associate, Early Career",
-   "uid": "workday:salesforce.wd12/Futureforce_NewGradRoles:Business-Development-Associate_JR347430"
-  },
-  {
-   "closed_at": 1797806970,
    "company": "silabs",
    "hours_open": 2432.2,
    "title": "RFIC Design Engineer I",
@@ -5599,8 +5592,15 @@
    "hours_open": 63.3,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50970309"
+  },
+  {
+   "closed_at": 1798414987,
+   "company": "neurohire.ai",
+   "hours_open": 144.4,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50973583"
   }
  ],
  "count": 801,
- "updated_at": 1798413505
+ "updated_at": 1798414987
 }
