@@ -1,76 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797803830,
-   "company": "reddit",
-   "hours_open": 1558.2,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131932"
-  },
-  {
-   "closed_at": 1797803830,
-   "company": "Apex Fibre Limited",
-   "hours_open": 1781.5,
-   "title": "telecommunications equipment technician",
-   "uid": "jobbank:telecommunications analyst:50327086"
-  },
-  {
-   "closed_at": 1797803830,
-   "company": "itw",
-   "hours_open": 707.7,
-   "title": "Textile Engineer Intern",
-   "uid": "workday:itw.wd5/external:Textile-Engineer-Intern_JR10591"
-  },
-  {
-   "closed_at": 1797803830,
-   "company": "hntb",
-   "hours_open": 1318.2,
-   "title": "Returning New Grad Software Engineer I (For Current/Previous HNTB Interns ONLY)",
-   "uid": "workday:hntb.wd5/hntb_careers:Returning-New-Grad-Software-Engineer-I--For-Current-Previous-HNTB-Interns-ONLY-_R-32175-1"
-  },
-  {
-   "closed_at": 1797803830,
-   "company": "leidos",
-   "hours_open": 73.2,
-   "title": "Design Engineer I - Seattle, WA (New Grads Welcome!)",
-   "uid": "workday:leidos.wd5/External:Design-Engineer-I---Seattle--WA--New-Grads-Welcome--_R-00198434"
-  },
-  {
-   "closed_at": 1797803830,
-   "company": "leidos",
-   "hours_open": 73.2,
-   "title": "Design Engineer I - Reno, NV (New Grads Welcome!)",
-   "uid": "workday:leidos.wd5/External:Design-Engineer-I---Reno--NV--New-Grads-Welcome--_R-00198453"
-  },
-  {
-   "closed_at": 1797804515,
-   "company": "liberty",
-   "hours_open": 24.4,
-   "title": "Broadcast Engineer I",
-   "uid": "workday:liberty.wd5/lu_job_board_staff:Broadcast-Engineer-I_R0012686"
-  },
-  {
-   "closed_at": 1797804515,
-   "company": "labcorp",
-   "hours_open": 24.4,
-   "title": "Test Automation Engineer I",
-   "uid": "workday:labcorp.wd1/external:Test-Automation-Engineer-I_2642828"
-  },
-  {
-   "closed_at": 1797804835,
-   "company": "ngc",
-   "hours_open": 2303.2,
-   "title": "2027 Cyber Systems Engineer Intern - Roy UT",
-   "uid": "workday:ngc.wd1/Northrop_Grumman_External_Site:XMLNAME-2027-Cyber-Systems-Engineer-Intern---Roy-UT_R10249471"
-  },
-  {
-   "closed_at": 1797804835,
-   "company": "niagarawater",
-   "hours_open": 99.9,
-   "title": "Systems Development Engineer I",
-   "uid": "workday:niagarawater.wd5/niagara:Systems-Development-Engineer-I_R57494"
-  },
-  {
    "closed_at": 1797804835,
    "company": "reddit",
    "hours_open": 1587.3,
@@ -5599,8 +5529,78 @@
    "hours_open": 1743.4,
    "title": "Security Engineer",
    "uid": "greenhouse:spacex:8893742002"
+  },
+  {
+   "closed_at": 1798412097,
+   "company": "ms",
+   "hours_open": 73.2,
+   "title": "Application Support – Cloud SRE (Hybrid) // Soutien aux applications – Ingénierie de la fiabilité des sites (SRE) infonuagiques (hybride)",
+   "uid": "workday:ms.wd5/External:Senior-Azure---On-Prem-Production-Support--Hybrid-----Responsable-principal-e--support-de-production-Azure-et-on-premise--rglements---hybride-_PT-JR047467"
+  },
+  {
+   "closed_at": 1798412097,
+   "company": "fiserv",
+   "hours_open": 1285.5,
+   "title": "DevOps Engineer  - Advisor I",
+   "uid": "workday:fiserv.wd5/ext:Software-Development-Engineering---Advisor-I_R-10382096"
+  },
+  {
+   "closed_at": 1798412097,
+   "company": "lighting",
+   "hours_open": 1310.9,
+   "title": "Development Engineer Mechanics Intern",
+   "uid": "workday:lighting.wd3/jobs-and-careers:Development-Engineer-Mechanics-Intern_365830"
+  },
+  {
+   "closed_at": 1798412097,
+   "company": "lighting",
+   "hours_open": 727.9,
+   "title": "Procurement engineer intern",
+   "uid": "workday:lighting.wd3/jobs-and-careers:Procurement-engineer-intern_366718-1"
+  },
+  {
+   "closed_at": 1798412097,
+   "company": "lifeworks",
+   "hours_open": 2641.4,
+   "title": "Cloud & Infrastructure Specialist",
+   "uid": "workday:lifeworks.wd3/External:Cloud---Infrastructure-Specialist_R-22446-1"
+  },
+  {
+   "closed_at": 1798412097,
+   "company": "mpc",
+   "hours_open": 1399.2,
+   "title": "Process Optimization Engineer I - Midstream Natural Gas & NGL Services (Intern to Full-Time Conversion)",
+   "uid": "workday:mpc.wd1/MPCCareers:Process-Optimization-Engineer-I---Midstream-Natural-Gas---NGL-Services--Intern-to-Full-Time-Conversion-_00024744"
+  },
+  {
+   "closed_at": 1798412097,
+   "company": "lplfinancial",
+   "hours_open": 2645.8,
+   "title": "Intern 2027 - Cybersecurity Analyst",
+   "uid": "workday:lplfinancial.wd1/university:Summer-Intern-2027--Cybersecurity_R-052919"
+  },
+  {
+   "closed_at": 1798412097,
+   "company": "lplfinancial",
+   "hours_open": 2769.3,
+   "title": "Intern 2027- Platform Engineer",
+   "uid": "workday:lplfinancial.wd1/university:Summer-Intern-2027--Platform-Engineer_R-052920-1"
+  },
+  {
+   "closed_at": 1798412097,
+   "company": "lplfinancial",
+   "hours_open": 2769.3,
+   "title": "Intern 2027- Software Engineer",
+   "uid": "workday:lplfinancial.wd1/university:Summer-Intern-2027--Software-Engineer_R-052921"
+  },
+  {
+   "closed_at": 1798412097,
+   "company": "lseg",
+   "hours_open": 876.0,
+   "title": "Graduate Associate (Software Engineer)",
+   "uid": "workday:lseg.wd3/Graduate_Careers:Graduate-Associate--Software-Engineer-_R0125223"
   }
  ],
- "count": 804,
- "updated_at": 1798402199
+ "count": 810,
+ "updated_at": 1798412097
 }
