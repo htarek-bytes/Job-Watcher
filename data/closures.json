@@ -1,132 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797723120,
-   "company": "salesforce",
-   "hours_open": 2279.2,
-   "title": "Business Development Associate, Early Career",
-   "uid": "workday:salesforce.wd12/External_Career_Site:Business-Development-Associate_JR347430-1"
-  },
-  {
-   "closed_at": 1797725215,
-   "company": "salesforce",
-   "hours_open": 2279.8,
-   "title": "Business Development Associate, Early Career",
-   "uid": "workday:salesforce.wd12/External_Career_Site:Business-Development-Associate_JR347430-1"
-  },
-  {
-   "closed_at": 1797725215,
-   "company": "trinzic",
-   "hours_open": 76.4,
-   "title": "Image Processing Software Engineer Intern",
-   "uid": "workday:trinzic.wd115/Trinzic_Careers:Image-Processing-Software-Engineer-Intern_R2130067"
-  },
-  {
-   "closed_at": 1797727703,
-   "company": "newsbreak",
-   "hours_open": 2594.8,
-   "title": "Applied AI Engineer, Advertising Agents (New Grad)",
-   "uid": "greenhouse:newsbreak:4700278006"
-  },
-  {
-   "closed_at": 1797727703,
-   "company": "newsbreak",
-   "hours_open": 2574.2,
-   "title": "Applied AI Engineer, Advertising Agents",
-   "uid": "greenhouse:newsbreak:4690262006"
-  },
-  {
-   "closed_at": 1797727703,
-   "company": "oligo",
-   "hours_open": 2572.8,
-   "title": "AI Space Systems Software Engineer",
-   "uid": "ashby:oligo:1eda6c7f-694c-497e-a648-f9f388130cbc"
-  },
-  {
-   "closed_at": 1797732955,
-   "company": "Match Point Solutions",
-   "hours_open": 237.5,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50892444"
-  },
-  {
-   "closed_at": 1797732955,
-   "company": "reddit",
-   "hours_open": 1538.5,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131932"
-  },
-  {
-   "closed_at": 1797732955,
-   "company": "Global Fleet Management Inc.",
-   "hours_open": 1504.5,
-   "title": "information systems analyst - computer systems",
-   "uid": "jobbank:information systems analyst:50302902"
-  },
-  {
-   "closed_at": 1797733074,
-   "company": "Global Fleet Management Inc.",
-   "hours_open": 2260.7,
-   "title": "information systems analyst - computer systems",
-   "uid": "jobbank:systems analyst:50302902"
-  },
-  {
-   "closed_at": 1797742155,
-   "company": "reddit",
-   "hours_open": 1569.9,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131934"
-  },
-  {
-   "closed_at": 1797745521,
-   "company": "Eau Claire Partners Inc.",
-   "hours_open": 33.6,
-   "title": "full stack developer",
-   "uid": "jobbank:developpeur junior:50958173"
-  },
-  {
-   "closed_at": 1797745521,
-   "company": "EMONSTER SOLUTIONS LTD.",
-   "hours_open": 95.5,
-   "title": "software developer",
-   "uid": "jobbank:developpeur junior:50934642"
-  },
-  {
-   "closed_at": 1797745521,
-   "company": "reddit",
-   "hours_open": 1542.0,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131932"
-  },
-  {
-   "closed_at": 1797745521,
-   "company": "Mosaic Smart Farm",
-   "hours_open": 178.8,
-   "title": "software developer",
-   "uid": "jobbank:junior programmer:50847927"
-  },
-  {
-   "closed_at": 1797755086,
-   "company": "INFOYA",
-   "hours_open": 77.5,
-   "title": "software developer",
-   "uid": "jobbank:entry level software developer:50935564"
-  },
-  {
-   "closed_at": 1797755086,
-   "company": "Astra North Infoteck Inc.",
-   "hours_open": 119.8,
-   "title": "software developer",
-   "uid": "jobbank:entry level software developer:50928727"
-  },
-  {
-   "closed_at": 1797755086,
-   "company": "NewsBreak",
-   "hours_open": 2620.1,
-   "title": "Applied AI Engineer New Grad - Advertising Agents",
-   "uid": "simplify:listings:e3baf487-91f1-4382-825c-a0b8cbdd9ea8"
-  },
-  {
    "closed_at": 1797755309,
    "company": "Eau Claire Partners Inc.",
    "hours_open": 36.3,
@@ -5599,8 +5473,134 @@
    "hours_open": 122.6,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50973583"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "ferrovial",
+   "hours_open": 25.2,
+   "title": "Engineering Services | Junior Tunnel Design Engineer",
+   "uid": "workday:ferrovial.wd3/ferrovial_career_site:Engineering-Services---Junior-Tunnel-Design-Engineer_JR20933"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "ferrovial",
+   "hours_open": 25.2,
+   "title": "Engineering Services | Junior Numerical Modelling Engineer",
+   "uid": "workday:ferrovial.wd3/ferrovial_career_site:Engineering-Services---Junior-Numerical-Modelling-Engineer_JR20932"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "ferrovial",
+   "hours_open": 25.2,
+   "title": "Engineering Services | Junior Geotechnical Engineer",
+   "uid": "workday:ferrovial.wd3/ferrovial_career_site:Engineering-Services---Junior-Geotechnical-Engineer_JR20929-1"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "ferrovial",
+   "hours_open": 25.2,
+   "title": "Engineering Services | Junior Civil Structures Engineer",
+   "uid": "workday:ferrovial.wd3/ferrovial_career_site:Engineering-Services---Junior-Civil-Structures-Engineer_JR20924"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "globalfoundries",
+   "hours_open": 25.2,
+   "title": "Manufacturing Ramp Engineer (New College Graduate)",
+   "uid": "workday:globalfoundries.wd1/External:Manufacturing-Ramp-Engineer--New-College-Graduate-_JR-2607086"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "globalfoundries",
+   "hours_open": 2209.1,
+   "title": "Design Application Engineer (2027 New College Grad)",
+   "uid": "workday:globalfoundries.wd1/External:Design-Application-Engineer--2027-New-College-Grad-_JR-2604190"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "globalfoundries",
+   "hours_open": 222.8,
+   "title": "Systems Engineer (2027 New College Graduate)",
+   "uid": "workday:globalfoundries.wd1/External:Systems-Engineer--2027-New-College-Graduate-_JR-2604084"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "globalfoundries",
+   "hours_open": 2766.5,
+   "title": "Yield and Characterization Engineer (2027 New College Graduate)",
+   "uid": "workday:globalfoundries.wd1/External:Electrical-Test-Engineer--Wafer-Test--2027-New-College-Graduate-_JR-2604747"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "neurohire.ai",
+   "hours_open": 42.0,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50970309"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "globalfoundries",
+   "hours_open": 25.2,
+   "title": "New Product Development Test Engineer (2027 New College Graduate)",
+   "uid": "workday:globalfoundries.wd1/External:New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604140"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "globalfoundries",
+   "hours_open": 2766.5,
+   "title": "Associate Engineer (AE) Process Engineering  – New College Graduate (Diploma Graduate)",
+   "uid": "workday:globalfoundries.wd1/External:Associate-Engineer---Engineer---Penang_JR-2501592"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "globalfoundries",
+   "hours_open": 2405.6,
+   "title": "Quantum 3DHI Engineer (2027 New College Graduate)",
+   "uid": "workday:globalfoundries.wd1/External:Quantum-NCG-3DHI-Engineer_JR-2605426"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "globalfoundries",
+   "hours_open": 1586.4,
+   "title": "Manufacturing Quality Engineer (2027 New College Graduate)",
+   "uid": "workday:globalfoundries.wd1/External:Manufacturing-Quality-Engineer--2027-New-College-Graduate-_JR-2604794"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "globalfoundries",
+   "hours_open": 1291.5,
+   "title": "Building System Engineer (2027 New College Graduate)",
+   "uid": "workday:globalfoundries.wd1/External:Building-System-Engineer--2027-New-College-Graduate-_JR-2604713-1"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "globalfoundries",
+   "hours_open": 1264.5,
+   "title": "Design Verification Engineer (2027 New College Graduate)",
+   "uid": "workday:globalfoundries.wd1/External:Design-Verification-Engineer--2027-New-College-Graduate-_JR-2604120"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "globalfoundries",
+   "hours_open": 824.6,
+   "title": "Tapeout Operations Engineer (2027 New College Graduate)",
+   "uid": "workday:globalfoundries.wd1/External:Tapeout-Operations-Engineer--2027-New-College-Graduate-_JR-2604930"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "globalfoundries",
+   "hours_open": 2766.5,
+   "title": "3D Heterogeneous Integration Engineer (2026 New College Graduate)",
+   "uid": "workday:globalfoundries.wd1/External:XMLNAME-3D-Heterogeneous-Integration-Design-Enablement-Engineer--2025-New-College-Graduate-_JR-2501678"
+  },
+  {
+   "closed_at": 1798336860,
+   "company": "globalfoundries",
+   "hours_open": 2766.5,
+   "title": "SoC Design Verification Engineer (2026 New College Graduate)",
+   "uid": "workday:globalfoundries.wd1/External:SoC-Design-Verification-Engineer--2026-New-College-Graduate-_JR-2601515"
   }
  ],
- "count": 802,
- "updated_at": 1798336618
+ "count": 818,
+ "updated_at": 1798336860
 }
