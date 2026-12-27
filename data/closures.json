@@ -2,34 +2,6 @@
  "closed": [
   {
    "closed_at": 1797803830,
-   "company": "mmc",
-   "hours_open": 73.2,
-   "title": "Junior Full-Stack Engineer, Gen AI @MarshTech",
-   "uid": "workday:mmc.wd1/MMC:Full-Stack-Engineer--MarshTech_R_354629"
-  },
-  {
-   "closed_at": 1797803830,
-   "company": "itw",
-   "hours_open": 639.4,
-   "title": "Software or Computer Engineer Intern - Summer 2027",
-   "uid": "workday:itw.wd5/external:Software-or-Computer-Engineer-Intern---Summer-2027_JR11356"
-  },
-  {
-   "closed_at": 1797803830,
-   "company": "micron",
-   "hours_open": 73.2,
-   "title": "New College Grad - Supply Chain Engineer",
-   "uid": "workday:micron.wd1/External:New-College-Grad---Supply-Chain-Engineer_JR119442"
-  },
-  {
-   "closed_at": 1797803830,
-   "company": "micron",
-   "hours_open": 73.2,
-   "title": "Intern - TSE KEG Engineer",
-   "uid": "workday:micron.wd1/External:Intern-TSE-KEG-Engineer_JR119358"
-  },
-  {
-   "closed_at": 1797803830,
    "company": "reddit",
    "hours_open": 1558.2,
    "title": "Machine Learning Engineer",
@@ -5599,8 +5571,36 @@
    "hours_open": 140.7,
    "title": "network infrastructure engineer",
    "uid": "jobbank:specialiste infrastructure:50973117"
+  },
+  {
+   "closed_at": 1798402199,
+   "company": "neurohire.ai",
+   "hours_open": 60.2,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50970309"
+  },
+  {
+   "closed_at": 1798402199,
+   "company": "spacex",
+   "hours_open": 2763.2,
+   "title": "Fluid Systems Engineer, Solar Cell Factory (Starlink)",
+   "uid": "greenhouse:spacex:8672670002"
+  },
+  {
+   "closed_at": 1798402199,
+   "company": "spacex",
+   "hours_open": 2763.2,
+   "title": "Security Engineer (Blue Team)",
+   "uid": "greenhouse:spacex:8611223002"
+  },
+  {
+   "closed_at": 1798402199,
+   "company": "spacex",
+   "hours_open": 1743.4,
+   "title": "Security Engineer",
+   "uid": "greenhouse:spacex:8893742002"
   }
  ],
- "count": 801,
- "updated_at": 1798401629
+ "count": 804,
+ "updated_at": 1798402199
 }
