@@ -1,20 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797371815,
-   "company": "Saalex",
-   "hours_open": 2175.6,
-   "title": "Journeyman Network and Computer Systems Administrator",
-   "uid": "workable:saalex:72CAD05F12"
-  },
-  {
-   "closed_at": 1797716758,
-   "company": "hntb",
-   "hours_open": 1.2,
-   "title": "New Grad Engineer I - Winter/Summer 2027",
-   "uid": "workday:hntb.wd5/hntb_university_careers:New-Grad-Engineer-I---Winter-Summer-2027_R-31510"
-  },
-  {
    "closed_at": 1797716758,
    "company": "hntb",
    "hours_open": 157.8,
@@ -5599,8 +5585,22 @@
    "hours_open": 232.5,
    "title": "software developer",
    "uid": "jobbank:junior software developer:50940838"
+  },
+  {
+   "closed_at": 1798335735,
+   "company": "PCL Construction",
+   "hours_open": 235.4,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50940838"
+  },
+  {
+   "closed_at": 1798335735,
+   "company": "ameren",
+   "hours_open": 1586.9,
+   "title": "Grid Solutions Engineer",
+   "uid": "workday:ameren.wd1/External:Grid-Solutions-Engineer_034410"
   }
  ],
- "count": 800,
- "updated_at": 1798335165
+ "count": 802,
+ "updated_at": 1798335735
 }
