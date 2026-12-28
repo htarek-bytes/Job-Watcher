@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1797821034,
-   "company": "Groupe DCM",
-   "hours_open": 2253.8,
-   "title": "Programmeur CNC / CNC Programmer",
-   "uid": "jobillico:programmeur junior:17534679"
-  },
-  {
-   "closed_at": 1797821034,
-   "company": "EXFO inc",
-   "hours_open": 95.8,
-   "title": "Business Systems Analyst / Analyste des systèmes d'affaires",
-   "uid": "jobillico:analyste de systemes:17772918"
-  },
-  {
-   "closed_at": 1797821034,
    "company": "Cooptel",
    "hours_open": 2481.6,
    "title": "Administrateur réseau (réseau interne)",
@@ -5599,8 +5585,22 @@
    "hours_open": 227.2,
    "title": "Data Engineer, DA&AI Co-Op",
    "uid": "workday:campbellsoup.wd5/externalcareers_globalsite:Data-Engineer--DA-AI-Co-Op_Req-65837"
+  },
+  {
+   "closed_at": 1798452685,
+   "company": "Borrowell",
+   "hours_open": 152.3,
+   "title": "server administrator",
+   "uid": "jobbank:linux administrator:50974021"
+  },
+  {
+   "closed_at": 1798452685,
+   "company": "Amazon",
+   "hours_open": 138.1,
+   "title": "Software Dev Engineer, Key Management Service",
+   "uid": "amazon:amazon:10635341"
   }
  ],
- "count": 808,
- "updated_at": 1798437412
+ "count": 802,
+ "updated_at": 1798452685
 }
