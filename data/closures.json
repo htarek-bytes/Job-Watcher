@@ -1,20 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797810039,
-   "company": "Hansen Industries Ltd.",
-   "hours_open": 724.9,
-   "title": "cloud administrator",
-   "uid": "jobbank:cloud administrator:50770535"
-  },
-  {
-   "closed_at": 1797810039,
-   "company": "unitytech",
-   "hours_open": 733.2,
-   "title": "Junior Software Engineer, Platform Support",
-   "uid": "workday:unitytech.wd1/Unity:Junior-Software-Engineer_JOBREQ-2616690-1"
-  },
-  {
    "closed_at": 1797814741,
    "company": "vanguard",
    "hours_open": 2612.4,
@@ -5599,8 +5585,22 @@
    "hours_open": 222.0,
    "title": "Industrial Placement Software Engineer",
    "uid": "workday:leonardocompany.wd3/LeonardoCareerSite:Industrial-Placement-Software-Engineer_R0034283"
+  },
+  {
+   "closed_at": 1798426103,
+   "company": "Fuku",
+   "hours_open": 1413.1,
+   "title": "M&E Engineer",
+   "uid": "workable:fuku:27C810CBCD"
+  },
+  {
+   "closed_at": 1798426103,
+   "company": "Fuku",
+   "hours_open": 1413.1,
+   "title": "Cloud Infrastructure Engineer",
+   "uid": "workable:fuku:D5FFF20669"
   }
  ],
- "count": 806,
- "updated_at": 1798424968
+ "count": 802,
+ "updated_at": 1798426104
 }
