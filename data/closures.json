@@ -1,27 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797821034,
-   "company": "reddit",
-   "hours_open": 1591.8,
-   "title": "Machine Learning Engineer",
-   "uid": "greenhouse:reddit:7131934"
-  },
-  {
-   "closed_at": 1797821034,
-   "company": "Filgo",
-   "hours_open": 95.8,
-   "title": "Technicien informatique",
-   "uid": "jobillico:technicien informatique:17716749"
-  },
-  {
-   "closed_at": 1797836787,
-   "company": "robinhood",
-   "hours_open": 2345.2,
-   "title": "Software Engineering Intern, Android (Summer 2027)",
-   "uid": "greenhouse:robinhood:8142961"
-  },
-  {
    "closed_at": 1797837793,
    "company": "PolicyAdvisor Brokerage Inc.",
    "hours_open": 59.2,
@@ -5599,8 +5578,29 @@
    "hours_open": 1547.2,
    "title": "New Grad Engineer I - Winter/Summer 2027",
    "uid": "workday:hntb.wd5/hntb_university_careers:New-Grad-Engineer-I---Winter-Summer-2027_R-31349"
+  },
+  {
+   "closed_at": 1798459564,
+   "company": "PCL Construction",
+   "hours_open": 269.8,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50940838"
+  },
+  {
+   "closed_at": 1798459564,
+   "company": "Chief Isaac Inc",
+   "hours_open": 829.4,
+   "title": "network system administrator",
+   "uid": "jobbank:systems administrator:50787745"
+  },
+  {
+   "closed_at": 1798459564,
+   "company": "kbr",
+   "hours_open": 2782.5,
+   "title": "Project Engineer I",
+   "uid": "workday:kbr.wd5/KBR_Careers:Project-Engineer-I_R2129322"
   }
  ],
- "count": 808,
- "updated_at": 1798456318
+ "count": 803,
+ "updated_at": 1798459564
 }
