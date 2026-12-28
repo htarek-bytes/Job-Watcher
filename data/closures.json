@@ -1,13 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797873140,
-   "company": "appian",
-   "hours_open": 1940.1,
-   "title": "Solution Engineer (Third Shift)",
-   "uid": "greenhouse:appian:8108575"
-  },
-  {
    "closed_at": 1797873520,
    "company": "Northwestern Memorial Healthcare",
    "hours_open": 75.1,
@@ -5599,8 +5592,15 @@
    "hours_open": 285.2,
    "title": "Junior Cloud Infrastructure Engineer",
    "uid": "greenhouse:accenturefederalservices:4736930006"
+  },
+  {
+   "closed_at": 1798496517,
+   "company": "openeye",
+   "hours_open": 402.7,
+   "title": "Sales Engineer",
+   "uid": "greenhouse:openeye:8602825002"
   }
  ],
- "count": 805,
- "updated_at": 1798493657
+ "count": 801,
+ "updated_at": 1798496517
 }
