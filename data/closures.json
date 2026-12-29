@@ -1,41 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797939448,
-   "company": "fab2",
-   "hours_open": 1308.8,
-   "title": "Fab Software Engineering Intern - Winter",
-   "uid": "ashby:fab2:0c4dc4f4-01c9-4138-a666-e7234cda7e95"
-  },
-  {
-   "closed_at": 1797939448,
-   "company": "fab2",
-   "hours_open": 1308.8,
-   "title": "Rust Software Engineering Intern, Chip Design Tools - Winter",
-   "uid": "ashby:fab2:4e3958f5-4e0d-4acc-9072-e40822ddf904"
-  },
-  {
-   "closed_at": 1797939448,
-   "company": "fab2",
-   "hours_open": 1308.8,
-   "title": "Automation Software Engineering Intern - Winter",
-   "uid": "ashby:fab2:f38b33e7-149e-45b2-b03f-fb8c1b437765"
-  },
-  {
-   "closed_at": 1797939448,
-   "company": "ellipsislabs",
-   "hours_open": 2647.2,
-   "title": "Software Engineer - 2027 New Grads",
-   "uid": "ashby:ellipsislabs:256c2ec2-01c8-4ff6-9ad0-b926fe40472d"
-  },
-  {
-   "closed_at": 1797940220,
-   "company": "january",
-   "hours_open": 131.5,
-   "title": "Software Engineer",
-   "uid": "ashby:january:b59cf668-da08-40ae-818c-99cbc810d13f"
-  },
-  {
    "closed_at": 1797940220,
    "company": "maxinsights",
    "hours_open": 57.6,
@@ -5599,8 +5564,43 @@
    "hours_open": 933.8,
    "title": "telecommunications service tester",
    "uid": "jobbank:telecommunications analyst:50771485"
+  },
+  {
+   "closed_at": 1798575407,
+   "company": "AlphaX",
+   "hours_open": 161.1,
+   "title": "Electrical Project Engineer",
+   "uid": "workable:alphax:E43C78D4D5"
+  },
+  {
+   "closed_at": 1798575407,
+   "company": "AlphaX",
+   "hours_open": 161.1,
+   "title": "Project Engineer",
+   "uid": "workable:alphax:34862148C3"
+  },
+  {
+   "closed_at": 1798575407,
+   "company": "AlphaX",
+   "hours_open": 161.1,
+   "title": "Project Engineer - Electrical",
+   "uid": "workable:alphax:7FA665AF80"
+  },
+  {
+   "closed_at": 1798575407,
+   "company": "Arya Health",
+   "hours_open": 1.1,
+   "title": "software development programmer",
+   "uid": "jobbank:developpeur junior:50978080"
+  },
+  {
+   "closed_at": 1798575407,
+   "company": "Saalex",
+   "hours_open": 1690.0,
+   "title": "Junior Data Integrity Engineer - Avionics Software & Data Analysis",
+   "uid": "simplify:listings:fa86f83b-d953-4b1c-96dd-dfd4c96de55b"
   }
  ],
- "count": 808,
- "updated_at": 1798571427
+ "count": 805,
+ "updated_at": 1798575409
 }
