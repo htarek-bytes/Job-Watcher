@@ -3,27 +3,6 @@
   {
    "closed_at": 1797895112,
    "company": "nvidia",
-   "hours_open": 2643.7,
-   "title": "ASIC Design Engineer - New College Grad 2026",
-   "uid": "workday:nvidia.wd5/NVIDIAExternalCareerSite:ASIC-Design-Engineer---New-College-Grad-2026_JR2020309"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "nvidia",
-   "hours_open": 2432.2,
-   "title": "GPU Verification Engineer - New College Grad 2026",
-   "uid": "workday:nvidia.wd5/NVIDIAExternalCareerSite:GPU-Verification-Engineer---New-College-Grad-2026_JR2022102"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "nvidia",
-   "hours_open": 1322.7,
-   "title": "Formal Verification Engineer - New College Grad 2027",
-   "uid": "workday:nvidia.wd5/NVIDIAExternalCareerSite:Formal-Verification-Engineer---New-College-Grad-2027_JR2028554"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "nvidia",
    "hours_open": 2495.6,
    "title": "Architecture Energy Modeling Engineer - New College Grad 2026",
    "uid": "workday:nvidia.wd5/NVIDIAExternalCareerSite:Architecture-Energy-Modeling-Engineer---New-College-Grad-2026_JR2023398"
@@ -5599,8 +5578,29 @@
    "hours_open": 507.8,
    "title": "Design Engineer I - Reno, NV (New Grads Welcome!)",
    "uid": "workday:leidos.wd5/external:Design-Engineer-I---Reno--NV--New-Grads-Welcome--_R-00198453"
+  },
+  {
+   "closed_at": 1798515522,
+   "company": "openloophealth",
+   "hours_open": 1302.2,
+   "title": "Observability Engineer",
+   "uid": "ashby:openloophealth:d1e8a8c6-8205-4057-8e5d-597c9df3f724"
+  },
+  {
+   "closed_at": 1798515522,
+   "company": "reddit",
+   "hours_open": 1784.7,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
+  },
+  {
+   "closed_at": 1798515522,
+   "company": "meow",
+   "hours_open": 159.8,
+   "title": "Software Engineer ",
+   "uid": "ashby:meow:4f310bc4-fc16-4c3c-9c80-1225a0a1dc6c"
   }
  ],
- "count": 827,
- "updated_at": 1798514262
+ "count": 803,
+ "updated_at": 1798515522
 }
