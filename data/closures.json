@@ -1,195 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797881644,
-   "company": "badgermeter",
-   "hours_open": 1772.8,
-   "title": "Software Engineering Intern",
-   "uid": "workday:badgermeter.wd5/US_CareerSite:Software-Engineering-Intern_4645"
-  },
-  {
-   "closed_at": 1797881644,
-   "company": "badgermeter",
-   "hours_open": 1114.9,
-   "title": "Firmware Test Engineer Intern",
-   "uid": "workday:badgermeter.wd5/US_CareerSite:Firmware-Test-Engineer-Intern_4675"
-  },
-  {
-   "closed_at": 1797881644,
-   "company": "accenturefederalservices",
-   "hours_open": 753.1,
-   "title": "Quality Assurance / Test Automation Engineer ",
-   "uid": "greenhouse:accenturefederalservices:4730734006"
-  },
-  {
-   "closed_at": 1797881644,
-   "company": "astranis",
-   "hours_open": 2157.2,
-   "title": "Software Engineer - Enterprise Systems Intern (Summer 2027)",
-   "uid": "greenhouse:astranis:4705610006"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "sunlife",
-   "hours_open": 2606.2,
-   "title": "Student, Associate Software Engineer (Mainframe) (Winter 2027)",
-   "uid": "workday:sunlife.wd3/Campus:Student--Associate-Software-Engineer--Winter-2027-_JR00127614"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "newsbreak",
-   "hours_open": 53.8,
-   "title": "Data Infra Engineer, New Grad",
-   "uid": "greenhouse:newsbreak:4735078006"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "mastercard",
-   "hours_open": 74.8,
-   "title": "Software Engineer I",
-   "uid": "workday:mastercard.wd1/CorporateCareers:Software-Engineer-I_R-296725"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "myview",
-   "hours_open": 126.1,
-   "title": "Solution Engineer, Digital Procurement & Finance Transformation",
-   "uid": "workday:myview.wd3/paradox_careers:Solution-Engineer--Digital-Procurement---Finance-Transformation_R2000737077"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "Calgary Winter Club",
-   "hours_open": 169.6,
-   "title": "communications specialist",
-   "uid": "jobbank:specialiste infrastructure:50923841"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "Analyst Technical Solutions",
-   "hours_open": 88.0,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50918102"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "neurohire.ai",
-   "hours_open": 88.0,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50914957"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "BetterPro",
-   "hours_open": 471.3,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50847642"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "BOS Innovations",
-   "hours_open": 220.3,
-   "title": "systems programmer",
-   "uid": "jobbank:junior programmer:50915156"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "Astra North Infoteck Inc.",
-   "hours_open": 220.3,
-   "title": "cloud infrastructure engineer",
-   "uid": "jobbank:infrastructure analyst:50915164"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "myview",
-   "hours_open": 549.5,
-   "title": "Site Reliability Engineering I",
-   "uid": "workday:myview.wd3/paradox_careers:Site-Reliability-Engineering-I_R2000737324"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "procurify",
-   "hours_open": 1951.0,
-   "title": "Solutions Consultant",
-   "uid": "ashby:procurify:e6871697-5416-40dd-94ef-9bcb7957e484"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "statestreet",
-   "hours_open": 1298.8,
-   "title": "Junior Software Engineer - SA",
-   "uid": "workday:statestreet.wd1/Global:Junior-Software-Engineer---SA_R-799312-1"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "mars",
-   "hours_open": 74.8,
-   "title": "Junior EHS Engineer",
-   "uid": "workday:mars.wd3/external:Junior-HSE-Engineer_R174349-1"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "nvidia",
-   "hours_open": 1947.4,
-   "title": "Systems Software Engineer - New College Grad 2026",
-   "uid": "workday:nvidia.wd5/NVIDIAExternalCareerSite:Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "trimedx",
-   "hours_open": 72.4,
-   "title": "Imaging Engineer I",
-   "uid": "workday:trimedx.wd1/TMX:Imaging-Engineer-I_R15528"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "nvidia",
-   "hours_open": 2643.7,
-   "title": "RTL Power Optimization Engineer – New College Grad 2026",
-   "uid": "workday:nvidia.wd5/NVIDIAExternalCareerSite:RTL-Power-Optimization-Engineer---New-College-Grad-2026_JR2021841"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "nvidia",
-   "hours_open": 2014.3,
-   "title": "ASIC Verification Engineer - New College Grad 2027",
-   "uid": "workday:nvidia.wd5/NVIDIAExternalCareerSite:ASIC-Verification-Engineer---New-College-Grad-2027_JR2026343"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "NewsBreak",
-   "hours_open": 306.9,
-   "title": "Data Infrastructure Engineer New Grad",
-   "uid": "simplify:listings:5b3eafec-a328-4448-a9bc-570c116fd430"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "RAVE Aerospace LLC",
-   "hours_open": 293.2,
-   "title": "Intern - Software Engineering",
-   "uid": "workable:raveaerospace:0BCE5B00A6"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "nvidia",
-   "hours_open": 2643.7,
-   "title": "Backend Compiler Engineer - New College Grad 2026",
-   "uid": "workday:nvidia.wd5/NVIDIAExternalCareerSite:Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "kiongroup",
-   "hours_open": 2340.9,
-   "title": "Controls Engineer (New Graduate / Early Career)",
-   "uid": "workday:kiongroup.wd3/KION_SCS:Controls-Engineer--Early---Mid-Career-_JR-0093840"
-  },
-  {
-   "closed_at": 1797895112,
-   "company": "Micron Technology",
-   "hours_open": 524.7,
-   "title": "Product Applications Engineer New Grad",
-   "uid": "simplify:listings:0b3c7e5c-00d8-4c0c-97f8-20e5c46b19a7"
-  },
-  {
    "closed_at": 1797895112,
    "company": "nvidia",
    "hours_open": 2643.7,
@@ -5599,8 +5410,197 @@
    "hours_open": 314.7,
    "title": "Junior Cloud Administrator",
    "uid": "greenhouse:accenturefederalservices:4735726006"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "lambda",
+   "hours_open": 125.3,
+   "title": "Software Development Engineer",
+   "uid": "ashby:lambda:0233ed0a-7fcb-4bf9-bbac-2b253395b681"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "micron",
+   "hours_open": 101.6,
+   "title": "New College Grad - Engineer, Advanced Packaging Development - Design Enablement & Layout",
+   "uid": "workday:micron.wd1/External:Engineer--Advanced-Packaging-Development---Design-Enablement---Layout_JR119541-1"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "micron",
+   "hours_open": 101.6,
+   "title": "Intern - DRAM and Emerging Memory Test Development Engineer",
+   "uid": "workday:micron.wd1/External:Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "micron",
+   "hours_open": 101.6,
+   "title": "New College Grad - Thin Films Fab Equipment Engineer",
+   "uid": "workday:micron.wd1/External:New-College-Grad---Thin-Films-Fab-Equipment-Engineer_JR121629"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "lumentum",
+   "hours_open": 904.4,
+   "title": "Internship - SW Developer Support - Program Management Office",
+   "uid": "workday:lumentum.wd5/LITE:Internship---SW-Developer-Support---Program-Management-Office_20261729"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "micron",
+   "hours_open": 73.8,
+   "title": "Intern - System Engineer, HBM",
+   "uid": "workday:micron.wd1/External:Intern---System-Engineer--HBM_JR120704"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "micron",
+   "hours_open": 1338.6,
+   "title": "New College Grad- Dry Etch Equipment Engineer",
+   "uid": "workday:micron.wd1/External:New-College-Grad--Dry-Etch-Equipment-Engineer_JR116865"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "lthc",
+   "hours_open": 136.3,
+   "title": "College Intern - Spring 2027 - Telecommunications Team",
+   "uid": "workday:lthc.wd1/ExcellusBCBSCareers:College-Intern---Spring-2027---Telecommunications-Team_JR104522-2"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "marvell",
+   "hours_open": 73.8,
+   "title": "Product Quality Engineer Intern",
+   "uid": "workday:marvell.wd1/MarvellCareers:Product-Quality-Engineer-Intern_2604438"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "marvell",
+   "hours_open": 507.8,
+   "title": "Product Engineer Intern (SiPho and Optical Module)",
+   "uid": "workday:marvell.wd1/MarvellCareers:Intern--Product-and-Testing-Engineering--SiPho-and-Optical-Module-_2604619"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "marvell",
+   "hours_open": 507.8,
+   "title": "Test Engineer Intern",
+   "uid": "workday:marvell.wd1/MarvellCareers:Intern--Test-Engineering_2603828"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "NVIDIA",
+   "hours_open": 155.2,
+   "title": "System Software Engineer New Grad",
+   "uid": "simplify:listings:e35d18ac-e509-451b-a45c-0f855f65e5ba"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "micron",
+   "hours_open": 101.6,
+   "title": "New College Grad - Equipment Engineer",
+   "uid": "workday:micron.wd1/External:Equipment-Engineer_JR119830"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "micron",
+   "hours_open": 101.6,
+   "title": "New College Grad - NAND Custom Test Circuit Design Engineer",
+   "uid": "workday:micron.wd1/External:NAND-Custom-Test-Circuit-Design-Engineer_JR117243"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "micron",
+   "hours_open": 270.5,
+   "title": "New College Grad - Thermals IC Packaging Engineer",
+   "uid": "workday:micron.wd1/External:New-College-Grad---Thermals-IC-Packaging-Engineer_JR120088"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "micron",
+   "hours_open": 270.5,
+   "title": "New College Grad - AI Engineer",
+   "uid": "workday:micron.wd1/External:AI-Engineer_JR108949"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "guidehouse",
+   "hours_open": 1313.8,
+   "title": "Junior Service Desk Engineer",
+   "uid": "workday:guidehouse.wd1/external:Junior-Service-Desk-Engineer_45709"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "marvell",
+   "hours_open": 246.8,
+   "title": "Technical Sales Intern - Account Management",
+   "uid": "workday:marvell.wd1/MarvellCareers:Technical-Sales-Intern---Account-Management_2604615"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "marvell",
+   "hours_open": 1635.0,
+   "title": "Intern, Application Engineer",
+   "uid": "workday:marvell.wd1/MarvellCareers:Intern--Application-Engineer_2604625"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "lifetime",
+   "hours_open": 73.8,
+   "title": "AI Software Engineer - Internship",
+   "uid": "workday:lifetime.wd1/lifetime:AI-Software-Engineer---Internship_R-178181"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "reddit",
+   "hours_open": 1755.5,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "hastingsdirect",
+   "hours_open": 1856.3,
+   "title": "Junior Test Automation Engineer",
+   "uid": "workday:hastingsdirect.wd3/external_careers:Junior-Test-Automation-Engineer_60012310-1"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "gaig",
+   "hours_open": 1288.6,
+   "title": "Extreme Programming Engineer Intern - Summer 2027",
+   "uid": "workday:gaig.wd1/GAIG_External:Extreme-Programming-Engineer-Intern---Summer-2027_R9821"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "gaig",
+   "hours_open": 873.9,
+   "title": "Data Engineer Developer Intern – Summer 2027",
+   "uid": "workday:gaig.wd1/GAIG_External:Data-Engineer-Developer-Intern---Summer-2027_R9919"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "gaig",
+   "hours_open": 1288.6,
+   "title": "Data Application Development Intern - Summer 2027",
+   "uid": "workday:gaig.wd1/GAIG_External:Data-Application-Development-Intern---Summer-2027_R9796"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "leidos",
+   "hours_open": 136.3,
+   "title": "Design Engineer I - Traffic Control/Permitting (New Grads Welcome!)",
+   "uid": "workday:leidos.wd5/external:Design-Engineer-I---Traffic-Control-Permitting--New-Grads-Welcome--_R-00199514"
+  },
+  {
+   "closed_at": 1798514262,
+   "company": "leidos",
+   "hours_open": 507.8,
+   "title": "Design Engineer I - Reno, NV (New Grads Welcome!)",
+   "uid": "workday:leidos.wd5/external:Design-Engineer-I---Reno--NV--New-Grads-Welcome--_R-00198453"
   }
  ],
- "count": 809,
- "updated_at": 1798504719
+ "count": 827,
+ "updated_at": 1798514262
 }
