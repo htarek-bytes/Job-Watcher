@@ -1,69 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797963349,
-   "company": "New Brunswick Medical Society",
-   "hours_open": 620.3,
-   "title": "systems specialist - computer systems",
-   "uid": "jobbank:analyste de systemes:50807707"
-  },
-  {
-   "closed_at": 1797963349,
-   "company": "mercury",
-   "hours_open": 1427.7,
-   "title": "Software Engineer - AI Experiences",
-   "uid": "greenhouse:mercury:6233238004"
-  },
-  {
-   "closed_at": 1797963349,
-   "company": "minutebox",
-   "hours_open": 711.1,
-   "title": "Solutions Consultant",
-   "uid": "bamboohr:minutebox:41"
-  },
-  {
-   "closed_at": 1797964315,
-   "company": "New Brunswick Medical Society",
-   "hours_open": 620.5,
-   "title": "systems specialist - computer systems",
-   "uid": "jobbank:analyste de systemes:50807707"
-  },
-  {
-   "closed_at": 1797964315,
-   "company": "neurohire.ai",
-   "hours_open": 19.2,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50973583"
-  },
-  {
-   "closed_at": 1797974833,
-   "company": "Royal Bank of Canada",
-   "hours_open": 22.1,
-   "title": "Data Engineer New Grad",
-   "uid": "simplify:listings:7104859a-80dc-4601-8224-e62bd8616757"
-  },
-  {
-   "closed_at": 1797974833,
-   "company": "relativity",
-   "hours_open": 135.2,
-   "title": "Manufacturing Test Engineer I, Vehicle Integration",
-   "uid": "greenhouse:relativity:8987558002"
-  },
-  {
-   "closed_at": 1797974833,
-   "company": "schonfeld",
-   "hours_open": 424.1,
-   "title": "Software Engineer",
-   "uid": "greenhouse:schonfeld:8430252"
-  },
-  {
-   "closed_at": 1797974833,
-   "company": "simplisafe",
-   "hours_open": 665.9,
-   "title": "IS&T Engineer I",
-   "uid": "greenhouse:simplisafe:8411385"
-  },
-  {
    "closed_at": 1797974833,
    "company": "State of Georgia",
    "hours_open": 28.6,
@@ -5599,8 +5536,71 @@
    "hours_open": 2815.1,
    "title": "Detection Engineer",
    "uid": "greenhouse:accenturefederalservices:4651344006"
+  },
+  {
+   "closed_at": 1798591104,
+   "company": "andurilindustries",
+   "hours_open": 617.6,
+   "title": "Product Sourcing Engineer",
+   "uid": "greenhouse:andurilindustries:5236061007"
+  },
+  {
+   "closed_at": 1798591104,
+   "company": "Corinex",
+   "hours_open": 950.2,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50678526"
+  },
+  {
+   "closed_at": 1798591104,
+   "company": "copart",
+   "hours_open": 193.0,
+   "title": "Software Engineering Intern",
+   "uid": "workday:copart.wd12/copart:Software-Engineering-Intern_JR113335"
+  },
+  {
+   "closed_at": 1798591104,
+   "company": "andurilindustries",
+   "hours_open": 950.2,
+   "title": "Electrical Sustainment Engineer",
+   "uid": "greenhouse:andurilindustries:5206535007"
+  },
+  {
+   "closed_at": 1798591104,
+   "company": "andurilindustries",
+   "hours_open": 950.2,
+   "title": "FPGA Engineer",
+   "uid": "greenhouse:andurilindustries:5281150007"
+  },
+  {
+   "closed_at": 1798591104,
+   "company": "andurilindustries",
+   "hours_open": 2110.3,
+   "title": "Software Quality Engineer, Radar",
+   "uid": "greenhouse:andurilindustries:5256304007"
+  },
+  {
+   "closed_at": 1798591104,
+   "company": "andurilindustries",
+   "hours_open": 2110.3,
+   "title": "Platform Engineer, Radar",
+   "uid": "greenhouse:andurilindustries:5256305007"
+  },
+  {
+   "closed_at": 1798591104,
+   "company": "andurilindustries",
+   "hours_open": 2110.3,
+   "title": "DevOps Engineer, Radar",
+   "uid": "greenhouse:andurilindustries:5256306007"
+  },
+  {
+   "closed_at": 1798591104,
+   "company": "andurilindustries",
+   "hours_open": 2110.3,
+   "title": "DevOps Engineer",
+   "uid": "greenhouse:andurilindustries:5030386007"
   }
  ],
- "count": 806,
- "updated_at": 1798588866
+ "count": 809,
+ "updated_at": 1798591104
 }
