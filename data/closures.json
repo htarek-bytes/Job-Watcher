@@ -1,41 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797997054,
-   "company": "adobe",
-   "hours_open": 2650.7,
-   "title": "2027 Intern - Software Engineer",
-   "uid": "workday:adobe.wd5/external_experienced:XMLNAME-2027-Intern---Software-Engineer_R171666"
-  },
-  {
-   "closed_at": 1798012481,
-   "company": "Texas A&M University System",
-   "hours_open": 39.1,
-   "title": "Software Applications Developer 1",
-   "uid": "simplify:listings:80442171-1715-4bbd-bacd-1a4a0d6ccb04"
-  },
-  {
-   "closed_at": 1798012481,
-   "company": "databricks",
-   "hours_open": 285.4,
-   "title": "Forward Deployed Engineer (FDE) ",
-   "uid": "greenhouse:databricks:8876613002"
-  },
-  {
-   "closed_at": 1798012481,
-   "company": "chime",
-   "hours_open": 1957.2,
-   "title": "Software Engineer, Infrastructure Platform ",
-   "uid": "greenhouse:chime:8859182002"
-  },
-  {
-   "closed_at": 1798012481,
-   "company": "NewsBreak",
-   "hours_open": 2691.6,
-   "title": "Software Engineer Junior New Grad - ML Infra",
-   "uid": "simplify:listings:48921fdc-0754-40c8-91cc-f5e1bb6277bb"
-  },
-  {
    "closed_at": 1798020687,
    "company": "Norgen Biotek Corp.",
    "hours_open": 2.3,
@@ -5599,8 +5564,43 @@
    "hours_open": 767.8,
    "title": "information systems analyst - computer systems",
    "uid": "jobbank:information systems analyst:50753412"
+  },
+  {
+   "closed_at": 1798661792,
+   "company": "telus-digital",
+   "hours_open": 1635.2,
+   "title": "Software Engineering Intern/Co-op (Canada) - Summer 2027",
+   "uid": "ashby:telus-digital:63b0654a-9849-4d74-bc3f-94b2ccceb2c2"
+  },
+  {
+   "closed_at": 1798661792,
+   "company": "Symbotic",
+   "hours_open": 28.3,
+   "title": "Software Engineer New Grad - Platform",
+   "uid": "simplify:listings:a0b8e692-ed11-4ed7-a1bd-a97d81f03529"
+  },
+  {
+   "closed_at": 1798661792,
+   "company": "JANSON",
+   "hours_open": 119.5,
+   "title": "Junior Data Analyst/Developer",
+   "uid": "simplify:listings:ed8bed54-bf13-4504-a65b-a69b2b6924c7"
+  },
+  {
+   "closed_at": 1798661792,
+   "company": "reddit",
+   "hours_open": 1825.3,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
+  },
+  {
+   "closed_at": 1798661792,
+   "company": "Amazon",
+   "hours_open": 364.5,
+   "title": "Embedded Software Engineer, Amazon Leo Embedded Platform SW",
+   "uid": "amazon:amazon:10629323"
   }
  ],
- "count": 804,
- "updated_at": 1798652092
+ "count": 805,
+ "updated_at": 1798661792
 }
