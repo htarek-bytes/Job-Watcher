@@ -2,55 +2,6 @@
  "closed": [
   {
    "closed_at": 1797974833,
-   "company": "sparksoftcorporation",
-   "hours_open": 420.2,
-   "title": "UI Developer",
-   "uid": "greenhouse:sparksoftcorporation:5315943007"
-  },
-  {
-   "closed_at": 1797974833,
-   "company": "spacex",
-   "hours_open": 768.4,
-   "title": "Operations Engineer, Paid Media (Starlink)",
-   "uid": "greenhouse:spacex:8949311002"
-  },
-  {
-   "closed_at": 1797974833,
-   "company": "rocketlab",
-   "hours_open": 1868.0,
-   "title": "Development Engineer (Materials & Processes) - Neutron",
-   "uid": "greenhouse:rocketlab:7989473003"
-  },
-  {
-   "closed_at": 1797974833,
-   "company": "spacex",
-   "hours_open": 2019.1,
-   "title": "IT Systems Administrator, Test Operations (2nd Shift)",
-   "uid": "greenhouse:spacex:8854361002"
-  },
-  {
-   "closed_at": 1797974833,
-   "company": "rocketlab",
-   "hours_open": 2328.0,
-   "title": "Security Analyst Intern Summer 2027",
-   "uid": "greenhouse:rocketlab:7986874003"
-  },
-  {
-   "closed_at": 1797974833,
-   "company": "andurilindustries",
-   "hours_open": 2329.7,
-   "title": "Software Engineer, Sensor Fusion",
-   "uid": "greenhouse:andurilindustries:5240169007"
-  },
-  {
-   "closed_at": 1797974833,
-   "company": "andurilindustries",
-   "hours_open": 2329.7,
-   "title": "Software Engineer, Battlespace Awareness",
-   "uid": "greenhouse:andurilindustries:5240165007"
-  },
-  {
-   "closed_at": 1797974833,
    "company": "andurilindustries",
    "hours_open": 2642.8,
    "title": "Software Engineer, Target Tracking",
@@ -5599,8 +5550,57 @@
    "hours_open": 1518.7,
    "title": "Design Verification Engineer New Grad",
    "uid": "simplify:listings:496e4a89-aec2-4140-9d31-bbe243daa7cb"
+  },
+  {
+   "closed_at": 1798615001,
+   "company": "EllisDon",
+   "hours_open": 1.4,
+   "title": "Web developer",
+   "uid": "jobbank:programmeur junior:51014182"
+  },
+  {
+   "closed_at": 1798615001,
+   "company": "YES TECH COMPUTER SERVICE LTD",
+   "hours_open": 339.3,
+   "title": "software development programmer",
+   "uid": "jobbank:junior programmer:50934455"
+  },
+  {
+   "closed_at": 1798615001,
+   "company": "OLYMPIC CONTROLS",
+   "hours_open": 335.6,
+   "title": "control systems engineer",
+   "uid": "jobbank:control systems analyst:50933208"
+  },
+  {
+   "closed_at": 1798615001,
+   "company": "oclc",
+   "hours_open": 478.9,
+   "title": "Test Engineer Intern",
+   "uid": "workday:oclc.wd1/OCLC_Careers:Test-Engineer-Intern_R0003980"
+  },
+  {
+   "closed_at": 1798615001,
+   "company": "oclc",
+   "hours_open": 478.9,
+   "title": "Systems Engineer Intern",
+   "uid": "workday:oclc.wd1/OCLC_Careers:Systems-Engineer-Intern_R0003990"
+  },
+  {
+   "closed_at": 1798615001,
+   "company": "oclc",
+   "hours_open": 39.1,
+   "title": "Software Engineer Intern",
+   "uid": "workday:oclc.wd1/OCLC_Careers:Software-Engineer-Intern_R0003996"
+  },
+  {
+   "closed_at": 1798615001,
+   "company": "nidec",
+   "hours_open": 1500.8,
+   "title": "Applications Engineer I",
+   "uid": "workday:nidec.wd1/nidec:Applications-Engineer-I_R0017947"
   }
  ],
- "count": 808,
- "updated_at": 1798609936
+ "count": 807,
+ "updated_at": 1798615002
 }
