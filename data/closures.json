@@ -1,20 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1797980299,
-   "company": "Amazon",
-   "hours_open": 267.1,
-   "title": "SDE, Constellation Operations, Amazon Leo",
-   "uid": "amazon:amazon:10627195"
-  },
-  {
-   "closed_at": 1797981084,
-   "company": "eqbank",
-   "hours_open": 1805.3,
-   "title": "Intern - Software Engineer, Winter 2027",
-   "uid": "lever:eqbank:c924506b-22ad-4906-aea5-61d9b79163f3"
-  },
-  {
    "closed_at": 1797981084,
    "company": "rainfocus",
    "hours_open": 1340.8,
@@ -5599,8 +5585,22 @@
    "hours_open": 865.9,
    "title": "Returning New Grad Software Engineer I (For Current/Previous HNTB Interns ONLY)",
    "uid": "workday:hntb.wd5/hntb_university_careers:Returning-New-Grad-Software-Engineer-I--For-Current-Previous-HNTB-Interns-ONLY-_R-32175"
+  },
+  {
+   "closed_at": 1798619823,
+   "company": "ASAMAKA INDUSTRIES LTD",
+   "hours_open": 510.8,
+   "title": "control systems engineer",
+   "uid": "jobbank:scada:50885860"
+  },
+  {
+   "closed_at": 1798619823,
+   "company": "trimedx",
+   "hours_open": 127.1,
+   "title": "Imaging Engineer I",
+   "uid": "workday:trimedx.wd1/TMX:Imaging-Engineer-I_R15522"
   }
  ],
- "count": 824,
- "updated_at": 1798619049
+ "count": 802,
+ "updated_at": 1798619823
 }
