@@ -2,34 +2,6 @@
  "closed": [
   {
    "closed_at": 1797974833,
-   "company": "State of Georgia",
-   "hours_open": 28.6,
-   "title": "Data Engineer 1",
-   "uid": "simplify:listings:6a929931-45d9-4c1d-b83e-150f53ac7af2"
-  },
-  {
-   "closed_at": 1797974833,
-   "company": "Honeywell Aerospace",
-   "hours_open": 121.0,
-   "title": "Software Engineer 1",
-   "uid": "simplify:listings:1145322d-690c-46ab-b166-6cee8ddfae0f"
-  },
-  {
-   "closed_at": 1797974833,
-   "company": "guidehouse",
-   "hours_open": 1164.0,
-   "title": "Junior Service Desk Engineer",
-   "uid": "workday:guidehouse.wd1/external:Junior-Service-Desk-Engineer_45709"
-  },
-  {
-   "closed_at": 1797974833,
-   "company": "freddiemac",
-   "hours_open": 98.2,
-   "title": "Software Engineering and Data Intern - Summer 2027",
-   "uid": "workday:freddiemac.wd5/External:Software-Engineering-and-Data-Intern---Summer-2027_JR17892"
-  },
-  {
-   "closed_at": 1797974833,
    "company": "Canada's Drug Agency",
    "hours_open": 319.7,
    "title": "Web developer",
@@ -5599,8 +5571,36 @@
    "hours_open": 2110.3,
    "title": "DevOps Engineer",
    "uid": "greenhouse:andurilindustries:5030386007"
+  },
+  {
+   "closed_at": 1798593895,
+   "company": "fifththird",
+   "hours_open": 38.9,
+   "title": "Platform Engineer I",
+   "uid": "workday:fifththird.wd5/53careers:Platform-Engineer-I_R75932-1"
+  },
+  {
+   "closed_at": 1798593895,
+   "company": "reddit",
+   "hours_open": 1806.5,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
+  },
+  {
+   "closed_at": 1798593895,
+   "company": "Exelixis",
+   "hours_open": 1466.4,
+   "title": "Associate Engineer - AI and Agentics",
+   "uid": "simplify:listings:07094ae9-493c-4bbc-a623-42555d77865c"
+  },
+  {
+   "closed_at": 1798593895,
+   "company": "andurilindustries",
+   "hours_open": 339.5,
+   "title": "Software Engineer, Radar",
+   "uid": "greenhouse:andurilindustries:5327747007"
   }
  ],
- "count": 809,
- "updated_at": 1798591104
+ "count": 804,
+ "updated_at": 1798593895
 }
