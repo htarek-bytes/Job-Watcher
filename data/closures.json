@@ -1,62 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1798020687,
-   "company": "Norgen Biotek Corp.",
-   "hours_open": 2.3,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50977853"
-  },
-  {
-   "closed_at": 1798020687,
-   "company": "Maarut",
-   "hours_open": 140.7,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50941886"
-  },
-  {
-   "closed_at": 1798020687,
-   "company": "Spirit Omega Inc.",
-   "hours_open": 172.0,
-   "title": "information security analyst",
-   "uid": "jobbank:information security analyst:50935166"
-  },
-  {
-   "closed_at": 1798020687,
-   "company": "Amazon",
-   "hours_open": 133.7,
-   "title": "Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services",
-   "uid": "amazon:amazon:10632481"
-  },
-  {
-   "closed_at": 1798020687,
-   "company": "Amazon",
-   "hours_open": 133.4,
-   "title": "Software Development Engineer, Amazon Quick Suite",
-   "uid": "amazon:amazon:10632520"
-  },
-  {
-   "closed_at": 1798020687,
-   "company": "VIZDOM TECH ALBERTA LTD.",
-   "hours_open": 2339.9,
-   "title": "network administrator",
-   "uid": "jobbank:network administrator:50302907"
-  },
-  {
-   "closed_at": 1798020687,
-   "company": "draftkings",
-   "hours_open": 1479.3,
-   "title": "Software Engineer Intern-Referral (Summer 2027)",
-   "uid": "workday:draftkings.wd1/Employee_Referral_Portal:Software-Engineer-Intern-Referral--Summer-2027-_JR14932"
-  },
-  {
-   "closed_at": 1798021622,
-   "company": "Source Code",
-   "hours_open": 35.1,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50973767"
-  },
-  {
    "closed_at": 1798021622,
    "company": "finastra",
    "hours_open": 135.2,
@@ -5599,8 +5543,64 @@
    "hours_open": 364.5,
    "title": "Embedded Software Engineer, Amazon Leo Embedded Platform SW",
    "uid": "amazon:amazon:10629323"
+  },
+  {
+   "closed_at": 1798666190,
+   "company": "alarmcom",
+   "hours_open": 507.4,
+   "title": "Department Administrator, Software Engineering",
+   "uid": "greenhouse:alarmcom:8942627002"
+  },
+  {
+   "closed_at": 1798666190,
+   "company": "Upstaff",
+   "hours_open": 34.2,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:51011923"
+  },
+  {
+   "closed_at": 1798666190,
+   "company": "openeye",
+   "hours_open": 960.6,
+   "title": "Department Administrator, Software Engineering",
+   "uid": "greenhouse:openeye:8952351002"
+  },
+  {
+   "closed_at": 1798666190,
+   "company": "tenstorrent",
+   "hours_open": 971.0,
+   "title": "Infrastructure Automation Engineer, Metal",
+   "uid": "greenhouse:tenstorrent:5105201007"
+  },
+  {
+   "closed_at": 1798666190,
+   "company": "Switchboard Inc.",
+   "hours_open": 771.8,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:information systems analyst:50662448"
+  },
+  {
+   "closed_at": 1798666190,
+   "company": "fedwritersinc",
+   "hours_open": 73.5,
+   "title": "OAR Science Communications Specialist",
+   "uid": "greenhouse:fedwritersinc:4567805009"
+  },
+  {
+   "closed_at": 1798666190,
+   "company": "accenturefederalservices",
+   "hours_open": 389.1,
+   "title": "Content Operations Developer",
+   "uid": "greenhouse:accenturefederalservices:4736150006"
+  },
+  {
+   "closed_at": 1798666190,
+   "company": "innodatainc",
+   "hours_open": 2834.8,
+   "title": "Data & Annotation Engineer",
+   "uid": "greenhouse:innodatainc:4307908009"
   }
  ],
- "count": 805,
- "updated_at": 1798661792
+ "count": 808,
+ "updated_at": 1798666190
 }
