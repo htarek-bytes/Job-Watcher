@@ -1,27 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1798046307,
-   "company": "machindustries",
-   "hours_open": 798.8,
-   "title": "Systems Administrator ",
-   "uid": "greenhouse:machindustries:4516093009"
-  },
-  {
-   "closed_at": 1798046990,
-   "company": "strongtie",
-   "hours_open": 241.5,
-   "title": "Associate Equipment Software Engineer (Early Career / New Graduate)",
-   "uid": "workday:strongtie.wd1/External:Equipment-Software-Engineer_R8127"
-  },
-  {
-   "closed_at": 1798046990,
-   "company": "neurohire.ai",
-   "hours_open": 42.0,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50955888"
-  },
-  {
    "closed_at": 1798046990,
    "company": "Global Fleet Management Inc.",
    "hours_open": 2347.9,
@@ -5599,8 +5578,29 @@
    "hours_open": 613.1,
    "title": "Mechanical Integration & Test Engineer",
    "uid": "greenhouse:voyagertechnologiesinc:4528804009"
+  },
+  {
+   "closed_at": 1798671497,
+   "company": "EllisDon",
+   "hours_open": 17.1,
+   "title": "Web developer",
+   "uid": "jobbank:programmeur junior:51014182"
+  },
+  {
+   "closed_at": 1798671497,
+   "company": "Amazon",
+   "hours_open": 312.5,
+   "title": "Software Development Engineer, Amazon Quick",
+   "uid": "amazon:amazon:10632516"
+  },
+  {
+   "closed_at": 1798671497,
+   "company": "reddit",
+   "hours_open": 1799.2,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
   }
  ],
- "count": 806,
- "updated_at": 1798669523
+ "count": 803,
+ "updated_at": 1798671497
 }
