@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1797974833,
-   "company": "Canada's Drug Agency",
-   "hours_open": 319.7,
-   "title": "Web developer",
-   "uid": "jobbank:developpeur junior:50884421"
-  },
-  {
-   "closed_at": 1797974833,
-   "company": "broadcom",
-   "hours_open": 443.7,
-   "title": "Wafer Fab Test & Inspection Associate Engineer",
-   "uid": "workday:broadcom.wd1/external_career:Wafer-Fab-Test---Inspection-Associate-Engineer_R028119-3"
-  },
-  {
-   "closed_at": 1797974833,
-   "company": "cboe",
-   "hours_open": 1686.1,
-   "title": "Software Engineer Intern (C++)",
-   "uid": "workday:cboe.wd1/External_Career_CBOE:Software-Engineer-Intern--C---_R-4726"
-  },
-  {
-   "closed_at": 1797974833,
    "company": "cadence",
    "hours_open": 692.2,
    "title": "Software Engineering Intern - Circuit Simulation",
@@ -5599,8 +5578,29 @@
    "hours_open": 339.5,
    "title": "Software Engineer, Radar",
    "uid": "greenhouse:andurilindustries:5327747007"
+  },
+  {
+   "closed_at": 1798594452,
+   "company": "greatamerica",
+   "hours_open": 124.9,
+   "title": "Software Engineer I",
+   "uid": "workday:greatamerica.wd12/greatamericacareers:Software-Engineer-I_JR1279-1"
+  },
+  {
+   "closed_at": 1798594452,
+   "company": "fiserv",
+   "hours_open": 245.1,
+   "title": "Software Development Engineering - Advisor I",
+   "uid": "workday:fiserv.wd5/ext:Software-Development-Engineering---Advisor-I_R-10403885"
+  },
+  {
+   "closed_at": 1798594452,
+   "company": "hpe",
+   "hours_open": 245.0,
+   "title": "Associate Sales Engineer Graduate",
+   "uid": "workday:hpe.wd5/acjobsite:Associate-Sales-Engineer-Graduate_1217410-2"
   }
  ],
- "count": 804,
- "updated_at": 1798593895
+ "count": 803,
+ "updated_at": 1798594452
 }
