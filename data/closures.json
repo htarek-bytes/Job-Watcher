@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1798079133,
-   "company": "stokespacetechnologies",
-   "hours_open": 220.2,
-   "title": "Stage Test Engineer",
-   "uid": "greenhouse:stokespacetechnologies:6146369004"
-  },
-  {
-   "closed_at": 1798079133,
    "company": "spacex",
    "hours_open": 2670.5,
    "title": "Security Software Engineer (Starlink)",
@@ -5599,8 +5592,15 @@
    "hours_open": 739.2,
    "title": "Cloud Engineer",
    "uid": "greenhouse:accenturefederalservices:4732870006"
+  },
+  {
+   "closed_at": 1798739926,
+   "company": "oshkoshcorporation",
+   "hours_open": 2860.4,
+   "title": "Engineer Intern - Industrial (Summer 2027)",
+   "uid": "workday:oshkoshcorporation.wd5/Oshkosh:Engineer-Intern---Industrial_R49877"
   }
  ],
- "count": 809,
- "updated_at": 1798736280
+ "count": 801,
+ "updated_at": 1798739926
 }
