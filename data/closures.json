@@ -1,41 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1798063250,
-   "company": "hntb",
-   "hours_open": 97.5,
-   "title": "Roadway Engineer I",
-   "uid": "workday:hntb.wd5/hntb_careers:Roadway-Engineer-I_R-32621"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "hntb",
-   "hours_open": 1861.0,
-   "title": "Transportation Engineer I",
-   "uid": "workday:hntb.wd5/hntb_careers:Transportation-Engineer-I_R-31854"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "hntb",
-   "hours_open": 1283.0,
-   "title": "Bridge Engineer I",
-   "uid": "workday:hntb.wd5/hntb_careers:Engineer-I_R-32230"
-  },
-  {
-   "closed_at": 1798063525,
-   "company": "remarcable-inc",
-   "hours_open": 306.8,
-   "title": "AI Engineer",
-   "uid": "ashby:remarcable-inc:5bfa7f44-3c5d-4841-b8d7-d385b03bbc0c"
-  },
-  {
-   "closed_at": 1798063525,
-   "company": "d2l",
-   "hours_open": 1636.1,
-   "title": "Solutions Engineer",
-   "uid": "greenhouse:d2l:8289268"
-  },
-  {
    "closed_at": 1798063525,
    "company": "pylon-labs",
    "hours_open": 2681.5,
@@ -5599,8 +5564,43 @@
    "hours_open": 2726.8,
    "title": "computer systems analyst",
    "uid": "jobbank:systems analyst:50201711"
+  },
+  {
+   "closed_at": 1798707273,
+   "company": "Agiliti",
+   "hours_open": 6.0,
+   "title": "Associate Software Engineer",
+   "uid": "simplify:listings:855f20c1-b1ff-4b71-8f79-a0094f844f58"
+  },
+  {
+   "closed_at": 1798707273,
+   "company": "Source Code",
+   "hours_open": 225.6,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50973767"
+  },
+  {
+   "closed_at": 1798707273,
+   "company": "reddit",
+   "hours_open": 1809.1,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
+  },
+  {
+   "closed_at": 1798707273,
+   "company": "ascensushr",
+   "hours_open": 1641.6,
+   "title": "Associate Software Engineer",
+   "uid": "workday:ascensushr.wd1/ascensuscareers:Associate-Software-Engineer_R0021231"
+  },
+  {
+   "closed_at": 1798707273,
+   "company": "assetmark",
+   "hours_open": 934.6,
+   "title": "Trading Solutions Engineer",
+   "uid": "workday:assetmark.wd5/AssetMark_Careers:Trading-Solutions-Engineer_Req-004070"
   }
  ],
- "count": 842,
- "updated_at": 1798703667
+ "count": 805,
+ "updated_at": 1798707273
 }
