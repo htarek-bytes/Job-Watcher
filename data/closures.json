@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1798059290,
-   "company": "betatechnologiesinc",
-   "hours_open": 794.1,
-   "title": "Data Platform Engineer, Digital Operations",
-   "uid": "greenhouse:betatechnologiesinc:4410036009"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "hellbenderinc",
-   "hours_open": 2005.2,
-   "title": "Embedded Linux Engineer",
-   "uid": "greenhouse:hellbenderinc:5224820008"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "Workada",
-   "hours_open": 260.2,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50914943"
-  },
-  {
-   "closed_at": 1798059290,
    "company": "Global Fleet Management Inc.",
    "hours_open": 1595.1,
    "title": "information systems analyst - computer systems",
@@ -5599,8 +5578,29 @@
    "hours_open": 976.5,
    "title": "information systems analyst - computer systems",
    "uid": "jobbank:systems analyst:50753412"
+  },
+  {
+   "closed_at": 1798688131,
+   "company": "Source Code",
+   "hours_open": 220.3,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:systems analyst:50973767"
+  },
+  {
+   "closed_at": 1798688131,
+   "company": "Miratech",
+   "hours_open": 777.8,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:information systems analyst:50753412"
+  },
+  {
+   "closed_at": 1798688131,
+   "company": "abbott",
+   "hours_open": 774.7,
+   "title": "Software Quality Engineer I",
+   "uid": "workday:abbott.wd5/abbottcareers:Software-Quality-Engineer-I_31165508-1"
   }
  ],
- "count": 805,
- "updated_at": 1798685810
+ "count": 803,
+ "updated_at": 1798688132
 }
