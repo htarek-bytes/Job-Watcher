@@ -1,300 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1798059290,
-   "company": "Global Fleet Management Inc.",
-   "hours_open": 1595.1,
-   "title": "information systems analyst - computer systems",
-   "uid": "jobbank:information systems analyst:50302902"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "hcsc",
-   "hours_open": 1305.2,
-   "title": "Early Careers - Cybersecurity Operations Intern",
-   "uid": "workday:hcsc.wd1/HCSC_External:Early-Careers---Cybersecurity-Operations-Intern_R0059508"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "cdk",
-   "hours_open": 2585.9,
-   "title": "Payments Solutions Engineer",
-   "uid": "workday:cdk.wd1/CDK:Payments-Sales-Engineer_JR9247-1"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "cboe",
-   "hours_open": 1782.2,
-   "title": "Linux Engineer Intern",
-   "uid": "workday:cboe.wd1/External_Career_CBOE:Linux-Engineer-Intern_R-4661"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "cboe",
-   "hours_open": 1678.7,
-   "title": "Data Pipeline Engineer Intern",
-   "uid": "workday:cboe.wd1/External_Career_CBOE:Data-Pipeline-Engineer-Intern_R-4738"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "avav",
-   "hours_open": 2680.3,
-   "title": "Summer 2027 Software Engineering Intern",
-   "uid": "workday:avav.wd1/avav:Summer-2027-Software-Engineering-Intern_8611"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "analogdevices",
-   "hours_open": 1354.0,
-   "title": "Field Applications Engineer (Graduate Rotational Program)",
-   "uid": "workday:analogdevices.wd1/External:Field-Applications-Engineer--Graduate-Rotational-Program-_R267392"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "aero",
-   "hours_open": 1219.1,
-   "title": "2027 Software Engineering Grad Intern",
-   "uid": "workday:aero.wd5/external:XMLNAME-2027-Software-Engineering-Grad-Intern_R017101"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "aero",
-   "hours_open": 1510.1,
-   "title": "2027 Embedded Software Engineering Grad Intern",
-   "uid": "workday:aero.wd5/external:XMLNAME-2027-Embedded-Software-Engineering-Grad-Intern_R016950"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "aero",
-   "hours_open": 785.9,
-   "title": "2027 Software Systems Engineer and Acquisition Grad Intern",
-   "uid": "workday:aero.wd5/external:XMLNAME-2027-Software-Systems-Engineer-and-Acquisition-Grad-Intern_R017175"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "Shield AI",
-   "hours_open": 718.2,
-   "title": "Engineer 1 New Grad - Software - Perception",
-   "uid": "simplify:listings:ef376430-19cd-41b4-baa8-322fc5fcf45a"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "Simpson Strong-Tie",
-   "hours_open": 537.8,
-   "title": "Associate Equipment Software Engineer New Grad",
-   "uid": "simplify:listings:9e84f761-6292-42d7-8f8b-3b951eca76b9"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "avav",
-   "hours_open": 2479.1,
-   "title": "Software Engineering Intern",
-   "uid": "workday:avav.wd1/avav:Software-Engineering-Intern_8613"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "graymatter-robotics",
-   "hours_open": 2349.1,
-   "title": "IT Systems Engineer",
-   "uid": "ashby:graymatter-robotics:02452707-28f3-4fb3-a61d-b9c8c371b1c6"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "air",
-   "hours_open": 448.1,
-   "title": "Implementation Engineer",
-   "uid": "greenhouse:air:4056465009"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "highmarkhealth",
-   "hours_open": 72.1,
-   "title": "RN - Telemetry/Med Surg (NEW GRAD) Canonsburg",
-   "uid": "workday:highmarkhealth.wd1/highmark:RN---Telemetry-Med-Surg--NEW-GRAD--Canonsburg_J291100"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "kla",
-   "hours_open": 121.5,
-   "title": "Product Development Engineering intern",
-   "uid": "workday:kla.wd1/UR:Product-Development-Engineering-intern_2643797"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "itw",
-   "hours_open": 96.2,
-   "title": "DevOps Summer Intern 2027",
-   "uid": "workday:itw.wd5/external:DevOps-Summer-Intern-2027_JR11780"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "highmarkhealth",
-   "hours_open": 72.1,
-   "title": "Associate Technical Engineer",
-   "uid": "workday:highmarkhealth.wd1/highmark:Associate-Technical-Engineer_J292837"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "hpe",
-   "hours_open": 97.5,
-   "title": "Associate Sales Engineer Graduate",
-   "uid": "workday:hpe.wd5/acjobsite:Associate-Sales-Engineer-Graduate_1217410-2"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "kla",
-   "hours_open": 1730.8,
-   "title": "AI/ML Software Engineer - Intern",
-   "uid": "workday:kla.wd1/UR:AI-ML-Software-Engineer---Intern_2641701"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "kla",
-   "hours_open": 121.5,
-   "title": "Software Engineering Intern – Tooling Analytics & Automation",
-   "uid": "workday:kla.wd1/UR:Software-Engineering-Intern---Tooling-Analytics---Automation_2643517"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "kla",
-   "hours_open": 121.5,
-   "title": "Mechanical Design Engineer Intern",
-   "uid": "workday:kla.wd1/UR:Mechanical-Design-Engineer-Intern_2643835-1"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "jci",
-   "hours_open": 2387.6,
-   "title": "ACE Technical Sales - Fire Detection (Southeast)",
-   "uid": "workday:jci.wd5/JCI:ACE-Technical-Sales---Fire-Detection_WD30279390"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "intuitive",
-   "hours_open": 96.2,
-   "title": "Entry Level Model Based Systems Engineer/Analyst",
-   "uid": "workday:intuitive.wd1/irtc_careers:Entry-Level-Model-Based-Systems-Engineer-Analyst_2627-176"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "ilitch",
-   "hours_open": 174.7,
-   "title": "Applied AI Engineer I",
-   "uid": "workday:ilitch.wd5/lc:Applied-AI-Engineer-I_R9639"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "kla",
-   "hours_open": 1707.8,
-   "title": "Software Engineering Intern",
-   "uid": "workday:kla.wd1/UR:Software-Engineering-Intern_2641821-2"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "kla",
-   "hours_open": 121.5,
-   "title": "Internship Field Service Engineer",
-   "uid": "workday:kla.wd1/UR:Internship-Field-Service-Engineer_2643705-2"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "jci",
-   "hours_open": 254.0,
-   "title": "ACE Technical Sales - Controls BAS Northwest",
-   "uid": "workday:jci.wd5/JCI:ACE-Technical-Sales---Controls-BAS-Northwest_WD30285350"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "kbr",
-   "hours_open": 2657.3,
-   "title": "Project Engineer I",
-   "uid": "workday:kbr.wd5/kbr_careers:Project-Engineer-I_R2129322"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "Amazon",
-   "hours_open": 211.6,
-   "title": "Software Development Engineer, Tax and Account Compliance Tech",
-   "uid": "amazon:amazon:10628909"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "nooks",
-   "hours_open": 2187.0,
-   "title": "Solutions Engineer, Enterprise Sales",
-   "uid": "ashby:nooks:51d0a315-3ab0-4fb4-bd8a-a16cb45afa9e"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "nooks",
-   "hours_open": 2187.0,
-   "title": "Solutions Engineer, Mid-Market Sales",
-   "uid": "ashby:nooks:c05a4094-e309-4607-a07f-8883380cb652"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "nooks",
-   "hours_open": 2187.0,
-   "title": "Solutions Engineer, Commercial Sales",
-   "uid": "ashby:nooks:4d8f6468-60b8-4fd3-a05d-6ff5dae3d2c1"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "neurohire.ai",
-   "hours_open": 46.5,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50955888"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "DPMSYSTEMS IT CONSULTING SERVICES",
-   "hours_open": 1672.5,
-   "title": "information systems analyst - computer systems",
-   "uid": "jobbank:information systems analyst:50311291"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "jainglobal",
-   "hours_open": 1555.8,
-   "title": "Junior Developer, Compliance",
-   "uid": "workday:jainglobal.wd5/ExternalSite:Junior-Developer--Compliance_JR100626-1"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "highmarkhealth",
-   "hours_open": 1306.3,
-   "title": "Summer 2027 Quality Engineer enGen Undergraduate Intern",
-   "uid": "workday:highmarkhealth.wd1/highmark:Summer-2027-Quality-Engineer-enGen-Undergraduate-Intern_J290402"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "hpe",
-   "hours_open": 1349.1,
-   "title": "Pre-Sales Graduate",
-   "uid": "workday:hpe.wd5/jobsathpe:Pre-Sales-Graduate_1216735"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "highmarkhealth",
-   "hours_open": 779.8,
-   "title": "RN E8 Medical Telemetry (New Grad), West Penn Hospital",
-   "uid": "workday:highmarkhealth.wd1/highmark:RN-E8-Medical-Telemetry--New-Grad---West-Penn-Hospital_J291008"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "highmarkhealth",
-   "hours_open": 1188.5,
-   "title": "RN T9 Progressive Care/Telemetry (New Grad), West Penn Hospital",
-   "uid": "workday:highmarkhealth.wd1/highmark:RN-T9-Progressive-Care-Telemetry--New-Grad---West-Penn-Hospital_J291033"
-  },
-  {
-   "closed_at": 1798063250,
-   "company": "hntb",
-   "hours_open": 1861.0,
-   "title": "Engineer I",
-   "uid": "workday:hntb.wd5/hntb_careers:Engineer-I_R-30550"
-  },
-  {
    "closed_at": 1798063250,
    "company": "hntb",
    "hours_open": 97.5,
@@ -5599,8 +5305,302 @@
    "hours_open": 774.7,
    "title": "Software Quality Engineer I",
    "uid": "workday:abbott.wd5/abbottcareers:Software-Quality-Engineer-I_31165508-1"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Covnex",
+   "hours_open": 5.0,
+   "title": "software developer",
+   "uid": "jobbank:programmeur junior:51016272"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "bmo",
+   "hours_open": 74.0,
+   "title": "Junior Mainframe Developer, Summer 2027 (Co-op/Internship) - 4 Months",
+   "uid": "workday:bmo.wd3/Campus:Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-2"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "bmo",
+   "hours_open": 74.0,
+   "title": "Junior Software Developer, Summer 2027 (Co-op/Internship) - 4 Months",
+   "uid": "workday:bmo.wd3/Campus:Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-2"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "bmo",
+   "hours_open": 74.0,
+   "title": "Software Developer, Summer 2027 (Co-op/Internship) - 12 Months",
+   "uid": "workday:bmo.wd3/Campus:Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-2"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Liburdi",
+   "hours_open": 4.3,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:51014345"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Bell Canada",
+   "hours_open": 168.4,
+   "title": "network administrator",
+   "uid": "jobbank:network administrator:50888419"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "bmo",
+   "hours_open": 74.0,
+   "title": "Junior Software Developer, Summer 2027 (Co-op/Internship) - 8 Months",
+   "uid": "workday:bmo.wd3/Campus:Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-2"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "bmo",
+   "hours_open": 74.0,
+   "title": "Software Developer, Summer 2027 (Co-op/Internship) - 4 Months",
+   "uid": "workday:bmo.wd3/Privileged:Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "boeing",
+   "hours_open": 159.1,
+   "title": "Entry Level Command and Data Handling Network Engineer (Autonomous Navigation Systems)",
+   "uid": "workday:boeing.wd1/external_subsidiary:Entry-Level-Command-and-Data-Handling-Network-Engineer--Autonomous-Navigation-Systems-_JR2026530181"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "carmax",
+   "hours_open": 253.0,
+   "title": "Software Engineering & AI Intern",
+   "uid": "workday:carmax.wd1/External:Software-Engineering---AI-Intern_JR-191447"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "carmax",
+   "hours_open": 253.0,
+   "title": "Software Engineering Intern - HR Platform",
+   "uid": "workday:carmax.wd1/External:Software-Engineering-Intern---HR-Platform_JR-191462"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "carmax",
+   "hours_open": 253.0,
+   "title": "Software Engineering Intern - Pay Platform",
+   "uid": "workday:carmax.wd1/External:Software-Engineering-Intern---Pay-Platform_JR-191446"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "badgermeter",
+   "hours_open": 301.1,
+   "title": "Technical Sales Engineer I",
+   "uid": "workday:badgermeter.wd5/US_CareerSite:Technical-Sales-Engineer-I_4757"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "boeing",
+   "hours_open": 1424.9,
+   "title": "Associate Software Engineer",
+   "uid": "workday:boeing.wd1/EXTERNAL_CAREERS:Associate-Software-Engineer_JR2026528420-1"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 364.0,
+   "title": "Service Engineer",
+   "uid": "workable:weekday-1:EB3BEC63BE"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "blackrock",
+   "hours_open": 646.1,
+   "title": "2027 CUNY Sophomore Internship Program - Technology - Software Engineering - New York",
+   "uid": "workday:blackrock.wd1/BlackRock_Early_Careers_Program:XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Spirit Omega Inc.",
+   "hours_open": 23.5,
+   "title": "information security analyst",
+   "uid": "jobbank:information security analyst:51014436"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Switchboard Inc.",
+   "hours_open": 782.2,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:information systems analyst:50662448"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "cat",
+   "hours_open": 2871.0,
+   "title": "2027 Entry Level Gas Turbine Product Engineer (GTPE)",
+   "uid": "workday:cat.wd5/solarturbines:XMLNAME-2027-Entry-Level-Gas-Turbine-Product-Engineer--GTPE-_R0000382291"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "cat",
+   "hours_open": 2871.0,
+   "title": "2027 Entry Level Suppler Technical Engineer ",
+   "uid": "workday:cat.wd5/solarturbines:XMLNAME-2027-Entry-Level-Suppler-Technical-Engineer-_R0000383122"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "badgermeter",
+   "hours_open": 2001.2,
+   "title": "Software Engineering Intern",
+   "uid": "workday:badgermeter.wd5/US_CareerSite:Software-Engineering-Intern_4645"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "badgermeter",
+   "hours_open": 1343.3,
+   "title": "Firmware Test Engineer Intern",
+   "uid": "workday:badgermeter.wd5/US_CareerSite:Firmware-Test-Engineer-Intern_4675"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 818.8,
+   "title": "Analog Layout Engineer",
+   "uid": "workable:weekday-1:670927B50A"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 856.9,
+   "title": "Junior Mechanical Design Engineer",
+   "uid": "workable:weekday-1:79CFE51F3E"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 895.9,
+   "title": "Planning Engineer for Interiors Designer",
+   "uid": "workable:weekday-1:A0065EF9B6"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 1486.9,
+   "title": "Software Development Engineer in Test",
+   "uid": "workable:weekday-1:31C480134E"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Raydar",
+   "hours_open": 304.2,
+   "title": "Solutions Engineer",
+   "uid": "workable:raydar:B0EC87E071"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 1486.9,
+   "title": "Quality Assurance Engineer",
+   "uid": "workable:weekday-1:DA72772993"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 1486.9,
+   "title": "Business Development Associate - Amazon Ads SaaS (Domestic)",
+   "uid": "workable:weekday-1:3B43CF03FC"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Raydar",
+   "hours_open": 160.8,
+   "title": "Frontend Software Engineer",
+   "uid": "workable:raydar:CB6974AAB1"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 1486.9,
+   "title": "Forward Deployment Engineer",
+   "uid": "workable:weekday-1:9EB532529D"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 1486.9,
+   "title": "Full Stack Python Engineer",
+   "uid": "workable:weekday-1:74C5BA375B"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 1486.9,
+   "title": "QA Engineer - Manual testing",
+   "uid": "workable:weekday-1:95CA826F1B"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 1486.9,
+   "title": "BODS Data Engineer",
+   "uid": "workable:weekday-1:D5FC01EE17"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 1486.9,
+   "title": "Data Engineer - BODS",
+   "uid": "workable:weekday-1:C3D7544368"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 1486.9,
+   "title": "AWS Developer",
+   "uid": "workable:weekday-1:14361B28BC"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 1486.9,
+   "title": "AWS Engineer",
+   "uid": "workable:weekday-1:E24C07EA43"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 1486.9,
+   "title": "Frontend SDE 2/3",
+   "uid": "workable:weekday-1:67FC4B8CEF"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 1486.9,
+   "title": "Agentic AI Engineer",
+   "uid": "workable:weekday-1:F492172802"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 1486.9,
+   "title": "Database Administrator",
+   "uid": "workable:weekday-1:EEE2B736C5"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "Weekday AI",
+   "hours_open": 1486.9,
+   "title": "CAD Automation Engineer",
+   "uid": "workable:weekday-1:0706BD73FE"
+  },
+  {
+   "closed_at": 1798703666,
+   "company": "BAASS Business Solutions Inc.",
+   "hours_open": 2726.8,
+   "title": "computer systems analyst",
+   "uid": "jobbank:systems analyst:50201711"
   }
  ],
- "count": 803,
- "updated_at": 1798688132
+ "count": 842,
+ "updated_at": 1798703667
 }
