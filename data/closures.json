@@ -2,41 +2,6 @@
  "closed": [
   {
    "closed_at": 1798059290,
-   "company": "boeing",
-   "hours_open": 74.0,
-   "title": "Associate Software Engineer",
-   "uid": "workday:boeing.wd1/EXTERNAL_CAREERS:Associate-Software-Engineer_JR2026526323-1"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "carmax",
-   "hours_open": 74.0,
-   "title": "Software Engineering Intern - HR Platform",
-   "uid": "workday:carmax.wd1/External:Software-Engineering-Intern---HR-Platform_JR-191462"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "carmax",
-   "hours_open": 74.0,
-   "title": "Software Engineering & AI Intern",
-   "uid": "workday:carmax.wd1/External:Software-Engineering---AI-Intern_JR-191447"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "carmax",
-   "hours_open": 74.0,
-   "title": "Software Engineering Intern - Pay Platform",
-   "uid": "workday:carmax.wd1/External:Software-Engineering-Intern---Pay-Platform_JR-191446"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "lilasciences",
-   "hours_open": 653.9,
-   "title": "Co-Op, IT/OT Security Analyst",
-   "uid": "greenhouse:lilasciences:4477308009"
-  },
-  {
-   "closed_at": 1798059290,
    "company": "betatechnologiesinc",
    "hours_open": 794.1,
    "title": "Data Platform Engineer, Digital Operations",
@@ -5599,8 +5564,43 @@
    "hours_open": 2840.3,
    "title": "Software Engineer, Full Stack",
    "uid": "greenhouse:andurilindustries:4836302007"
+  },
+  {
+   "closed_at": 1798685810,
+   "company": "EllisDon",
+   "hours_open": 21.1,
+   "title": "Web developer",
+   "uid": "jobbank:programmeur junior:51014182"
+  },
+  {
+   "closed_at": 1798685810,
+   "company": "Source Code",
+   "hours_open": 11.6,
+   "title": "information technology (IT) analyst",
+   "uid": "jobbank:control systems analyst:50974141"
+  },
+  {
+   "closed_at": 1798685810,
+   "company": "neurohire.ai",
+   "hours_open": 69.0,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50990929"
+  },
+  {
+   "closed_at": 1798685810,
+   "company": "Sopra Steria",
+   "hours_open": 161.5,
+   "title": "FullStack Developer Junior",
+   "uid": "smartrecruiters:SopraSteria1:744000168777015"
+  },
+  {
+   "closed_at": 1798685810,
+   "company": "Miratech",
+   "hours_open": 976.5,
+   "title": "information systems analyst - computer systems",
+   "uid": "jobbank:systems analyst:50753412"
   }
  ],
- "count": 803,
- "updated_at": 1798685699
+ "count": 805,
+ "updated_at": 1798685810
 }
