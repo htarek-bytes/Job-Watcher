@@ -1,69 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1798079272,
-   "company": "vast",
-   "hours_open": 163.9,
-   "title": "Test Engineer I, Structures Test",
-   "uid": "greenhouse:vast:4736423006"
-  },
-  {
-   "closed_at": 1798079272,
-   "company": "datalabusa",
-   "hours_open": 694.3,
-   "title": "Production Programmer - Entry Level SQL Developer",
-   "uid": "lever:datalabusa:df8bf76b-2626-4bb2-b4f2-dbefb165228a"
-  },
-  {
-   "closed_at": 1798079272,
-   "company": "vast",
-   "hours_open": 694.7,
-   "title": "Sensor Development Test Engineer",
-   "uid": "greenhouse:vast:4731412006"
-  },
-  {
-   "closed_at": 1798079272,
-   "company": "neurohire.ai",
-   "hours_open": 51.2,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50973583"
-  },
-  {
-   "closed_at": 1798079272,
-   "company": "voyagertechnologiesinc",
-   "hours_open": 364.3,
-   "title": "GNC Engineer Entry Level",
-   "uid": "greenhouse:voyagertechnologiesinc:4531015009"
-  },
-  {
-   "closed_at": 1798079272,
-   "company": "twosixtechnologies",
-   "hours_open": 2661.5,
-   "title": "Automation Engineer",
-   "uid": "greenhouse:twosixtechnologies:6112870004"
-  },
-  {
-   "closed_at": 1798079272,
-   "company": "Amazon",
-   "hours_open": 144.8,
-   "title": "Software Development Engineer, Leo Telemetry Platform",
-   "uid": "amazon:amazon:10632743"
-  },
-  {
-   "closed_at": 1798080088,
-   "company": "City of Vancouver",
-   "hours_open": 145.0,
-   "title": "business systems analyst",
-   "uid": "jobbank:infrastructure analyst:50943778"
-  },
-  {
-   "closed_at": 1798080088,
-   "company": "Calgary Winter Club",
-   "hours_open": 221.0,
-   "title": "communications specialist",
-   "uid": "jobbank:specialiste infrastructure:50923841"
-  },
-  {
    "closed_at": 1798080088,
    "company": "Amazon",
    "hours_open": 190.7,
@@ -5599,8 +5536,71 @@
    "hours_open": 513.6,
    "title": "Software Development Intern",
    "uid": "workday:racetrac.wd5/ssc:Software-Development-Intern_R10021044"
+  },
+  {
+   "closed_at": 1798743643,
+   "company": "symbotic",
+   "hours_open": 69.9,
+   "title": "New Grad- Software Engineer, Platform",
+   "uid": "workday:symbotic.wd504/Symbotic:Software-Engineer---Platform_R8826"
+  },
+  {
+   "closed_at": 1798743643,
+   "company": "thomsonreuters",
+   "hours_open": 193.5,
+   "title": "Research Engineer Intern",
+   "uid": "workday:thomsonreuters.wd5/External_Career_Site:Research-Engineer-Intern_JREQ207059"
+  },
+  {
+   "closed_at": 1798743643,
+   "company": "symbotic",
+   "hours_open": 962.2,
+   "title": "Intern- Software Engineer",
+   "uid": "workday:symbotic.wd504/Symbotic:Software-Engineer_R7963"
+  },
+  {
+   "closed_at": 1798743643,
+   "company": "Red Hawk Technologies",
+   "hours_open": 354.6,
+   "title": "AI Engineer Entry Level",
+   "uid": "simplify:listings:39667119-9873-4056-9ab6-55558bf51c54"
+  },
+  {
+   "closed_at": 1798743643,
+   "company": "salesforce",
+   "hours_open": 2858.1,
+   "title": "Business Development Associate, Early Career",
+   "uid": "workday:salesforce.wd12/Futureforce_NewGradRoles:Business-Development-Associate_JR347430"
+  },
+  {
+   "closed_at": 1798743643,
+   "company": "Amazon",
+   "hours_open": 354.6,
+   "title": "Software Development Engineer, Alexa Personal Agent",
+   "uid": "amazon:amazon:10631451"
+  },
+  {
+   "closed_at": 1798743643,
+   "company": "selinc",
+   "hours_open": 69.9,
+   "title": "Software Engineer Intern",
+   "uid": "workday:selinc.wd1/SEL:Software-Engineer-Intern_2026-21231"
+  },
+  {
+   "closed_at": 1798743643,
+   "company": "semtech",
+   "hours_open": 816.7,
+   "title": "Test Engineer Internship (University Placement Year 2027)",
+   "uid": "workday:semtech.wd1/SemtechCareers:Test-Engineer-Internship--University-Placement-Year-2027-_REQ3737"
+  },
+  {
+   "closed_at": 1798743643,
+   "company": "shi",
+   "hours_open": 1969.2,
+   "title": "Solutions Engineer - Enterprise - NYC",
+   "uid": "workday:shi.wd12/shicareers:Solutions-Engineer---Enterprise---NYC_JR2605"
   }
  ],
- "count": 802,
- "updated_at": 1798740028
+ "count": 809,
+ "updated_at": 1798743643
 }
