@@ -1,20 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1798079133,
-   "company": "spacex",
-   "hours_open": 2670.5,
-   "title": "Security Software Engineer (Starlink)",
-   "uid": "greenhouse:spacex:8719860002"
-  },
-  {
-   "closed_at": 1798079133,
-   "company": "spacex",
-   "hours_open": 2673.5,
-   "title": "Supplier Development Engineer (Mechanical Engineering)",
-   "uid": "greenhouse:spacex:8710126002"
-  },
-  {
    "closed_at": 1798079272,
    "company": "vast",
    "hours_open": 163.9,
@@ -5599,8 +5585,22 @@
    "hours_open": 2860.4,
    "title": "Engineer Intern - Industrial (Summer 2027)",
    "uid": "workday:oshkoshcorporation.wd5/Oshkosh:Engineer-Intern---Industrial_R49877"
+  },
+  {
+   "closed_at": 1798740028,
+   "company": "racetrac",
+   "hours_open": 513.6,
+   "title": "IT Operations Intern",
+   "uid": "workday:racetrac.wd5/ssc:IT-Operations-Intern_R10021037"
+  },
+  {
+   "closed_at": 1798740028,
+   "company": "racetrac",
+   "hours_open": 513.6,
+   "title": "Software Development Intern",
+   "uid": "workday:racetrac.wd5/ssc:Software-Development-Intern_R10021044"
   }
  ],
- "count": 801,
- "updated_at": 1798739926
+ "count": 802,
+ "updated_at": 1798740028
 }
