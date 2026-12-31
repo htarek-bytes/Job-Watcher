@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1798059290,
-   "company": "feathery",
-   "hours_open": 2684.9,
-   "title": "Full Stack Engineer, Early Career",
-   "uid": "ashby:feathery:0814d62d-2742-454a-b8f4-7e302fdf5a24"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "fiserv",
-   "hours_open": 96.4,
-   "title": "Software Development Engineering - Advisor I",
-   "uid": "workday:fiserv.wd5/ext:Software-Development-Engineering---Advisor-I_R-10403885"
-  },
-  {
-   "closed_at": 1798059290,
-   "company": "aero",
-   "hours_open": 74.2,
-   "title": "2027 Sensor Modeling and Simulation Engineer Grad Intern",
-   "uid": "workday:aero.wd5/external:XMLNAME-2027-Sensor-Modeling-and-Simulation-Engineer-Grad-Intern_R017482"
-  },
-  {
-   "closed_at": 1798059290,
    "company": "boeing",
    "hours_open": 74.0,
    "title": "Associate Software Engineer",
@@ -5599,8 +5578,29 @@
    "hours_open": 2307.4,
    "title": "Pre-Sales Systems Engineer - Financial Services",
    "uid": "smartrecruiters:AristaNetworks:744000151926099"
+  },
+  {
+   "closed_at": 1798685699,
+   "company": "Eurofins",
+   "hours_open": 32.0,
+   "title": "Technical Sales Support Specialist(Korea)",
+   "uid": "smartrecruiters:Eurofins:744000169207689"
+  },
+  {
+   "closed_at": 1798685699,
+   "company": "NielsenIQ",
+   "hours_open": 252.2,
+   "title": "Pre-Sales Consultant - GDSN Specialist",
+   "uid": "smartrecruiters:NielsenIQ:744000168041639"
+  },
+  {
+   "closed_at": 1798685699,
+   "company": "andurilindustries",
+   "hours_open": 2840.3,
+   "title": "Software Engineer, Full Stack",
+   "uid": "greenhouse:andurilindustries:4836302007"
   }
  ],
- "count": 805,
- "updated_at": 1798682085
+ "count": 803,
+ "updated_at": 1798685699
 }
