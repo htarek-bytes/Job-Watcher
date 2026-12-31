@@ -1,5 +1,5 @@
 {
- "count": 15157,
+ "count": 15168,
  "uids": {
   "amazon:amazon:10512552": 1788454653,
   "amazon:amazon:10512990": 1788454653,
@@ -7098,6 +7098,7 @@
   "jobbank:cloud administrator:50879775": 1796704603,
   "jobbank:cloud administrator:50942867": 1797551361,
   "jobbank:cloud administrator:50982094": 1798063250,
+  "jobbank:cloud administrator:51015996": 1798712608,
   "jobbank:control systems analyst:50053328": 1795902086,
   "jobbank:control systems analyst:50064831": 1790115654,
   "jobbank:control systems analyst:50218591": 1788887337,
@@ -7351,6 +7352,7 @@
   "jobbank:entry level software developer:50991517": 1798215282,
   "jobbank:entry level software developer:50994307": 1798292065,
   "jobbank:entry level software developer:50997808": 1798582158,
+  "jobbank:entry level software developer:51016758": 1798712608,
   "jobbank:information security analyst:50592837": 1793117178,
   "jobbank:information security analyst:50651032": 1793743559,
   "jobbank:information security analyst:50683490": 1795179122,
@@ -13255,6 +13257,7 @@
   "workday:choicehotels.wd5/External:Data-Engineer-1_R22306": 1798020687,
   "workday:choicehotels.wd5/External:Software-Engineer-1_R22450": 1792213486,
   "workday:cigna.wd5/cignacareers:Analyste--Soutien-technique---IT-Service-Desk-Analyst---Express-Scripts-Canada_26012517": 1791431778,
+  "workday:cisco.wd5/cisco_careers:Associate-Solutions-Engineer--Full-Time----Brazil_2035514": 1798712608,
   "workday:cisco.wd5/cisco_careers:Associate-Solutions-Engineer--Full-Time----United-States_2035502": 1798244380,
   "workday:cisco.wd5/cisco_careers:Leader--Solutions-Engineer--Splunk-PBST---Military-Defense_2032151-1": 1796032760,
   "workday:cisco.wd5/cisco_careers:Leader--Solutions-Engineer_2032294": 1796843777,
@@ -13273,7 +13276,11 @@
   "workday:cmu.wd115/cmu:Full-Stack-Software-Development-Intern_2025287-1": 1796399497,
   "workday:cni.wd503/CNI:Engineer-I_R9657": 1791907434,
   "workday:cni.wd503/CNI:Junior-Security-Analyst_R9489": 1789417897,
+  "workday:collegeboard.wd1/CBCareers:Engineer-I_REQ002494": 1798712608,
+  "workday:collegeboard.wd1/CBCareers:Software-Engineer-I--New-Grad-_REQ002974-1": 1798712608,
   "workday:compassion.wd5/compassioncareers:XMLNAME-2027-Summer-Internship---Data-and-Software-Engineering_R8840": 1795368237,
+  "workday:coorstek.wd1/CoorsTekCareers:Data-Engineer-I_R-114845": 1798712608,
+  "workday:coorstek.wd1/CoorsTekCareers:Product-Engineer-I_R-114743": 1798712608,
   "workday:copart.wd12/copart:QA-Engineer-Intern_JR112005": 1792737232,
   "workday:copart.wd12/copart:Site-Reliability-Engineer-Intern_JR110631": 1793437062,
   "workday:copart.wd12/copart:Software-Engineer-Intern_JR113397": 1797620350,
@@ -13310,6 +13317,8 @@
   "workday:cox.wd1/Cox_External_Career_Site_1:Technical-Analyst-I_R202683997": 1792690107,
   "workday:cox.wd1/Cox_External_Career_Site_1:Test-Automation-Intern---Summer-2027_R202682348-1": 1789070853,
   "workday:crowdstrike.wd5/crowdstrikecareers:Engineer-I--Data-Scientist---New-Grad--Hybrid-_R29382-1": 1788390279,
+  "workday:crowdstrike.wd5/crowdstrikecareers:Information-Security-Launch-Intern--Summer-2027-_R30617": 1798712608,
+  "workday:crowdstrike.wd5/crowdstrikecareers:Regional-Sales-Engineering--AI--Hybrid--AUS-_R31520": 1798712608,
   "workday:crowe.wd12/external_careers:Machine-Learning-Software-Engineer-1_R-71006": 1791145346,
   "workday:csiweb.wd1/CSI_Careers:Cyber-Security-Analyst-I_R-100754": 1795368237,
   "workday:curtisswright.wd1/cw_external_career_site:Bolting-Solutions-Sales-Engineer_JR14054-1": 1793124684,
@@ -13340,6 +13349,8 @@
   "workday:disney.wd5/disneycareerdc:Software-Engineering-Intern--Spring-2027_10158599-1": 1788442300,
   "workday:dmainc.wd5/dma:Software-Development-Intern---Summer-2027_REQ636": 1792797598,
   "workday:dmainc.wd5/dma:Workday-Solutions-Engineer_REQ743": 1792797598,
+  "workday:dow.wd1/ExternalCareers:Associate-Software-Engineer_R2069479": 1798712608,
+  "workday:dow.wd1/ExternalCareers:Associate-Solution-Engineer_R2069040-1": 1798712608,
   "workday:dowjones.wd1/Dow_Jones_Career:Summer-2027-Internship-Program---Software-Engineering-Intern_Job_Req_55293": 1789455747,
   "workday:dowjones.wd1/Dow_Jones_Career:Summer-2027-Internship-Program---Software-Engineering-Intern_Job_Req_55891": 1791431778,
   "workday:draftkings.wd1/Campus_Career_Portal:Software-Engineer-Intern--Summer-2027-_JR14928": 1792625972,
@@ -15159,5 +15170,5 @@
   "workday:zoll.wd5/ZOLLMedicalCorp:Software-Engineering-Intern_R20923": 1795544022,
   "workday:zoom.wd5/zoom:Solutions-Engineer---Federal_R19541": 1789106107
  },
- "updated_at": 1798712254
+ "updated_at": 1798712610
 }

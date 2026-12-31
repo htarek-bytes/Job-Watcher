@@ -2,41 +2,6 @@
  "closed": [
   {
    "closed_at": 1798063894,
-   "company": "triumph-arcade",
-   "hours_open": 140.3,
-   "title": "Data Engineer",
-   "uid": "ashby:triumph-arcade:ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88"
-  },
-  {
-   "closed_at": 1798063894,
-   "company": "triumph-arcade",
-   "hours_open": 165.1,
-   "title": "Infrastructure Engineer",
-   "uid": "ashby:triumph-arcade:d3868a9c-ddc2-420b-8a2d-d1ec02d60cf5"
-  },
-  {
-   "closed_at": 1798063894,
-   "company": "PCL Construction",
-   "hours_open": 159.9,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50940838"
-  },
-  {
-   "closed_at": 1798063894,
-   "company": "marvell",
-   "hours_open": 121.7,
-   "title": "Technical Sales Intern - Account Management",
-   "uid": "workday:marvell.wd1/MarvellCareers:Technical-Sales-Intern---Account-Management_2604615"
-  },
-  {
-   "closed_at": 1798063894,
-   "company": "marvell",
-   "hours_open": 1509.9,
-   "title": "Intern, Application Engineer",
-   "uid": "workday:marvell.wd1/MarvellCareers:Intern--Application-Engineer_2604625"
-  },
-  {
-   "closed_at": 1798063894,
    "company": "lighting",
    "hours_open": 1214.2,
    "title": "Development Engineer Mechanics Intern",
@@ -5599,8 +5564,43 @@
    "hours_open": 928.9,
    "title": "2027 Summer Internship - Data and Software Engineering",
    "uid": "workday:compassion.wd5/compassioncareers:XMLNAME-2027-Summer-Internship---Data-and-Software-Engineering_R8840"
+  },
+  {
+   "closed_at": 1798712608,
+   "company": "dtna",
+   "hours_open": 71.9,
+   "title": "Junior Full Stack Developer / BSA - CHEC",
+   "uid": "workday:dtna.wd5/DTNA_external:Junior-Full-Stack-Developer---BSA---CHEC_DT-21129"
+  },
+  {
+   "closed_at": 1798712608,
+   "company": "reddit",
+   "hours_open": 1839.4,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
+  },
+  {
+   "closed_at": 1798712608,
+   "company": "Source Code",
+   "hours_open": 21.2,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:51014601"
+  },
+  {
+   "closed_at": 1798712608,
+   "company": "Citrine Solution",
+   "hours_open": 720.2,
+   "title": "cloud administrator",
+   "uid": "jobbank:cloud administrator:50838625"
+  },
+  {
+   "closed_at": 1798712608,
+   "company": "ebi",
+   "hours_open": 929.0,
+   "title": "Analytical Engineer Intern",
+   "uid": "workday:ebi.wd5/ebadcareers:Analytical-Engineer-Intern_REQ107843"
   }
  ],
  "count": 805,
- "updated_at": 1798712254
+ "updated_at": 1798712610
 }
