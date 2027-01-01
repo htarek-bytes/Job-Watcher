@@ -1,34 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1798104938,
-   "company": "neurohire.ai",
-   "hours_open": 799.0,
-   "title": "Mechanical design engineer",
-   "uid": "workable:neurohire-dot-a-i:DF69BB48B2"
-  },
-  {
-   "closed_at": 1798124737,
-   "company": "queracomputinginc",
-   "hours_open": 23.5,
-   "title": "Applied AI Engineer-Intern",
-   "uid": "greenhouse:queracomputinginc:5519208008"
-  },
-  {
-   "closed_at": 1798124737,
-   "company": "Upstaff",
-   "hours_open": 7.6,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50978651"
-  },
-  {
-   "closed_at": 1798124737,
-   "company": "samsara",
-   "hours_open": 674.3,
-   "title": "Enterprise Core Sales Engineer - DACH",
-   "uid": "greenhouse:samsara:8417297"
-  },
-  {
    "closed_at": 1798124737,
    "company": "samsara",
    "hours_open": 674.3,
@@ -5599,8 +5571,36 @@
    "hours_open": 1824.5,
    "title": "Machine Learning Engineer",
    "uid": "greenhouse:reddit:7131932"
+  },
+  {
+   "closed_at": 1798772980,
+   "company": "verne",
+   "hours_open": 996.7,
+   "title": "Data Infrastructure Engineer",
+   "uid": "ashby:verne:a7d1d847-b050-4ed8-92d6-7c224b3d3041"
+  },
+  {
+   "closed_at": 1798772980,
+   "company": "reddit",
+   "hours_open": 1856.2,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
+  },
+  {
+   "closed_at": 1798772980,
+   "company": "Maarut",
+   "hours_open": 156.4,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50990861"
+  },
+  {
+   "closed_at": 1798772980,
+   "company": "swarmaero",
+   "hours_open": 996.7,
+   "title": "Forward Deployed Engineer, Oxnard (Active Clearance)",
+   "uid": "ashby:swarmaero:f7f62a1c-b260-4353-9126-da1d64d72548"
   }
  ],
- "count": 800,
- "updated_at": 1798769232
+ "count": 804,
+ "updated_at": 1798772980
 }
