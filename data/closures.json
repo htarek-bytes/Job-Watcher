@@ -1,27 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1798124737,
-   "company": "Raydar",
-   "hours_open": 167.2,
-   "title": "Forward Deployed Engineer",
-   "uid": "workable:raydar:AD42574466"
-  },
-  {
-   "closed_at": 1798129610,
-   "company": "Miratech",
-   "hours_open": 822.0,
-   "title": "information systems analyst - computer systems",
-   "uid": "jobbank:systems analyst:50753412"
-  },
-  {
-   "closed_at": 1798129610,
-   "company": "accenturefederalservices",
-   "hours_open": 2687.5,
-   "title": "SAP ABAP Developer ",
-   "uid": "greenhouse:accenturefederalservices:4705343006"
-  },
-  {
    "closed_at": 1798129610,
    "company": "accenturefederalservices",
    "hours_open": 2687.5,
@@ -5599,8 +5578,29 @@
    "hours_open": 2553.7,
    "title": "information systems analyst - computer systems",
    "uid": "jobbank:systems analyst:50302902"
+  },
+  {
+   "closed_at": 1798796399,
+   "company": "robinhood",
+   "hours_open": 743.4,
+   "title": "Software Engineering Intern, iOS (Summer 2027)",
+   "uid": "greenhouse:robinhood:8417735"
+  },
+  {
+   "closed_at": 1798796399,
+   "company": "Rise Internet",
+   "hours_open": 1007.2,
+   "title": "Software Engineer 1",
+   "uid": "simplify:listings:2826d282-8f4d-4136-ac55-8b63c5942327"
+  },
+  {
+   "closed_at": 1798796399,
+   "company": "Lattice Semiconductor",
+   "hours_open": 934.4,
+   "title": "Junior BMC Firmware Engineer",
+   "uid": "simplify:listings:0806705f-44b1-4c91-a264-9d64f360e6b8"
   }
  ],
- "count": 808,
- "updated_at": 1798788125
+ "count": 803,
+ "updated_at": 1798796400
 }
