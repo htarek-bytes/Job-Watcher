@@ -2,27 +2,6 @@
  "closed": [
   {
    "closed_at": 1798144701,
-   "company": "City of Vancouver",
-   "hours_open": 162.9,
-   "title": "business systems analyst",
-   "uid": "jobbank:infrastructure analyst:50943778"
-  },
-  {
-   "closed_at": 1798144701,
-   "company": "Calgary Winter Club",
-   "hours_open": 238.9,
-   "title": "communications specialist",
-   "uid": "jobbank:specialiste infrastructure:50923841"
-  },
-  {
-   "closed_at": 1798144701,
-   "company": "Northwestern Medicine",
-   "hours_open": 164.8,
-   "title": "Solutions Engineer Associate",
-   "uid": "simplify:listings:ded1e354-2f79-4b61-8ca7-9b119715431d"
-  },
-  {
-   "closed_at": 1798144701,
    "company": "Quantum Space",
    "hours_open": 378.8,
    "title": "Flight Software Engineer 1",
@@ -5599,8 +5578,29 @@
    "hours_open": 1836.7,
    "title": "Machine Learning Engineer",
    "uid": "greenhouse:reddit:7131932"
+  },
+  {
+   "closed_at": 1798819107,
+   "company": "Liburdi",
+   "hours_open": 36.4,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:51014345"
+  },
+  {
+   "closed_at": 1798819107,
+   "company": "City of Vancouver",
+   "hours_open": 350.3,
+   "title": "business systems analyst",
+   "uid": "jobbank:infrastructure analyst:50943778"
+  },
+  {
+   "closed_at": 1798819107,
+   "company": "reddit",
+   "hours_open": 1869.0,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
   }
  ],
- "count": 800,
- "updated_at": 1798806951
+ "count": 803,
+ "updated_at": 1798819107
 }
