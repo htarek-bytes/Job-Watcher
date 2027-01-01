@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1798124737,
-   "company": "samsara",
-   "hours_open": 674.3,
-   "title": "Enterprise Core Sales Engineer - France",
-   "uid": "greenhouse:samsara:8417295"
-  },
-  {
-   "closed_at": 1798124737,
-   "company": "Nike",
-   "hours_open": 162.3,
-   "title": "Software Engineer 1",
-   "uid": "simplify:listings:70f915b6-6bbc-41e0-b080-0c87d71f27b3"
-  },
-  {
-   "closed_at": 1798124737,
    "company": "Sword Group",
    "hours_open": 487.8,
    "title": "Junior Systems Engineer",
@@ -5599,8 +5585,22 @@
    "hours_open": 996.7,
    "title": "Forward Deployed Engineer, Oxnard (Active Clearance)",
    "uid": "ashby:swarmaero:f7f62a1c-b260-4353-9126-da1d64d72548"
+  },
+  {
+   "closed_at": 1798775926,
+   "company": "Maarut",
+   "hours_open": 0.8,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:50990861"
+  },
+  {
+   "closed_at": 1798775926,
+   "company": "reddit",
+   "hours_open": 1828.2,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
   }
  ],
- "count": 804,
- "updated_at": 1798772980
+ "count": 802,
+ "updated_at": 1798775926
 }
