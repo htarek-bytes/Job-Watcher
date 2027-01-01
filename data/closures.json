@@ -1,34 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1798148806,
-   "company": "lumentum",
-   "hours_open": 802.9,
-   "title": "Internship - SW Developer Support - Program Management Office",
-   "uid": "workday:lumentum.wd5/LITE:Internship---SW-Developer-Support---Program-Management-Office_20261729"
-  },
-  {
-   "closed_at": 1798148806,
-   "company": "morningstar",
-   "hours_open": 1326.0,
-   "title": "Morningstar Development Program (MDP): Associate Software Engineer (Central Tech AI)",
-   "uid": "workday:morningstar.wd5/Morningstar:Associate-Software-Engineer--Central-Tech-AI-_REQ-059108"
-  },
-  {
-   "closed_at": 1798159744,
-   "company": "Norgen Biotek Corp.",
-   "hours_open": 40.9,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50977853"
-  },
-  {
-   "closed_at": 1798159744,
-   "company": "cat",
-   "hours_open": 2719.9,
-   "title": "2027 Entry Level Suppler Technical Engineer ",
-   "uid": "workday:cat.wd5/solarturbines:XMLNAME-2027-Entry-Level-Suppler-Technical-Engineer-_R0000383122"
-  },
-  {
    "closed_at": 1798159744,
    "company": "Broadcom",
    "hours_open": 1318.5,
@@ -5599,8 +5571,36 @@
    "hours_open": 354.6,
    "title": "business systems analyst",
    "uid": "jobbank:infrastructure analyst:50943778"
+  },
+  {
+   "closed_at": 1798835420,
+   "company": "Liburdi",
+   "hours_open": 40.9,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:51014345"
+  },
+  {
+   "closed_at": 1798835420,
+   "company": "Raydar",
+   "hours_open": 261.2,
+   "title": "Forward Deployed Robotics Engineer",
+   "uid": "workable:raydar:C650E08046"
+  },
+  {
+   "closed_at": 1798835420,
+   "company": "reddit",
+   "hours_open": 1873.6,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
+  },
+  {
+   "closed_at": 1798835420,
+   "company": "Raydar",
+   "hours_open": 197.4,
+   "title": "Research Engineer",
+   "uid": "workable:raydar:0F25EF7B7C"
   }
  ],
- "count": 801,
- "updated_at": 1798834694
+ "count": 804,
+ "updated_at": 1798835420
 }
