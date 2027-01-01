@@ -3,20 +3,6 @@
   {
    "closed_at": 1798148444,
    "company": "lplfinancial",
-   "hours_open": 1579.5,
-   "title": "New Grad January 2027 - Business Development Associate",
-   "uid": "workday:lplfinancial.wd1/university:New-Grad-January-2027---Business-Development-Associate_R-054515"
-  },
-  {
-   "closed_at": 1798148444,
-   "company": "lplfinancial",
-   "hours_open": 2692.7,
-   "title": "New Grad 2027 - Business Development Associate",
-   "uid": "workday:lplfinancial.wd1/university:Business-Development-Associate_R-053108"
-  },
-  {
-   "closed_at": 1798148444,
-   "company": "lplfinancial",
    "hours_open": 2709.6,
    "title": "New Grad 2027 - Data Engineer",
    "uid": "workday:lplfinancial.wd1/university:New-Grad---2027---Data-Engineering_R-052493-1"
@@ -5599,8 +5585,22 @@
    "hours_open": 1440.3,
    "title": "developer, software",
    "uid": "jobbank:junior software developer:50635072"
+  },
+  {
+   "closed_at": 1798829397,
+   "company": "YU Fulfillment",
+   "hours_open": 203.3,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50984890"
+  },
+  {
+   "closed_at": 1798829397,
+   "company": "reddit",
+   "hours_open": 1843.0,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
   }
  ],
- "count": 803,
- "updated_at": 1798825413
+ "count": 802,
+ "updated_at": 1798829397
 }
