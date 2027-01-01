@@ -1,13 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1798148444,
-   "company": "lplfinancial",
-   "hours_open": 2709.6,
-   "title": "New Grad 2027 - Data Engineer",
-   "uid": "workday:lplfinancial.wd1/university:New-Grad---2027---Data-Engineering_R-052493-1"
-  },
-  {
    "closed_at": 1798148806,
    "company": "lumentum",
    "hours_open": 802.9,
@@ -5599,8 +5592,15 @@
    "hours_open": 1843.0,
    "title": "Machine Learning Engineer",
    "uid": "greenhouse:reddit:7131932"
+  },
+  {
+   "closed_at": 1798834694,
+   "company": "City of Vancouver",
+   "hours_open": 354.6,
+   "title": "business systems analyst",
+   "uid": "jobbank:infrastructure analyst:50943778"
   }
  ],
- "count": 802,
- "updated_at": 1798829397
+ "count": 801,
+ "updated_at": 1798834694
 }
