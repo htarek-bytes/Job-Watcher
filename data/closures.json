@@ -1,27 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1798130740,
-   "company": "neurohire.ai",
-   "hours_open": 65.5,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50973583"
-  },
-  {
-   "closed_at": 1798131131,
-   "company": "PCL Construction",
-   "hours_open": 178.6,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50940838"
-  },
-  {
-   "closed_at": 1798131131,
-   "company": "equiniti",
-   "hours_open": 141.6,
-   "title": "Junior Software Engineer",
-   "uid": "workday:equiniti.wd3/Opportunities:Senior-Software-Engineer_R16824-1"
-  },
-  {
    "closed_at": 1798144701,
    "company": "City of Vancouver",
    "hours_open": 162.9,
@@ -5599,8 +5578,29 @@
    "hours_open": 2874.1,
    "title": "Software Engineer, Hardware Test & Automation (Starlink)",
    "uid": "greenhouse:spacex:8565155002"
+  },
+  {
+   "closed_at": 1798806408,
+   "company": "Pure Environmental Waste Management",
+   "hours_open": 206.4,
+   "title": "cloud administrator",
+   "uid": "jobbank:cloud administrator:50982094"
+  },
+  {
+   "closed_at": 1798806408,
+   "company": "ALLCOMM CABLING INC.",
+   "hours_open": 515.8,
+   "title": "telecommunications technician",
+   "uid": "jobbank:telecommunications analyst:50898254"
+  },
+  {
+   "closed_at": 1798806408,
+   "company": "reddit",
+   "hours_open": 1836.7,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131932"
   }
  ],
- "count": 808,
- "updated_at": 1798801309
+ "count": 803,
+ "updated_at": 1798806408
 }
