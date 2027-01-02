@@ -2,62 +2,6 @@
  "closed": [
   {
    "closed_at": 1798182515,
-   "company": "isu",
-   "hours_open": 155.0,
-   "title": "Engineer I",
-   "uid": "workday:isu.wd1/IowaStateJobs:Engineer-I_R20390"
-  },
-  {
-   "closed_at": 1798182515,
-   "company": "oshkoshcorporation",
-   "hours_open": 176.7,
-   "title": "Electronics Engineer - Entry Level",
-   "uid": "workday:oshkoshcorporation.wd5/Oshkosh:Electronics-Engineer---Entry-Level_R52726-1"
-  },
-  {
-   "closed_at": 1798182515,
-   "company": "generalmotors",
-   "hours_open": 2705.6,
-   "title": "2027 Co-Op – Manufacturing Controls Engineer",
-   "uid": "workday:generalmotors.wd5/Careers_GM:XMLNAME-2027-Co-Op---Manufacturing-Controls-Engineer_JR-202618863"
-  },
-  {
-   "closed_at": 1798182515,
-   "company": "generalmotors",
-   "hours_open": 2705.6,
-   "title": "2027 Co-Op Student – Manufacturing Quality Engineer",
-   "uid": "workday:generalmotors.wd5/Careers_GM:XMLNAME-2027-Co-Op-Student---Manufacturing-Quality-Engineer_JR-202619309"
-  },
-  {
-   "closed_at": 1798182515,
-   "company": "kiongroup",
-   "hours_open": 1219.8,
-   "title": "Controls Engineer (New Graduate/Early Career)",
-   "uid": "workday:kiongroup.wd3/KION_SCS:Controls-Engineer--New-Graduate-Early-Career-_JR-0096964"
-  },
-  {
-   "closed_at": 1798182515,
-   "company": "neurohire.ai",
-   "hours_open": 79.6,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50955888"
-  },
-  {
-   "closed_at": 1798182515,
-   "company": "relx",
-   "hours_open": 176.6,
-   "title": "Pre-Sales Consultant - Emerging Tech & AI",
-   "uid": "workday:relx.wd3/LexisNexisLegal:Pre-Sales-Consultant---Emerging-Tech---AI_R119464"
-  },
-  {
-   "closed_at": 1798182515,
-   "company": "oshkoshcorporation",
-   "hours_open": 2705.5,
-   "title": "Engineer Intern - Industrial (Summer 2027)",
-   "uid": "workday:oshkoshcorporation.wd5/Oshkosh:Engineer-Intern---Industrial_R49877"
-  },
-  {
-   "closed_at": 1798182515,
    "company": "nidec",
    "hours_open": 1380.7,
    "title": "Applications Engineer I",
@@ -5599,8 +5543,64 @@
    "hours_open": 2764.0,
    "title": "IT Security Engineer Internship - Summer 2027",
    "uid": "workday:aoins.wd5/AutoOwners:IT-Security-Engineer-Internship---Summer-2027_R_14477"
+  },
+  {
+   "closed_at": 1798852850,
+   "company": "EMONSTER SOLUTIONS LTD.",
+   "hours_open": 1.0,
+   "title": "software developer",
+   "uid": "jobbank:programmeur junior:50934642"
+  },
+  {
+   "closed_at": 1798852850,
+   "company": "Source Code",
+   "hours_open": 60.1,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:51014601"
+  },
+  {
+   "closed_at": 1798852850,
+   "company": "dtna",
+   "hours_open": 143.4,
+   "title": "Junior Full Stack Developer / BSA - CHEC",
+   "uid": "workday:dtna.wd5/dtna_affiliate:Junior-Full-Stack-Developer---BSA---CHEC_DT-21129-1"
+  },
+  {
+   "closed_at": 1798852850,
+   "company": "reddit",
+   "hours_open": 1878.4,
+   "title": "Machine Learning Engineer",
+   "uid": "greenhouse:reddit:7131934"
+  },
+  {
+   "closed_at": 1798852850,
+   "company": "Ville de Québec",
+   "hours_open": 1.0,
+   "title": "programmer analyst",
+   "uid": "jobbank:developpeur junior:51019516"
+  },
+  {
+   "closed_at": 1798852850,
+   "company": "Arya Health",
+   "hours_open": 78.2,
+   "title": "software development programmer",
+   "uid": "jobbank:developpeur junior:50978080"
+  },
+  {
+   "closed_at": 1798852850,
+   "company": "campbellsoup",
+   "hours_open": 2893.7,
+   "title": "Modeling and Visualization Engineer Co-Op",
+   "uid": "workday:campbellsoup.wd5/externalcareers_globalsite:Modeling-and-Visualization-Engineer-Co-Op_Req-65846"
+  },
+  {
+   "closed_at": 1798852850,
+   "company": "campbellsoup",
+   "hours_open": 342.6,
+   "title": "Data Engineer, DA&AI Co-Op",
+   "uid": "workday:campbellsoup.wd5/externalcareers_globalsite:Data-Engineer--DA-AI-Co-Op_Req-65837"
   }
  ],
- "count": 809,
- "updated_at": 1798849172
+ "count": 808,
+ "updated_at": 1798852850
 }
