@@ -1,13 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1798231730,
-   "company": "City of Vancouver",
-   "hours_open": 187.1,
-   "title": "business systems analyst",
-   "uid": "jobbank:infrastructure analyst:50943778"
-  },
-  {
    "closed_at": 1798231994,
    "company": "Intetics",
    "hours_open": 174.4,
@@ -5599,8 +5592,15 @@
    "hours_open": 2909.0,
    "title": "Embedded Software Engineer Internship Summer 2027",
    "uid": "workday:vermeer.wd5/externalcareersite:Embedded-Software-Engineer-Internship-Summer-2027_REQ-22165"
+  },
+  {
+   "closed_at": 1798884312,
+   "company": "wgu",
+   "hours_open": 200.5,
+   "title": "Associate Software Engineer",
+   "uid": "workday:wgu.wd5/External:Associate-Software-Engineer_JR-026835"
   }
  ],
- "count": 802,
- "updated_at": 1798882756
+ "count": 801,
+ "updated_at": 1798884312
 }
