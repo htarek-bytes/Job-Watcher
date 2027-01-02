@@ -2,20 +2,6 @@
  "closed": [
   {
    "closed_at": 1798229885,
-   "company": "Eclipse Automation",
-   "hours_open": 262.6,
-   "title": "Junior Omniverse Developer",
-   "uid": "simplify:listings:06420b0e-2336-492a-9864-852b6000a9bd"
-  },
-  {
-   "closed_at": 1798229885,
-   "company": "neurohire.ai",
-   "hours_open": 93.0,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50973583"
-  },
-  {
-   "closed_at": 1798229885,
    "company": "Advance Plus Tech Solutions Inc.",
    "hours_open": 538.3,
    "title": "telecommunications equipment technician",
@@ -5599,8 +5585,22 @@
    "hours_open": 250.5,
    "title": "software development programmer",
    "uid": "jobbank:junior programmer:50978080"
+  },
+  {
+   "closed_at": 1798878670,
+   "company": "Ville de Québec",
+   "hours_open": 8.2,
+   "title": "programmer analyst",
+   "uid": "jobbank:developpeur junior:51019516"
+  },
+  {
+   "closed_at": 1798878670,
+   "company": "Arya Health",
+   "hours_open": 85.3,
+   "title": "software development programmer",
+   "uid": "jobbank:developpeur junior:50978080"
   }
  ],
- "count": 804,
- "updated_at": 1798876712
+ "count": 802,
+ "updated_at": 1798878671
 }
