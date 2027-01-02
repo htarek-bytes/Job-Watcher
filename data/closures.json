@@ -1,27 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1798231994,
-   "company": "neurohire.ai",
-   "hours_open": 12.9,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50970309"
-  },
-  {
-   "closed_at": 1798232718,
-   "company": "neurohire.ai",
-   "hours_open": 93.8,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50973583"
-  },
-  {
-   "closed_at": 1798232718,
-   "company": "TMEIC Corporation Americas",
-   "hours_open": 1743.9,
-   "title": "Power Electronics Test Engineer (EE26097)",
-   "uid": "workable:tmeic-corporation-americas:72010D9F81"
-  },
-  {
    "closed_at": 1798233768,
    "company": "neurohire.ai",
    "hours_open": 13.4,
@@ -5599,8 +5578,29 @@
    "hours_open": 372.4,
    "title": "business systems analyst",
    "uid": "jobbank:infrastructure analyst:50943778"
+  },
+  {
+   "closed_at": 1798904912,
+   "company": "Ville de Québec",
+   "hours_open": 14.5,
+   "title": "programmer analyst",
+   "uid": "jobbank:junior programmer:51019516"
+  },
+  {
+   "closed_at": 1798904912,
+   "company": "Arya Health",
+   "hours_open": 258.4,
+   "title": "software development programmer",
+   "uid": "jobbank:junior programmer:50978080"
+  },
+  {
+   "closed_at": 1798904912,
+   "company": "Source Code",
+   "hours_open": 53.4,
+   "title": "software developer",
+   "uid": "jobbank:entry level software developer:51016758"
   }
  ],
- "count": 800,
- "updated_at": 1798902946
+ "count": 803,
+ "updated_at": 1798904913
 }
