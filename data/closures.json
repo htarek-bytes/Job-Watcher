@@ -1,34 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1798233768,
-   "company": "neurohire.ai",
-   "hours_open": 13.4,
-   "title": "software developer",
-   "uid": "jobbank:junior software developer:50970309"
-  },
-  {
-   "closed_at": 1798233768,
-   "company": "alliance",
-   "hours_open": 1892.2,
-   "title": "Systems Engineer Intern - Summer 2027 - Canton, MS",
-   "uid": "workday:alliance.wd3/nissanjobs:Systems-Engineer-Intern---Summer-2027---Canton--MS_R00214882"
-  },
-  {
-   "closed_at": 1798244380,
-   "company": "ccf",
-   "hours_open": 64.4,
-   "title": "New Grad RN Resident - Telemetry",
-   "uid": "workday:ccf.wd1/ClevelandClinicCareers:New-Grad-RN-Resident---Telemetry_364663"
-  },
-  {
-   "closed_at": 1798244380,
-   "company": "ccf",
-   "hours_open": 64.4,
-   "title": "New Grad RN Resident - Medical/Surgical and Telemetry",
-   "uid": "workday:ccf.wd1/ClevelandClinicCareers:New-Grad-RN-Resident---Medical-Surgical-and-Telemetry_364804"
-  },
-  {
    "closed_at": 1798244380,
    "company": "City of Vancouver",
    "hours_open": 190.6,
@@ -5599,8 +5571,36 @@
    "hours_open": 53.4,
    "title": "software developer",
    "uid": "jobbank:entry level software developer:51016758"
+  },
+  {
+   "closed_at": 1798907883,
+   "company": "Arya Health",
+   "hours_open": 93.5,
+   "title": "software development programmer",
+   "uid": "jobbank:developpeur junior:50978080"
+  },
+  {
+   "closed_at": 1798907883,
+   "company": "City of Vancouver",
+   "hours_open": 374.9,
+   "title": "business systems analyst",
+   "uid": "jobbank:infrastructure analyst:50943778"
+  },
+  {
+   "closed_at": 1798907883,
+   "company": "Source Code",
+   "hours_open": 75.4,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:51014601"
+  },
+  {
+   "closed_at": 1798907883,
+   "company": "Ville de Québec",
+   "hours_open": 16.3,
+   "title": "programmer analyst",
+   "uid": "jobbank:developpeur junior:51019516"
   }
  ],
- "count": 803,
- "updated_at": 1798904913
+ "count": 804,
+ "updated_at": 1798907883
 }
