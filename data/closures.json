@@ -1,20 +1,6 @@
 {
  "closed": [
   {
-   "closed_at": 1798229885,
-   "company": "Advance Plus Tech Solutions Inc.",
-   "hours_open": 538.3,
-   "title": "telecommunications equipment technician",
-   "uid": "jobbank:telecommunications analyst:50850664"
-  },
-  {
-   "closed_at": 1798231730,
-   "company": "Upstaff",
-   "hours_open": 37.3,
-   "title": "information technology (IT) analyst",
-   "uid": "jobbank:systems analyst:50978651"
-  },
-  {
    "closed_at": 1798231730,
    "company": "City of Vancouver",
    "hours_open": 187.1,
@@ -5599,8 +5585,22 @@
    "hours_open": 85.3,
    "title": "software development programmer",
    "uid": "jobbank:developpeur junior:50978080"
+  },
+  {
+   "closed_at": 1798882756,
+   "company": "HiNeon.com",
+   "hours_open": 510.0,
+   "title": "software developer",
+   "uid": "jobbank:junior software developer:50906388"
+  },
+  {
+   "closed_at": 1798882756,
+   "company": "vermeer",
+   "hours_open": 2909.0,
+   "title": "Embedded Software Engineer Internship Summer 2027",
+   "uid": "workday:vermeer.wd5/externalcareersite:Embedded-Software-Engineer-Internship-Summer-2027_REQ-22165"
   }
  ],
  "count": 802,
- "updated_at": 1798878671
+ "updated_at": 1798882756
 }
