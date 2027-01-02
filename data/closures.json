@@ -2,13 +2,6 @@
  "closed": [
   {
    "closed_at": 1798231994,
-   "company": "Intetics",
-   "hours_open": 174.4,
-   "title": "1269 | Site Reliability Engineer / Linux Systems Engineer",
-   "uid": "workable:intetics-2:6A216AF29C"
-  },
-  {
-   "closed_at": 1798231994,
    "company": "neurohire.ai",
    "hours_open": 12.9,
    "title": "software developer",
@@ -5599,8 +5592,15 @@
    "hours_open": 200.5,
    "title": "Associate Software Engineer",
    "uid": "workday:wgu.wd5/External:Associate-Software-Engineer_JR-026835"
+  },
+  {
+   "closed_at": 1798898898,
+   "company": "City of Vancouver",
+   "hours_open": 372.4,
+   "title": "business systems analyst",
+   "uid": "jobbank:infrastructure analyst:50943778"
   }
  ],
  "count": 801,
- "updated_at": 1798884312
+ "updated_at": 1798898898
 }
